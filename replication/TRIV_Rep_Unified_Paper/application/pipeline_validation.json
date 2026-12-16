@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "hash_feature_max_error": 0.0,
+  "hard_constraint_error": 1.0516761073109393e-16,
+  "nested_soft_hard_identity_error": 2.0546851947882285e-13,
+  "sparse_vs_full_inference_max_error": 8.326672684688674e-17,
+  "restored_feature_identity": true,
+  "gram_gate": {
+    "min_eigen_B": 0.0005487806049747704,
+    "min_eigen_C": 0.0033548707396499236,
+    "min_eigen_H": 0.0033548707396499396
+  },
+  "fixture_rows": 800,
+  "scope": "Implementation/algebra checks on generated fixtures; not real-data method-performance selection."
+}

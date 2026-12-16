@@ -1,0 +1,8 @@
+{
+  "complete": true,
+  "kind": "rich",
+  "replications": 1000,
+  "seed": 202610061833,
+  "elapsed": 39.75114059448242,
+  "workers": 6
+}

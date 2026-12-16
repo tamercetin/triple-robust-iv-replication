@@ -1,0 +1,3217 @@
+{
+  "status": "pass",
+  "checks": 642,
+  "results": [
+    {
+      "name": "R01 audit identity view0",
+      "error": 4.298161826454816e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R01 causal moment view0",
+      "error": 3.510649548843503e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R01 variance identity view0",
+      "error": 3.552713678800501e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R01 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R01 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R01 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R01 audit identity view1",
+      "error": 4.298161826454816e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R01 causal moment view1",
+      "error": 3.510649548843503e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R01 variance identity view1",
+      "error": 3.552713678800501e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R01 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R01 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R01 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R01 H0 influence derivative",
+      "error": 1.3376539459430958e-13,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R01 target loss unbiasedness",
+      "error": 1.4210854715202004e-14,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R01 empirical allocation budget",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R02 audit identity view0",
+      "error": 2.91038304567337e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R02 causal moment view0",
+      "error": 9.458744898438452e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R02 variance identity view0",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R02 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R02 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R02 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R02 audit identity view1",
+      "error": 2.91038304567337e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R02 causal moment view1",
+      "error": 9.458744898438452e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R02 variance identity view1",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R02 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R02 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R02 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R02 H0 influence derivative",
+      "error": 9.813731858404617e-14,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R02 target loss unbiasedness",
+      "error": 1.4210854715202004e-14,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R02 empirical allocation budget",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R03 audit identity view0",
+      "error": 2.42861286636753e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R03 causal moment view0",
+      "error": 1.0408340855860843e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R03 variance identity view0",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R03 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R03 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R03 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R03 audit identity view1",
+      "error": 2.42861286636753e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R03 causal moment view1",
+      "error": 1.0408340855860843e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R03 variance identity view1",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R03 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R03 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R03 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R03 H0 influence derivative",
+      "error": 5.622759202683625e-14,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R03 target loss unbiasedness",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R03 empirical allocation budget",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R04 audit identity view0",
+      "error": 3.8163916471489756e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R04 causal moment view0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R04 variance identity view0",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R04 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R04 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R04 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R04 audit identity view1",
+      "error": 3.8163916471489756e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R04 causal moment view1",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R04 variance identity view1",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R04 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R04 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R04 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R04 H0 influence derivative",
+      "error": 1.9316872320457312e-13,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R04 target loss unbiasedness",
+      "error": 7.105427357601002e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R04 empirical allocation budget",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R05 audit identity view0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R05 causal moment view0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R05 variance identity view0",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R05 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R05 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R05 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R05 audit identity view1",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R05 causal moment view1",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R05 variance identity view1",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R05 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R05 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R05 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R05 H0 influence derivative",
+      "error": 4.4696494769236317e-13,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R05 target loss unbiasedness",
+      "error": 7.105427357601002e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R05 empirical allocation budget",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R06 audit identity view0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R06 causal moment view0",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R06 variance identity view0",
+      "error": 5.329070518200751e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R06 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R06 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R06 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R06 audit identity view1",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R06 causal moment view1",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R06 variance identity view1",
+      "error": 5.329070518200751e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R06 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R06 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R06 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R06 H0 influence derivative",
+      "error": 6.969208196649923e-14,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R06 target loss unbiasedness",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R06 empirical allocation budget",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R07 audit identity view0",
+      "error": 4.298161826454816e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R07 causal moment view0",
+      "error": 3.510649548843503e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R07 variance identity view0",
+      "error": 3.552713678800501e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R07 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R07 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R07 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R07 audit identity view1",
+      "error": 4.298161826454816e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R07 causal moment view1",
+      "error": 3.510649548843503e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R07 variance identity view1",
+      "error": 3.552713678800501e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R07 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R07 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R07 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R07 H0 influence derivative",
+      "error": 3.933789058385706e-14,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R07 target loss unbiasedness",
+      "error": 1.4210854715202004e-14,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R07 empirical allocation budget",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R08 audit identity view0",
+      "error": 2.91038304567337e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R08 causal moment view0",
+      "error": 9.458744898438452e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R08 variance identity view0",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R08 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R08 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R08 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R08 audit identity view1",
+      "error": 2.91038304567337e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R08 causal moment view1",
+      "error": 9.458744898438452e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R08 variance identity view1",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R08 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R08 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R08 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R08 H0 influence derivative",
+      "error": 2.7289607205938093e-13,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R08 target loss unbiasedness",
+      "error": 1.4210854715202004e-14,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R08 empirical allocation budget",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R09 audit identity view0",
+      "error": 2.42861286636753e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R09 causal moment view0",
+      "error": 1.0408340855860843e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R09 variance identity view0",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R09 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R09 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R09 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R09 audit identity view1",
+      "error": 2.42861286636753e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R09 causal moment view1",
+      "error": 1.0408340855860843e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R09 variance identity view1",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R09 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R09 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R09 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R09 H0 influence derivative",
+      "error": 2.8925212919306276e-14,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R09 target loss unbiasedness",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R09 empirical allocation budget",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R10 audit identity view0",
+      "error": 3.8163916471489756e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R10 causal moment view0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R10 variance identity view0",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R10 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R10 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R10 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R10 audit identity view1",
+      "error": 3.8163916471489756e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R10 causal moment view1",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R10 variance identity view1",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R10 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R10 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R10 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R10 H0 influence derivative",
+      "error": 3.19002203125196e-13,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R10 target loss unbiasedness",
+      "error": 7.105427357601002e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R10 empirical allocation budget",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R11 audit identity view0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R11 causal moment view0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R11 variance identity view0",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R11 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R11 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R11 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R11 audit identity view1",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R11 causal moment view1",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R11 variance identity view1",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R11 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R11 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R11 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R11 H0 influence derivative",
+      "error": 2.98809588183957e-13,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R11 target loss unbiasedness",
+      "error": 7.105427357601002e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R11 empirical allocation budget",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R12 audit identity view0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R12 causal moment view0",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R12 variance identity view0",
+      "error": 5.329070518200751e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R12 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R12 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R12 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R12 audit identity view1",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R12 causal moment view1",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R12 variance identity view1",
+      "error": 5.329070518200751e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R12 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R12 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R12 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R12 H0 influence derivative",
+      "error": 2.384338386451912e-13,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R12 target loss unbiasedness",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R12 empirical allocation budget",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R13 audit identity view0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R13 causal moment view0",
+      "error": 5.551115123125783e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R13 variance identity view0",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R13 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R13 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R13 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R13 audit identity view1",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R13 causal moment view1",
+      "error": 5.551115123125783e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R13 variance identity view1",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R13 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R13 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R13 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R13 H0 influence derivative",
+      "error": 2.496444891086913e-13,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R13 target loss unbiasedness",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R13 empirical allocation budget",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R14 audit identity view0",
+      "error": 1.3877787807814457e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R14 causal moment view0",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R14 variance identity view0",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R14 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R14 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R14 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R14 audit identity view1",
+      "error": 1.3877787807814457e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R14 causal moment view1",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R14 variance identity view1",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R14 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R14 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R14 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R14 H0 influence derivative",
+      "error": 2.426205937544612e-13,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R14 target loss unbiasedness",
+      "error": 3.552713678800501e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R14 empirical allocation budget",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R15 audit identity view0",
+      "error": 6.938893903907228e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R15 causal moment view0",
+      "error": 8.326672684688674e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R15 variance identity view0",
+      "error": 8.881784197001252e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R15 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R15 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R15 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R15 audit identity view1",
+      "error": 4.163336342344337e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R15 causal moment view1",
+      "error": 5.551115123125783e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R15 variance identity view1",
+      "error": 5.329070518200751e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R15 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R15 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R15 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R15 H0 influence derivative",
+      "error": 2.0777780537772905e-13,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R15 target loss unbiasedness",
+      "error": 7.105427357601002e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R15 empirical allocation budget",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R16 audit identity view0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R16 causal moment view0",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R16 variance identity view0",
+      "error": 5.329070518200751e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R16 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R16 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R16 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R16 audit identity view1",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R16 causal moment view1",
+      "error": 5.551115123125783e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R16 variance identity view1",
+      "error": 7.105427357601002e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R16 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R16 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R16 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R16 H0 influence derivative",
+      "error": 8.267692086505463e-14,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R16 target loss unbiasedness",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R16 empirical allocation budget",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R17 audit identity view0",
+      "error": 1.3877787807814457e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R17 causal moment view0",
+      "error": 4.163336342344337e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R17 variance identity view0",
+      "error": 5.329070518200751e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R17 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R17 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R17 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R17 audit identity view1",
+      "error": 1.3877787807814457e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R17 causal moment view1",
+      "error": 4.163336342344337e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R17 variance identity view1",
+      "error": 5.329070518200751e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R17 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R17 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R17 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R17 H0 influence derivative",
+      "error": 1.4023699736187556e-13,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R17 target loss unbiasedness",
+      "error": 7.105427357601002e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R17 empirical allocation budget",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R18 audit identity view0",
+      "error": 1.3877787807814457e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R18 causal moment view0",
+      "error": 1.3877787807814457e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R18 variance identity view0",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R18 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R18 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R18 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R18 audit identity view1",
+      "error": 1.3877787807814457e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R18 causal moment view1",
+      "error": 1.3877787807814457e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R18 variance identity view1",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R18 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R18 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R18 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R18 H0 influence derivative",
+      "error": 3.155097710871857e-13,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R18 target loss unbiasedness",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R18 empirical allocation budget",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R19 audit identity view0",
+      "error": 1.3877787807814457e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R19 causal moment view0",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R19 variance identity view0",
+      "error": 1.0658141036401503e-14,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R19 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R19 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R19 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R19 audit identity view1",
+      "error": 1.3877787807814457e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R19 causal moment view1",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R19 variance identity view1",
+      "error": 1.0658141036401503e-14,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R19 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R19 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R19 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R19 H0 influence derivative",
+      "error": 2.133319562669378e-14,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R19 target loss unbiasedness",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R19 empirical allocation budget",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R20 audit identity view0",
+      "error": 1.8041124150158794e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R20 causal moment view0",
+      "error": 1.942890293094024e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R20 variance identity view0",
+      "error": 8.881784197001252e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R20 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R20 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R20 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R20 audit identity view1",
+      "error": 1.8041124150158794e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R20 causal moment view1",
+      "error": 1.942890293094024e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R20 variance identity view1",
+      "error": 8.881784197001252e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R20 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R20 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R20 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R20 H0 influence derivative",
+      "error": 2.0475565687405606e-12,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R20 target loss unbiasedness",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R20 empirical allocation budget",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R21 audit identity view0",
+      "error": 4.163336342344337e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R21 causal moment view0",
+      "error": 6.938893903907228e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R21 variance identity view0",
+      "error": 8.881784197001252e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R21 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R21 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R21 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R21 audit identity view1",
+      "error": 4.163336342344337e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R21 causal moment view1",
+      "error": 6.938893903907228e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R21 variance identity view1",
+      "error": 8.881784197001252e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R21 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R21 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R21 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R21 H0 influence derivative",
+      "error": 1.4839639933539317e-12,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R21 target loss unbiasedness",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R21 empirical allocation budget",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R22 audit identity view0",
+      "error": 6.938893903907228e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R22 causal moment view0",
+      "error": 6.938893903907228e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R22 variance identity view0",
+      "error": 7.105427357601002e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R22 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R22 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R22 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R22 audit identity view1",
+      "error": 6.938893903907228e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R22 causal moment view1",
+      "error": 6.938893903907228e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R22 variance identity view1",
+      "error": 7.105427357601002e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R22 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R22 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R22 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R22 H0 influence derivative",
+      "error": 8.242885540798994e-14,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R22 target loss unbiasedness",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R22 empirical allocation budget",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R23 audit identity view0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R23 causal moment view0",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R23 variance identity view0",
+      "error": 5.329070518200751e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R23 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R23 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R23 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R23 audit identity view1",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R23 causal moment view1",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R23 variance identity view1",
+      "error": 5.329070518200751e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R23 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R23 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R23 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R23 H0 influence derivative",
+      "error": 2.613590767419627e-13,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R23 target loss unbiasedness",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R23 empirical allocation budget",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R24 audit identity view0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R24 causal moment view0",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R24 variance identity view0",
+      "error": 5.329070518200751e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R24 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R24 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R24 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R24 audit identity view1",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R24 causal moment view1",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R24 variance identity view1",
+      "error": 5.329070518200751e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R24 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R24 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R24 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R24 H0 influence derivative",
+      "error": 1.3027534780107874e-13,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R24 target loss unbiasedness",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R24 empirical allocation budget",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R25 audit identity view0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R25 causal moment view0",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R25 variance identity view0",
+      "error": 8.881784197001252e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R25 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R25 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R25 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R25 audit identity view1",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R25 causal moment view1",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R25 variance identity view1",
+      "error": 8.881784197001252e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R25 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R25 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R25 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R25 H0 influence derivative",
+      "error": 2.6045658685358575e-13,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R25 target loss unbiasedness",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R25 empirical allocation budget",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R26 audit identity view0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R26 causal moment view0",
+      "error": 1.3877787807814457e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R26 variance identity view0",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R26 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R26 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R26 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R26 audit identity view1",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R26 causal moment view1",
+      "error": 1.3877787807814457e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R26 variance identity view1",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R26 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R26 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R26 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R26 H0 influence derivative",
+      "error": 7.650360379918286e-13,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R26 target loss unbiasedness",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R26 empirical allocation budget",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R27 audit identity view0",
+      "error": 3.469446951953614e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R27 causal moment view0",
+      "error": 4.163336342344337e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R27 variance identity view0",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R27 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R27 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R27 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R27 audit identity view1",
+      "error": 3.469446951953614e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R27 causal moment view1",
+      "error": 4.163336342344337e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R27 variance identity view1",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R27 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R27 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R27 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R27 H0 influence derivative",
+      "error": 2.357398130869992e-13,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R27 target loss unbiasedness",
+      "error": 7.105427357601002e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R27 empirical allocation budget",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R28 audit identity view0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R28 causal moment view0",
+      "error": 4.163336342344337e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R28 variance identity view0",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R28 range 0,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R28 range 0,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R28 range 0,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R28 audit identity view1",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R28 causal moment view1",
+      "error": 4.163336342344337e-17,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R28 variance identity view1",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R28 range 1,-1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R28 range 1,0.4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R28 range 1,1.5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R28 H0 influence derivative",
+      "error": 7.417243902407833e-14,
+      "tolerance": 1e-07
+    },
+    {
+      "name": "R28 target loss unbiasedness",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "R28 empirical allocation budget",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F01 frontier mean",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F01 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F01 exact FI increment",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F01 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F02 frontier mean",
+      "error": 5.421010862427522e-20,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F02 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F02 exact FI increment",
+      "error": 3.331516106822724e-16,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F02 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F03 frontier mean",
+      "error": 2.168404344971009e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F03 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F03 exact FI increment",
+      "error": 1.3326064427290896e-15,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F03 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F04 frontier mean",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F04 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F04 exact FI increment",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F04 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F05 frontier mean",
+      "error": 1.0842021724855044e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F05 frontier second moment",
+      "error": 4.336808689942018e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F05 exact FI increment",
+      "error": 1.3310512902379307e-15,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F05 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F06 frontier mean",
+      "error": 4.336808689942018e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F06 frontier second moment",
+      "error": 1.734723475976807e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F06 exact FI increment",
+      "error": 5.324205160951723e-15,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F06 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F07 frontier mean",
+      "error": 2.371692252312041e-20,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F07 frontier second moment",
+      "error": 1.3552527156068805e-20,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F07 exact FI increment",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F07 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F08 frontier mean",
+      "error": 1.6263032587282567e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F08 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F08 exact FI increment",
+      "error": 2.3262574050213203e-16,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F08 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F09 frontier mean",
+      "error": 7.589415207398531e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F09 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F09 exact FI increment",
+      "error": 9.293645497274183e-16,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F09 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F10 frontier mean",
+      "error": 3.9302328752599536e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F10 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F10 exact FI increment",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F10 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F11 frontier mean",
+      "error": 2.710505431213761e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F11 frontier second moment",
+      "error": 8.673617379884035e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F11 exact FI increment",
+      "error": 2.390841973183566e-15,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F11 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F12 frontier mean",
+      "error": 1.0842021724855044e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F12 frontier second moment",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F12 exact FI increment",
+      "error": 1.853484271445438e-15,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F12 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F13 frontier mean",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F13 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F13 exact FI increment",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F13 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F14 frontier mean",
+      "error": 2.168404344971009e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F14 frontier second moment",
+      "error": 4.336808689942018e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F14 exact FI increment",
+      "error": 2.7099633301275183e-16,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F14 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F15 frontier mean",
+      "error": 8.673617379884035e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F15 frontier second moment",
+      "error": 1.734723475976807e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F15 exact FI increment",
+      "error": 1.0839853320510073e-15,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F15 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F16 frontier mean",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F16 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F16 exact FI increment",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F16 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F17 frontier mean",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F17 frontier second moment",
+      "error": 4.336808689942018e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F17 exact FI increment",
+      "error": 6.6296794443143625e-15,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F17 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F18 frontier mean",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F18 frontier second moment",
+      "error": 1.734723475976807e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F18 exact FI increment",
+      "error": 2.651871777725745e-14,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F18 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F19 frontier mean",
+      "error": 5.421010862427522e-20,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F19 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F19 exact FI increment",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F19 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F20 frontier mean",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F20 frontier second moment",
+      "error": 4.336808689942018e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F20 exact FI increment",
+      "error": 7.882149793969617e-17,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F20 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F21 frontier mean",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F21 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F21 exact FI increment",
+      "error": 2.514915359297376e-15,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F21 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F22 frontier mean",
+      "error": 5.421010862427522e-20,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F22 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F22 exact FI increment",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F22 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F23 frontier mean",
+      "error": 2.168404344971009e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F23 frontier second moment",
+      "error": 4.336808689942018e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F23 exact FI increment",
+      "error": 2.3653930376899002e-14,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F23 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F24 frontier mean",
+      "error": 4.336808689942018e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F24 frontier second moment",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F24 exact FI increment",
+      "error": 1.840650028228641e-14,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F24 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F25 frontier mean",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F25 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F25 exact FI increment",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F25 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F26 frontier mean",
+      "error": 5.421010862427522e-20,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F26 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F26 exact FI increment",
+      "error": 3.331516106822724e-16,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F26 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F27 frontier mean",
+      "error": 2.168404344971009e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F27 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F27 exact FI increment",
+      "error": 1.3326064427290896e-15,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F27 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F28 frontier mean",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F28 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F28 exact FI increment",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F28 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F29 frontier mean",
+      "error": 1.0842021724855044e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F29 frontier second moment",
+      "error": 4.336808689942018e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F29 exact FI increment",
+      "error": 1.3310512902379307e-15,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F29 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F30 frontier mean",
+      "error": 4.336808689942018e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F30 frontier second moment",
+      "error": 1.734723475976807e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F30 exact FI increment",
+      "error": 5.324205160951723e-15,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F30 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F31 frontier mean",
+      "error": 2.371692252312041e-20,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F31 frontier second moment",
+      "error": 1.3552527156068805e-20,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F31 exact FI increment",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F31 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F32 frontier mean",
+      "error": 1.6263032587282567e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F32 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F32 exact FI increment",
+      "error": 2.3262574050213203e-16,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F32 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F33 frontier mean",
+      "error": 7.589415207398531e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F33 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F33 exact FI increment",
+      "error": 9.293645497274183e-16,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F33 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F34 frontier mean",
+      "error": 3.9302328752599536e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F34 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F34 exact FI increment",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F34 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F35 frontier mean",
+      "error": 2.710505431213761e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F35 frontier second moment",
+      "error": 8.673617379884035e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F35 exact FI increment",
+      "error": 2.390841973183566e-15,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F35 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F36 frontier mean",
+      "error": 1.0842021724855044e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F36 frontier second moment",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F36 exact FI increment",
+      "error": 1.853484271445438e-15,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F36 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F37 frontier mean",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F37 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F37 exact FI increment",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F37 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F38 frontier mean",
+      "error": 2.168404344971009e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F38 frontier second moment",
+      "error": 4.336808689942018e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F38 exact FI increment",
+      "error": 2.7099633301275183e-16,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F38 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F39 frontier mean",
+      "error": 8.673617379884035e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F39 frontier second moment",
+      "error": 1.734723475976807e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F39 exact FI increment",
+      "error": 1.0839853320510073e-15,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F39 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F40 frontier mean",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F40 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F40 exact FI increment",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F40 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F41 frontier mean",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F41 frontier second moment",
+      "error": 4.336808689942018e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F41 exact FI increment",
+      "error": 6.6296794443143625e-15,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F41 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F42 frontier mean",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F42 frontier second moment",
+      "error": 1.734723475976807e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F42 exact FI increment",
+      "error": 2.651871777725745e-14,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F42 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F43 frontier mean",
+      "error": 5.421010862427522e-20,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F43 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F43 exact FI increment",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F43 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F44 frontier mean",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F44 frontier second moment",
+      "error": 4.336808689942018e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F44 exact FI increment",
+      "error": 7.882149793969617e-17,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F44 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F45 frontier mean",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F45 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F45 exact FI increment",
+      "error": 2.514915359297376e-15,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F45 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F46 frontier mean",
+      "error": 5.421010862427522e-20,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F46 frontier second moment",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F46 exact FI increment",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F46 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F47 frontier mean",
+      "error": 2.168404344971009e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F47 frontier second moment",
+      "error": 4.336808689942018e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F47 exact FI increment",
+      "error": 2.3653930376899002e-14,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F47 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F48 frontier mean",
+      "error": 4.336808689942018e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F48 frontier second moment",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "F48 exact FI increment",
+      "error": 1.840650028228641e-14,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "F48 FI monotonicity",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 0",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 1",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 2",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 3",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 4",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 5",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 6",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 7",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 8",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 9",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 10",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 11",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 12",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 13",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 14",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 15",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 16",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 17",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 18",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 19",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 20",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 21",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 22",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 23",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 24",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 25",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 26",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 27",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 28",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "inversion grid 29",
+      "error": 0.0,
+      "tolerance": 1e-08
+    }
+  ],
+  "scope": "Finite-support identities, analytic derivatives, policy budget, Fisher information, and exact-inversion membership. Not a formal proof checker."
+}

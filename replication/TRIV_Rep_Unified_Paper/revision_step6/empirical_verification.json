@@ -1,0 +1,239 @@
+{
+  "status": "passed",
+  "scope": "Saved-record reaggregation, not a new experiment or verification of asymptotic hypotheses.",
+  "new_datasets": 0,
+  "summary_fields_compared": 3012,
+  "input_sha256": {
+    "stage6/results/mar_replications.csv.gz": "bdf0a49c86dfa70b5cb857e0438393807174b961aa3cbd805f3d02a59545cd4b",
+    "stage6/results/mnar_replications.csv.gz": "4e6cea818851c7172c940ff539b3c5d12e31157c7008632b207b42b218d78434",
+    "stage6/results/projection_replications.csv.gz": "98b6463ff953a98b2f673b914414ce6567a2d99be7fe0501556a0181031cd903",
+    "stage7/results/rich_replications.csv.gz": "1f3aff0eebee85ad9af2bfe172d819d4320729f7e88dcb047fc329450298fba0",
+    "stage7/results/projection_replications.csv.gz": "df1af0cee9ce37d24ef1db299345e1f65c4834de953a674a9289be3571f80ad0",
+    "stage8/results/rich_replications.csv.gz": "2ec7887a355c383abd8c0e7428f64d73d178c39cd1c4265d5cf0d423b482a9c0",
+    "stage8/results/projection_replications.csv.gz": "e02d96a33945fe676aead5185e477be5a8956b2f65e4c8aa7caa64801de7040c"
+  },
+  "aggregates": {
+    "stage6_mar": {
+      "independent_datasets": 42000,
+      "method_evaluations": 252000,
+      "failed": 26233,
+      "failure_reasons": {
+        "label-domain check failed": 25845,
+        "full-covariate label-domain check failed": 388
+      }
+    },
+    "stage6_mnar": {
+      "independent_datasets": 24000,
+      "method_evaluations": 122000,
+      "failed": 4583,
+      "failure_reasons": {
+        "recovery critic Gram gate": 4583
+      }
+    },
+    "stage6_projection": {
+      "independent_datasets": 7500,
+      "method_evaluations": 22500,
+      "failed": 0,
+      "failure_reasons": {}
+    },
+    "stage7_rich": {
+      "independent_datasets": 24000,
+      "method_evaluations": 124000,
+      "failed": 44228,
+      "failure_reasons": {
+        "affine recovery strength gate": 39670,
+        "recovery critic Gram gate": 4434,
+        "Singular matrix": 124
+      }
+    },
+    "stage7_projection": {
+      "independent_datasets": 3000,
+      "method_evaluations": 9000,
+      "failed": 0,
+      "failure_reasons": {}
+    },
+    "stage8_rich": {
+      "independent_datasets": 14000,
+      "method_evaluations": 60000,
+      "failed": 19182,
+      "failure_reasons": {
+        "affine recovery strength gate": 11356,
+        "pooled recovery strength gate": 6722,
+        "recovery critic Gram gate": 965,
+        "Singular matrix": 130,
+        "pooled slope zero": 8,
+        "selected fit unavailable": 1
+      }
+    },
+    "stage8_projection": {
+      "independent_datasets": 1500,
+      "method_evaluations": 4500,
+      "failed": 0,
+      "failure_reasons": {}
+    }
+  },
+  "stage8_original_24_cell_fallback": {
+    "saturated": {
+      "n": 12000,
+      "failed": 9461,
+      "rate": 0.7884166666666667
+    },
+    "pooled_A": {
+      "n": 12000,
+      "failed": 3090,
+      "rate": 0.2575
+    },
+    "pooled_selected": {
+      "n": 12000,
+      "failed": 1020,
+      "rate": 0.085
+    }
+  },
+  "paired_comparisons": [
+    {
+      "study": "stage6_mnar",
+      "cell_id": "R11",
+      "first": "joint",
+      "second": "sequential",
+      "outcome": "cover",
+      "all_pairs": 1000,
+      "used_pairs": 1000,
+      "finite_pairs_only": false,
+      "difference": 0.194,
+      "mcse": 0.01626741001599913
+    },
+    {
+      "study": "stage6_mnar",
+      "cell_id": "R12",
+      "first": "joint",
+      "second": "sequential",
+      "outcome": "cover",
+      "all_pairs": 1000,
+      "used_pairs": 1000,
+      "finite_pairs_only": false,
+      "difference": -0.119,
+      "mcse": 0.0115313473615173
+    },
+    {
+      "study": "stage7_rich",
+      "cell_id": "R12",
+      "first": "repaired_full",
+      "second": "joint",
+      "outcome": "cover",
+      "all_pairs": 1000,
+      "used_pairs": 1000,
+      "finite_pairs_only": false,
+      "difference": 0.137,
+      "mcse": 0.013653476385793378
+    },
+    {
+      "study": "stage7_rich",
+      "cell_id": "R08",
+      "first": "repaired_full",
+      "second": "repaired_omit_training",
+      "outcome": "cover",
+      "all_pairs": 1000,
+      "used_pairs": 1000,
+      "finite_pairs_only": false,
+      "difference": 0.517,
+      "mcse": 0.015810153729833274
+    },
+    {
+      "study": "stage7_rich",
+      "cell_id": "R10",
+      "first": "repaired_full",
+      "second": "repaired_omit_training",
+      "outcome": "cover",
+      "all_pairs": 1000,
+      "used_pairs": 1000,
+      "finite_pairs_only": false,
+      "difference": 0.484,
+      "mcse": 0.015811198373114985
+    },
+    {
+      "study": "stage7_rich",
+      "cell_id": "R12",
+      "first": "repaired_full",
+      "second": "repaired_omit_training",
+      "outcome": "cover",
+      "all_pairs": 1000,
+      "used_pairs": 1000,
+      "finite_pairs_only": false,
+      "difference": 0.504,
+      "mcse": 0.01581879370351084
+    },
+    {
+      "study": "stage8_rich",
+      "cell_id": "R06",
+      "first": "saturated",
+      "second": "pooled_selected",
+      "outcome": "finite_width",
+      "all_pairs": 500,
+      "used_pairs": 53,
+      "finite_pairs_only": true,
+      "difference": 0.3620770297752713,
+      "mcse": 0.009200877964784878
+    },
+    {
+      "study": "stage8_rich",
+      "cell_id": "R10",
+      "first": "saturated",
+      "second": "pooled_selected",
+      "outcome": "finite_width",
+      "all_pairs": 500,
+      "used_pairs": 500,
+      "finite_pairs_only": true,
+      "difference": 0.7025715696996949,
+      "mcse": 0.003903563355456627
+    },
+    {
+      "study": "stage8_rich",
+      "cell_id": "R12",
+      "first": "saturated",
+      "second": "pooled_selected",
+      "outcome": "finite_width",
+      "all_pairs": 500,
+      "used_pairs": 494,
+      "finite_pairs_only": true,
+      "difference": 0.18430353628301221,
+      "mcse": 0.0007888153382150687
+    },
+    {
+      "study": "stage7_projection",
+      "cell_id": "P15",
+      "first": "projection_CP",
+      "second": "coherent_CP",
+      "outcome": "width",
+      "all_pairs": 200,
+      "used_pairs": 200,
+      "finite_pairs_only": false,
+      "difference": 0.6660629048731382,
+      "mcse": 0.007948052065659713
+    },
+    {
+      "study": "stage8_projection",
+      "cell_id": "P15",
+      "first": "fixed_UL",
+      "second": "adaptive_UL",
+      "outcome": "width",
+      "all_pairs": 100,
+      "used_pairs": 100,
+      "finite_pairs_only": false,
+      "difference": 0.6264859201047069,
+      "mcse": 0.011419469467328632
+    },
+    {
+      "study": "stage8_projection",
+      "cell_id": "P15",
+      "first": "adaptive_UL",
+      "second": "coherent_CP",
+      "outcome": "width",
+      "all_pairs": 100,
+      "used_pairs": 100,
+      "finite_pairs_only": false,
+      "difference": 0.04962735898352359,
+      "mcse": 0.00527276290820127
+    }
+  ],
+  "boundary_uncertainty": "Report cellwise Wilson intervals; no pooled binomial confidence claim for nonidentically distributed cells."
+}

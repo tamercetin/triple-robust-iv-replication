@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "post_confirmatory": true,
+  "new_independent_datasets": 0,
+  "original_datasets_replayed": 24000,
+  "all_method_sets_identical": 124000,
+  "scientific_fields_identical": 3670210,
+  "seconds": 43.04095482826233,
+  "original_sha256": "d1c53dc341d0d29ea6e82afb82f0294a9a2ccace117cdadf0c5c4a27e8b54f94",
+  "feasible_sha256": "9d24bd3c844fbd52a363cfae838e03bb20c48f10365a0eeb611963e8a4fd012d",
+  "interpretation": "Data-only guard refactor; no confidence set, failure classification, or numerical scientific result changed. Original frozen source and results retained."
+}

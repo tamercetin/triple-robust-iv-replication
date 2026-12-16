@@ -1,0 +1,13 @@
+{
+  "source": "results/summary.csv",
+  "source_sha256": "aac28c781ae7f3ac4eca73cb4b91e26ac001ef3e460f86f117528e0425e92b7b",
+  "figures": [
+    "inference_growth.pdf",
+    "inference_growth.png",
+    "learning_errors.pdf",
+    "learning_errors.png"
+  ],
+  "color": "black and gray only",
+  "base_font_points": 9,
+  "log_tick_exponent_points": 6.3
+}

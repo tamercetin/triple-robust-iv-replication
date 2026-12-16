@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "numeric_max_errors": {
+    "labels_q": 0,
+    "labels_bridge": 0,
+    "labels_evaluation": 0,
+    "d": 0,
+    "r": 0,
+    "regularization": 8.977193988179977e-17,
+    "failure": 0,
+    "alignment": 4.163336342344337e-17,
+    "leakage": 9.020562075079397e-17,
+    "training_variance_share": 8.326672684688674e-17,
+    "log_variance_share": 8.326672684688674e-17,
+    "cover": 0,
+    "reject_false": 0,
+    "bounded": 0,
+    "bounded_length": 8.881784197001252e-16,
+    "root": 2.220446049250313e-16,
+    "absolute_error": 9.71445146547012e-17
+  },
+  "matched_rows": 5,
+  "excluded": "unrecoverable original timing"
+}

@@ -1,0 +1,7 @@
+Source-member hashes and three original implementation freezes verified.
+MAR rejection counts: proxy 81/1000 to 301/1000; conditional IV 120/1000 to 520/1000.
+Affine coverage: same archived intercept and slope in each pair, denominator 1000 per cell.
+Mixed alignment: 11.912 to 8.327; both 0/997 successful, 3/1000 overall, same three full-line returns.
+Bias allowance: 13,999 full intervals plus one full-interval fallback. R09: 96.4%, mean 3838 new measurements.
+Criteo: both table panels, mask counts, all four paired intervals and reported changes verified.
+JTPA: earlier cohort, fold sensitivity, primary held-out estimates and common target checked in three splits.

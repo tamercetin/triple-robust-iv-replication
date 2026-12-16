@@ -1,0 +1,13 @@
+{
+  "frozen_utc": "2026-10-06T20:52:51.932398+00:00",
+  "hashes": {
+    "stage9/code/run_stage9.py": "714cb78448c6878f84a39e3103a039f7007f2b9d6913afe5b136df6101b288da",
+    "stage9/code/audit_recovery.py": "14344c75c645e86c58c88e9be71c162e4815c129a57bdcd1b2c3ec55603524ca",
+    "stage9/code/check_stage9.py": "b23c4b5a5e3d10afcc2d423f8af24c2755d11ebeabd396147009214c1aba2557",
+    "stage9/protocols/frontier_cells.csv": "107fe730ffe9ee4fbe784160fed50071cb4104d086354fb5e01ab69159da7e27",
+    "stage9/protocols/rich_cells.csv": "fe60c6881f08c6370ab3a0f1facefafad367b34a3875e89d4adf7e4f205b716c",
+    "stage9/protocols/protocol.json": "2e9de58f425156126e2ad4046278e3244a3cf840728bb1ae8e15ce3c395b21d4",
+    "stage9/theory.tex": "063f43c141ad6d2fe8276f0e597c83285c2ed0987bbf54858afbd1418a6e27bb"
+  },
+  "diagnostic_correction": "Failure rows now override defaults after construction; frontier range uses known design support directly. No confirmatory data inspected before freezing."
+}

@@ -1,0 +1,161 @@
+{
+  "rich": {
+    "rows": 124000,
+    "datasets": 24000,
+    "cells": 24,
+    "unique_keys": true,
+    "all_expected_replications": true,
+    "failures": 44228
+  },
+  "projection": {
+    "rows": 9000,
+    "datasets": 3000,
+    "cells": 15,
+    "unique_keys": true,
+    "all_expected_replications": true,
+    "failures": 0
+  }
+}
+cell_id                 method  coverage  failure_rate  coverage_success  median_width  unbounded
+    R01                  joint     0.865         0.003          0.864594     10.289572      0.308
+    R01          repaired_full     1.000         1.000               NaN           inf      1.000
+    R01 repaired_omit_training     1.000         1.000               NaN           inf      1.000
+    R01             sequential     0.826         0.003          0.825476     12.896971      0.354
+    R02                  joint     0.613         0.000          0.613000      7.440987      0.341
+    R02          repaired_full     0.995         0.859          0.964539           inf      0.993
+    R02 repaired_omit_training     0.928         0.859          0.489362           inf      0.989
+    R02             sequential     0.661         0.000          0.661000      8.879497      0.366
+    R03                  joint     0.883         0.000          0.883000      3.800954      0.020
+    R03          repaired_full     1.000         1.000               NaN           inf      1.000
+    R03 repaired_omit_training     1.000         1.000               NaN           inf      1.000
+    R03             sequential     0.789         0.000          0.789000      1.813448      0.000
+    R04                  joint     0.672         0.001          0.671672      1.427845      0.003
+    R04          repaired_full     0.986         0.863          0.897810           inf      0.863
+    R04 repaired_omit_training     0.927         0.863          0.467153           inf      0.863
+    R04             sequential     0.870         0.001          0.869870      1.193016      0.001
+    R05                  joint     0.822         0.012          0.819838      0.711367      0.012
+    R05          repaired_full     1.000         1.000               NaN           inf      1.000
+    R05 repaired_omit_training     1.000         1.000               NaN           inf      1.000
+    R05             sequential     0.694         0.012          0.690283      0.442351      0.012
+    R06                  joint     0.776         0.009          0.773966      0.358252      0.009
+    R06          repaired_full     0.994         0.910          0.933333           inf      0.910
+    R06 repaired_omit_training     0.945         0.910          0.388889           inf      0.910
+    R06             sequential     0.916         0.009          0.915237      0.348447      0.009
+    R07                  joint     0.879         0.000          0.879000     15.733194      0.316
+    R07          repaired_full     1.000         1.000               NaN           inf      1.000
+    R07 repaired_omit_training     1.000         1.000               NaN           inf      1.000
+    R07             sequential     0.763         0.000          0.763000     21.201453      0.354
+    R08                  joint     0.606         0.000          0.606000      7.168446      0.326
+    R08          repaired_full     0.956         0.000          0.956000           inf      0.962
+    R08 repaired_omit_training     0.439         0.000          0.439000           inf      0.923
+    R08             sequential     0.654         0.000          0.654000      8.797594      0.342
+    R09                  joint     0.886         0.000          0.886000      3.353113      0.000
+    R09          repaired_full     1.000         1.000               NaN           inf      1.000
+    R09 repaired_omit_training     1.000         1.000               NaN           inf      1.000
+    R09             sequential     0.611         0.000          0.611000      1.204163      0.000
+    R10                  joint     0.654         0.000          0.654000      0.774521      0.000
+    R10          repaired_full     0.961         0.001          0.960961      1.087232      0.001
+    R10 repaired_omit_training     0.477         0.001          0.476476      0.333621      0.001
+    R10             sequential     0.922         0.000          0.922000      0.719000      0.000
+    R11                  joint     0.785         0.000          0.785000      0.557188      0.000
+    R11          repaired_full     1.000         1.000               NaN           inf      1.000
+    R11 repaired_omit_training     1.000         1.000               NaN           inf      1.000
+    R11             sequential     0.568         0.000          0.568000      0.301925      0.000
+    R12                  joint     0.818         0.000          0.818000      0.196625      0.000
+    R12          repaired_full     0.955         0.020          0.954082      0.291472      0.020
+    R12 repaired_omit_training     0.451         0.020          0.439796      0.087194      0.020
+    R12             sequential     0.937         0.000          0.937000      0.204563      0.000
+    R13                  joint     0.758         0.021          0.752809      0.349952      0.021
+    R13          repaired_full     0.995         0.889          0.954955           inf      0.889
+    R13 repaired_omit_training     0.915         0.889          0.234234           inf      0.889
+    R13             sequential     0.906         0.021          0.903984      0.348017      0.021
+    R14                  joint     0.781         0.013          0.778116      0.369540      0.013
+    R14          repaired_full     0.994         0.894          0.943396           inf      0.894
+    R14 repaired_omit_training     0.959         0.894          0.613208           inf      0.894
+    R14             sequential     0.902         0.013          0.900709      0.353682      0.013
+    R15                  joint     0.766         0.016          0.762195      0.357422      0.016
+    R15          repaired_full     0.996         0.905          0.957895           inf      0.905
+    R15 repaired_omit_training     0.950         0.905          0.473684           inf      0.905
+    R15             sequential     0.891         0.016          0.889228      0.348580      0.016
+    R16                  joint     0.754         0.015          0.750254      0.356042      0.015
+    R16          repaired_full     0.994         0.891          0.944954           inf      0.891
+    R16 repaired_omit_training     0.941         0.891          0.458716           inf      0.891
+    R16             sequential     0.907         0.015          0.905584      0.349143      0.015
+    R17                  joint     0.795         0.013          0.792300      0.523912      0.013
+    R17          repaired_full     1.000         1.000               NaN           inf      1.000
+    R17 repaired_omit_training     1.000         1.000               NaN           inf      1.000
+    R17             sequential     0.693         0.013          0.688956      0.362404      0.013
+    R18                  joint     0.725         0.003          0.724173      0.307836      0.003
+    R18          repaired_full     0.993         0.776          0.968750           inf      0.776
+    R18 repaired_omit_training     0.889         0.776          0.504464           inf      0.776
+    R18             sequential     0.915         0.003          0.914744      0.313442      0.003
+    R19                  joint     0.736         0.040          0.725000      0.464954      0.040
+    R19          repaired_full     1.000         0.996          1.000000           inf      0.996
+    R19 repaired_omit_training     0.999         0.996          0.750000           inf      0.996
+    R19             sequential     0.892         0.040          0.887500      0.452411      0.040
+    R20                  joint     0.749         0.046          0.736897      0.178094      0.046
+    R20          repaired_full     1.000         1.000               NaN           inf      1.000
+    R20 repaired_omit_training     1.000         1.000               NaN           inf      1.000
+    R20             sequential     0.894         0.046          0.888889      0.175525      0.046
+    R21                  joint     0.963         0.863          0.729927           inf      0.863
+    R21          repaired_full     1.000         1.000               NaN           inf      1.000
+    R21 repaired_omit_training     1.000         1.000               NaN           inf      1.000
+    R21             sequential     0.979         0.863          0.846715           inf      0.863
+    R22                  joint     0.770         0.012          0.767206      0.493338      0.012
+    R22          repaired_full     1.000         1.000               NaN           inf      1.000
+    R22 repaired_omit_training     1.000         1.000               NaN           inf      1.000
+    R22             sequential     0.699         0.012          0.695344      0.349882      0.012
+    R23                  joint     0.632         0.018          0.625255      0.368987      0.018
+    R23          repaired_full     1.000         1.000               NaN           inf      1.000
+    R23 repaired_omit_training     1.000         1.000               NaN           inf      1.000
+    R23             sequential     0.823         0.018          0.819756      0.358363      0.018
+    R24                  joint     0.817         0.008          0.815524      0.352326      0.008
+    R24          repaired_full     0.952         0.017          0.951170      0.330607      0.017
+    R24 repaired_omit_training     0.726         0.017          0.721261      0.174048      0.017
+    R24             sequential     0.934         0.008          0.933468      0.346667      0.008
+cell_id        method  coverage  whole_set_coverage  full_space  median_width  failure_rate
+    P01   coherent_CP       1.0                 1.0         1.0      3.000000           0.0
+    P01   coherent_UL       1.0                 1.0         1.0      3.000000           0.0
+    P01 projection_CP       1.0                 1.0         1.0      3.000000           0.0
+    P02   coherent_CP       1.0                 1.0         1.0      3.000000           0.0
+    P02   coherent_UL       1.0                 1.0         1.0      3.000000           0.0
+    P02 projection_CP       1.0                 1.0         1.0      3.000000           0.0
+    P03   coherent_CP       1.0                 1.0         1.0      3.000000           0.0
+    P03   coherent_UL       1.0                 1.0         1.0      3.000000           0.0
+    P03 projection_CP       1.0                 1.0         1.0      3.000000           0.0
+    P04   coherent_CP       1.0                 1.0         1.0      3.000000           0.0
+    P04   coherent_UL       1.0                 1.0         1.0      3.000000           0.0
+    P04 projection_CP       1.0                 1.0         1.0      3.000000           0.0
+    P05   coherent_CP       1.0                 1.0         1.0      3.000000           0.0
+    P05   coherent_UL       1.0                 1.0         1.0      3.000000           0.0
+    P05 projection_CP       1.0                 1.0         1.0      3.000000           0.0
+    P06   coherent_CP       1.0                 1.0         1.0      3.000000           0.0
+    P06   coherent_UL       1.0                 1.0         1.0      3.000000           0.0
+    P06 projection_CP       1.0                 1.0         1.0      3.000000           0.0
+    P07   coherent_CP       1.0                 1.0         1.0      3.000000           0.0
+    P07   coherent_UL       1.0                 1.0         1.0      3.000000           0.0
+    P07 projection_CP       1.0                 1.0         1.0      3.000000           0.0
+    P08   coherent_CP       1.0                 1.0         1.0      3.000000           0.0
+    P08   coherent_UL       1.0                 1.0         1.0      3.000000           0.0
+    P08 projection_CP       1.0                 1.0         1.0      3.000000           0.0
+    P09   coherent_CP       1.0                 1.0         1.0      3.000000           0.0
+    P09   coherent_UL       1.0                 1.0         1.0      3.000000           0.0
+    P09 projection_CP       1.0                 1.0         1.0      3.000000           0.0
+    P10   coherent_CP       1.0                 1.0         1.0      3.000000           0.0
+    P10   coherent_UL       1.0                 1.0         1.0      3.000000           0.0
+    P10 projection_CP       1.0                 1.0         1.0      3.000000           0.0
+    P11   coherent_CP       1.0                 1.0         1.0      3.000000           0.0
+    P11   coherent_UL       1.0                 1.0         1.0      3.000000           0.0
+    P11 projection_CP       1.0                 1.0         1.0      3.000000           0.0
+    P12   coherent_CP       1.0                 1.0         1.0      3.000000           0.0
+    P12   coherent_UL       1.0                 1.0         1.0      3.000000           0.0
+    P12 projection_CP       1.0                 1.0         1.0      3.000000           0.0
+    P13   coherent_CP       1.0                 1.0         1.0      3.000000           0.0
+    P13   coherent_UL       1.0                 1.0         1.0      3.000000           0.0
+    P13 projection_CP       1.0                 1.0         1.0      3.000000           0.0
+    P14   coherent_CP       1.0                 1.0         1.0      3.000000           0.0
+    P14   coherent_UL       1.0                 1.0         1.0      3.000000           0.0
+    P14 projection_CP       1.0                 1.0         1.0      3.000000           0.0
+    P15   coherent_CP       1.0                 1.0         0.0      2.326644           0.0
+    P15   coherent_UL       1.0                 1.0         1.0      3.000000           0.0
+    P15 projection_CP       1.0                 1.0         1.0      3.000000           0.0

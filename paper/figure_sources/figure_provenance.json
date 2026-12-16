@@ -1,0 +1,453 @@
+{
+  "files": {
+    "fig03_fig05_audit.json": {
+      "sha256": "92a9613fafb1ea7a85ca7451eb2fa30798226807f36a6719df72ce03c5b68025",
+      "bytes": 928
+    },
+    "fig04_paired.csv": {
+      "sha256": "e9fb6e4cc9d7bec2c0cb9897d9658cac6d84a899f7200413654e432f9af14042",
+      "bytes": 2059
+    },
+    "fig05_normal_quantiles.csv": {
+      "sha256": "841059382abd79401ef3e3e4b2b1403f598e16347c744547f465b48c134cdba8",
+      "bytes": 1164225
+    },
+    "mnar_summary.csv": {
+      "sha256": "0159aa775de9b99dca2bfb302d7dfb083858234ff43c968a760884a7614c9696",
+      "bytes": 230780
+    },
+    "paired_comparisons.csv": {
+      "sha256": "35d1f836bc0bc368e08fb017d031a4ff47e73aa968f08ca3f95ce10b4ebdc2ea",
+      "bytes": 1259
+    },
+    "projection_paired.csv": {
+      "sha256": "682723c6029da52284c1bf60c1c4123c3fd29b16dec3e6a155c4007f90e4119f",
+      "bytes": 2297
+    },
+    "projection_summary.csv": {
+      "sha256": "f9fcbaff4438de5ec17c84e60db49bb8dfb8f138575d12ce81ba203aeb781060",
+      "bytes": 5371
+    },
+    "recomputed_cell_summary.csv": {
+      "sha256": "8a6c0f99a66a44a7ba79e70bc36a6604d62dcb2b047222ad0ae701168aefbbb7",
+      "bytes": 108681
+    },
+    "rich_paired.csv": {
+      "sha256": "394dc5acd7422653ec322b4f0171bc84e6d8642c20878499489b3ee95693d876",
+      "bytes": 18673
+    },
+    "rich_summary.csv": {
+      "sha256": "726bba826a2db65e91edb131c6348fd9b47790150954be58250250ac4533760a",
+      "bytes": 15596
+    },
+    "summary.csv": {
+      "sha256": "aac28c781ae7f3ac4eca73cb4b91e26ac001ef3e460f86f117528e0425e92b7b",
+      "bytes": 74209
+    }
+  },
+  "figures": {
+    "mnar_score_qq": {
+      "title": "Normal-quantile diagnostics of the evaluated moment",
+      "source": "fig05_normal_quantiles.csv",
+      "rows": 11948,
+      "all_order_statistics_drawn": true,
+      "axes": {
+        "quantile_rows": 11948,
+        "cells": [
+          "B0",
+          "B3",
+          "R5"
+        ],
+        "x_limits": [
+          -3.55,
+          3.55
+        ],
+        "y_limits": [
+          -5.887147800397423,
+          6.6403490815460575
+        ],
+        "all_order_statistics_within_axes": true,
+        "all_panels_share_axes": true,
+        "plotting_positions": "(rank - 0.5) / successful_fits"
+      },
+      "conditional_on_success": true,
+      "successful_per_method": {
+        "B0": 987,
+        "B3": 1000,
+        "R5": 1000
+      },
+      "lower_row": "Exact conditional bias subtracted AND exact conditional evaluation variance used"
+    },
+    "joint_budget_diagnostics": {
+      "title": "Original joint MNAR information-budget contrasts",
+      "source": "mnar_summary.csv",
+      "records": [
+        {
+          "cell_id": "R14",
+          "coverage": 0.8,
+          "failed_frequency": 0.012,
+          "successful": 988,
+          "rms_standardized_bias": 1.2248371907578592,
+          "variance_ratio": 1.0007149680810576
+        },
+        {
+          "cell_id": "R06",
+          "coverage": 0.798,
+          "failed_frequency": 0.016,
+          "successful": 984,
+          "rms_standardized_bias": 1.2713088661578158,
+          "variance_ratio": 0.9965945313304
+        },
+        {
+          "cell_id": "R13",
+          "coverage": 0.754,
+          "failed_frequency": 0.015,
+          "successful": 985,
+          "rms_standardized_bias": 1.3651292815847273,
+          "variance_ratio": 1.000049774743988
+        },
+        {
+          "cell_id": "R23",
+          "coverage": 0.637,
+          "failed_frequency": 0.018,
+          "successful": 982,
+          "rms_standardized_bias": 1.9216543230663592,
+          "variance_ratio": 0.9971946192482837
+        },
+        {
+          "cell_id": "R06",
+          "coverage": 0.798,
+          "failed_frequency": 0.016,
+          "successful": 984,
+          "rms_standardized_bias": 1.2713088661578158,
+          "variance_ratio": 0.9965945313304
+        },
+        {
+          "cell_id": "R24",
+          "coverage": 0.811,
+          "failed_frequency": 0.015,
+          "successful": 985,
+          "rms_standardized_bias": 1.0742707123704038,
+          "variance_ratio": 0.9994695113268097
+        }
+      ],
+      "coverage_intervals": "Pointwise 95% Wilson; all 1000 replications",
+      "bias_variance": "Successful fits only",
+      "rms_derivation": "sqrt(mean**2 + (n-1)/n * sample_sd**2)",
+      "no_rms_intervals": true,
+      "constant_expected_outcomes_left": 8000,
+      "constant_evaluation_expected_outcomes": 2000
+    },
+    "pooled_recovery_comparison": {
+      "title": "Pooled recovery under favorable and adverse designs",
+      "source": "rich_summary.csv",
+      "records": [
+        {
+          "cell_id": "R06",
+          "method": "saturated",
+          "reps": "500",
+          "coverage": "0.996",
+          "failed": "447",
+          "successful": "53",
+          "failure_rate": "0.894",
+          "median_width": "inf"
+        },
+        {
+          "cell_id": "R09",
+          "method": "saturated",
+          "reps": "500",
+          "coverage": "1.0",
+          "failed": "500",
+          "successful": "0",
+          "failure_rate": "1.0",
+          "median_width": "inf"
+        },
+        {
+          "cell_id": "R12",
+          "method": "saturated",
+          "reps": "500",
+          "coverage": "0.934",
+          "failed": "6",
+          "successful": "494",
+          "failure_rate": "0.012",
+          "median_width": "0.288573127025901"
+        },
+        {
+          "cell_id": "R19",
+          "method": "saturated",
+          "reps": "500",
+          "coverage": "1.0",
+          "failed": "499",
+          "successful": "1",
+          "failure_rate": "0.998",
+          "median_width": "inf"
+        },
+        {
+          "cell_id": "R25",
+          "method": "saturated",
+          "reps": "500",
+          "coverage": "1.0",
+          "failed": "491",
+          "successful": "9",
+          "failure_rate": "0.982",
+          "median_width": "inf"
+        },
+        {
+          "cell_id": "R27",
+          "method": "saturated",
+          "reps": "500",
+          "coverage": "1.0",
+          "failed": "500",
+          "successful": "0",
+          "failure_rate": "1.0",
+          "median_width": "inf"
+        },
+        {
+          "cell_id": "R28",
+          "method": "saturated",
+          "reps": "500",
+          "coverage": "1.0",
+          "failed": "500",
+          "successful": "0",
+          "failure_rate": "1.0",
+          "median_width": "inf"
+        },
+        {
+          "cell_id": "R06",
+          "method": "pooled_A",
+          "reps": "500",
+          "coverage": "0.952",
+          "failed": "0",
+          "successful": "500",
+          "failure_rate": "0.0",
+          "median_width": "0.5750229473983527"
+        },
+        {
+          "cell_id": "R09",
+          "method": "pooled_A",
+          "reps": "500",
+          "coverage": "0.982",
+          "failed": "180",
+          "successful": "320",
+          "failure_rate": "0.36",
+          "median_width": "5.486580275887279"
+        },
+        {
+          "cell_id": "R12",
+          "method": "pooled_A",
+          "reps": "500",
+          "coverage": "0.94",
+          "failed": "0",
+          "successful": "500",
+          "failure_rate": "0.0",
+          "median_width": "0.2806927521358127"
+        },
+        {
+          "cell_id": "R19",
+          "method": "pooled_A",
+          "reps": "500",
+          "coverage": "0.958",
+          "failed": "1",
+          "successful": "499",
+          "failure_rate": "0.002",
+          "median_width": "0.9797527005208735"
+        },
+        {
+          "cell_id": "R25",
+          "method": "pooled_A",
+          "reps": "500",
+          "coverage": "0.938",
+          "failed": "0",
+          "successful": "500",
+          "failure_rate": "0.0",
+          "median_width": "0.508673992978212"
+        },
+        {
+          "cell_id": "R27",
+          "method": "pooled_A",
+          "reps": "500",
+          "coverage": "0.95",
+          "failed": "0",
+          "successful": "500",
+          "failure_rate": "0.0",
+          "median_width": "0.9845968460612622"
+        },
+        {
+          "cell_id": "R28",
+          "method": "pooled_A",
+          "reps": "500",
+          "coverage": "1.0",
+          "failed": "500",
+          "successful": "0",
+          "failure_rate": "1.0",
+          "median_width": "inf"
+        },
+        {
+          "cell_id": "R06",
+          "method": "pooled_selected",
+          "reps": "500",
+          "coverage": "0.962",
+          "failed": "0",
+          "successful": "500",
+          "failure_rate": "0.0",
+          "median_width": "0.2127132232377925"
+        },
+        {
+          "cell_id": "R09",
+          "method": "pooled_selected",
+          "reps": "500",
+          "coverage": "0.616",
+          "failed": "0",
+          "successful": "500",
+          "failure_rate": "0.0",
+          "median_width": "1.1874292913945304"
+        },
+        {
+          "cell_id": "R12",
+          "method": "pooled_selected",
+          "reps": "500",
+          "coverage": "0.954",
+          "failed": "0",
+          "successful": "500",
+          "failure_rate": "0.0",
+          "median_width": "0.10600272411223813"
+        },
+        {
+          "cell_id": "R19",
+          "method": "pooled_selected",
+          "reps": "500",
+          "coverage": "0.568",
+          "failed": "0",
+          "successful": "500",
+          "failure_rate": "0.0",
+          "median_width": "0.278765272070801"
+        },
+        {
+          "cell_id": "R25",
+          "method": "pooled_selected",
+          "reps": "500",
+          "coverage": "1.0",
+          "failed": "491",
+          "successful": "9",
+          "failure_rate": "0.982",
+          "median_width": "inf"
+        },
+        {
+          "cell_id": "R27",
+          "method": "pooled_selected",
+          "reps": "500",
+          "coverage": "0.87",
+          "failed": "0",
+          "successful": "500",
+          "failure_rate": "0.0",
+          "median_width": "0.35196858991713764"
+        },
+        {
+          "cell_id": "R28",
+          "method": "pooled_selected",
+          "reps": "500",
+          "coverage": "0.86",
+          "failed": "123",
+          "successful": "377",
+          "failure_rate": "0.246",
+          "median_width": "0.5584924100376761"
+        }
+      ],
+      "coverage_failure_intervals": "Pointwise 95% Wilson, 500 replications per cell/method",
+      "median_diameter": "Unconditional, infinity explicitly retained; no diameter uncertainty intervals",
+      "failure_definition": "Failure of a required numerical or statistical admissibility check, including the slope-strength check; not restricted to numerical solver failure",
+      "R19": "Violates shadow exclusion; not an assumed-validity comparison",
+      "selected_finite": "Not plotted: finite-bias allowance returns full prespecified parameter space"
+    },
+    "mnar_paired_comparison": {
+      "title": "Paired joint-versus-sequential comparisons",
+      "source": "paired_comparisons.csv",
+      "cell_ids": [
+        "B0",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "coverage_denominator": 1000,
+      "finite_width_pairs": {
+        "B0": 987,
+        "B1": 1000,
+        "B2": 1000,
+        "B3": 1000,
+        "B4": 1000,
+        "B5": 1000,
+        "R1": 1000,
+        "R2": 1000,
+        "R3": 1000,
+        "R4": 1000,
+        "R5": 1000
+      },
+      "intervals": "Difference +/- 1.95996398454 times paired Monte Carlo standard error",
+      "width_scaling": 1000,
+      "no_conditional_width_claim_for_failures": true
+    },
+    "projection_comparison": {
+      "title": "Projection informativeness and numerical refinement",
+      "source": "projection_summary.csv",
+      "all_cells": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15"
+      ],
+      "replications_per_cell": 100,
+      "cap_intervals": "Pointwise 95% Wilson",
+      "width_intervals": "Mean +/- 1.95996398454 MCSE",
+      "P15_methods": [
+        {
+          "method": "fixed_UL",
+          "reps": "100",
+          "whole_set_coverage": "1.0",
+          "mean_width": "3.0",
+          "width_mcse": "0.0",
+          "refinement_cap": "0.0"
+        },
+        {
+          "method": "adaptive_UL",
+          "reps": "100",
+          "whole_set_coverage": "1.0",
+          "mean_width": "2.3735140798952927",
+          "width_mcse": "0.011419469467328632",
+          "refinement_cap": "0.88"
+        },
+        {
+          "method": "coherent_CP",
+          "reps": "100",
+          "whole_set_coverage": "1.0",
+          "mean_width": "2.3238867209117697",
+          "width_mcse": "0.010043426389029659",
+          "refinement_cap": "0.0"
+        }
+      ],
+      "whole_identified_set_coverage_every_cell_method": true,
+      "all_other_mean_widths_equal_3": true,
+      "no_simulations": true
+    }
+  },
+  "font_points_minimum": 9.3,
+  "canvas_width_inches": 6,
+  "no_simulations": true
+}

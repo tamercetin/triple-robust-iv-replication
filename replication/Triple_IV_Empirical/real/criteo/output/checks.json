@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "estimates": 24,
+  "intervals": 48,
+  "pairwise_rows": 16,
+  "checkpoints": "Training, analysis, protocol, frozen inputs and masked estimates checksums verified",
+  "equations": "Root, error, mask SE, interval widths, and paired contrasts checked; augmentation preserves full root",
+  "masks": "Both response counts and both outcome positive counts agree with archived replication 0",
+  "geometries": {
+    "interval": 48
+  }
+}

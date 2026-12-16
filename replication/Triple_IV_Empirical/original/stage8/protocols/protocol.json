@@ -1,0 +1,61 @@
+{
+  "stage": 8,
+  "date_utc": "2026-10-06T19:29:37.870591+00:00",
+  "replications": {
+    "rich": 500,
+    "projection": 100
+  },
+  "seeds": {
+    "diagnostic": 202610062001,
+    "confirmatory": 202610062002
+  },
+  "seed_rule": "SeedSequence([entropy,81 or 82,cell_number,replication,block])",
+  "rich_methods": [
+    "saturated",
+    "pooled_A",
+    "pooled_selected",
+    "selected_finite"
+  ],
+  "projection_methods": [
+    "coherent_CP",
+    "fixed_UL",
+    "adaptive_UL"
+  ],
+  "dictionary_candidates": [
+    "constant",
+    "interaction",
+    "A",
+    "V",
+    "KV if K>1"
+  ],
+  "selection": "On independent J block: selected-label least-squares BIC m log(RSS/m)+parameter_count log(m). A prediction criterion, not a bias certificate.",
+  "direction": "On independent J: project empirical E[phi D | stratum] off empirical Q_J, then normalize. Uses no labels.",
+  "gate_z": 4.0,
+  "finite_bound": {
+    "W": 4.0,
+    "bridge_supnorm": 1.0,
+    "theta": [
+      -1.5,
+      1.5
+    ],
+    "alpha_q": 0.01,
+    "alpha_selected_mass": 0.005,
+    "alpha_rho": 0.005,
+    "alpha_covariate_mass": 0.01,
+    "alpha_evaluation": 0.02
+  },
+  "adaptive": {
+    "max_rounds_per_endpoint": 30,
+    "absolute_loglikelihood_tolerance": 0.05,
+    "positive_anchor_floor": 1e-10,
+    "alpha_observed": 0.025,
+    "alpha_channel": 0.02,
+    "alpha_aggregate": 0.005
+  },
+  "retained": "All 24 rich and 15 projection Stage6/7 cells, plus both compressed views R15/R16.",
+  "new_stress": "R25 omitted C/D affine intercept; R26 nonlinear Y channel; R27 stratum-dependent affine channel and kappa_k=.05+.10*k (zero-indexed); R28 sparse labels plus omitted C/D.",
+  "failure_policy": "Every replicate retained. Regular fit failure gives whole line; finite-bound failure gives declared target range. Adaptive cap keeps certified outer endpoints; it is not a solver failure or a convergence claim.",
+  "confirmatory_endpoints": "Coverage, fallback, width and paired differences with MCSE. Primary comparison R06/R10/R12/R24. All cells and adverse evidence reported.",
+  "limits": "Gaussian validity requires correct affine dictionary (or negligible targeted bias), not BIC alone; finite bound requires shadow exclusion and physical/bridge bounds; neither guarantees informativeness.",
+  "diagnostic_amendment": "Before confirmation: R27 also varies causal relevance by stratum to prevent accidental population cancellation of shared-channel error. Original diagnostic files preserved as pre-amendment diagnostics; derivative/population checks rerun."
+}

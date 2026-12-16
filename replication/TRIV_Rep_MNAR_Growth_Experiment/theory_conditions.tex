@@ -1,0 +1,109 @@
+% Integration-ready theory/protocol note; this is not an additional theorem.
+\paragraph{Fixed-law MNAR experiment with increasing observed-outcome information.}
+Retain the one-stratum joint-MNAR design in Online Appendix~1,
+Section~\ref{s-sec:stage6_mnar}, with
+$\tau_0=.4$, $\kappa=.3$, $\gamma=.4$, $\rho=.1$, outcome-selection
+coefficient $.5$, and no violation of shadow exclusion.
+Then $\pi_0(Y,V)/\rho=1+.5Y+.1D\in[.4,1.6]$,
+$h_0(C)=C/3$, and
+$\E[Y-.4D-C/3\mid A]=0$.
+The instrument $Z-(3/7)Q$ is conditionally centered given $C$ and has
+relevance $.2184$.
+Use the existing dictionaries $\phi=(1,Z,Q,ZQ)^\top$,
+$\zeta=(1,C)^\top$, and
+$\eta_H=(\phi^\top,H\phi^\top)^\top$, with saturated indicator
+critics on $(V,Y)$ and $(V,H)$. All critic and bridge approximation
+errors are zero. For $s(A)=.4(1+.2ZQ)\in[.32,.48]$, the exact
+representer $g_a(H,V)=a(A)(H-1/2)/s(A)$ belongs to the recovery
+dictionary for every $a=\phi^\top\alpha$, and
+$\|g_a\|_\nu\le1.71875\|\alpha\|$.
+
+Use the projected matrices $C_K,R_T,M_Y,A_W,b_W$ and relevance
+vector $d$ in \eqref{eq:mnar_matrices}; write
+$F=\left(\begin{smallmatrix}C_K&0\\-M_Y&R_T\end{smallmatrix}\right)$,
+$\ell=(d^\top,0^\top)^\top$,
+$\theta_0=P_{\ker F}\ell$, and $Q=\E[\phi\zeta^\top]$.
+The weight coefficient vector $w$ represents
+$\omega_w(Y,V)=\xi(Y,V)^\top w$.
+Finite-law enumeration gives $\operatorname{rank}(F)=10$ in twelve
+coefficient coordinates, smallest positive singular value $.151256468$,
+and joint-target relevance
+$\E[a_0D]=\|\theta_0\|^2=.0035655554512675$.
+The calibration matrix has rank $32$ in $48$ coordinates and smallest
+singular value $.19180107$. The exact calibrated weight with minimum Euclidean coefficient norm
+lies in $[.5737540881,2.4853717824]$, strictly inside the imposed
+interval $[0,4]$. For $w_*=A_W^\dagger b_W=A_W^\top q$,
+$2\langle w_*,w_*-w\rangle
+\le2\|q\|\|T(\omega_w-\omega_{w_*})\|_\nu$.
+Thus the calibration variational source condition holds.
+The bridge cross-moment matrix has smallest singular value $.45694639$;
+the fixed positive singular values of $F$ and this matrix give finite
+constants in the stipulated one-half source conditions.
+The critic Gram lower eigenvalues are
+$1$, $.107569368$, and $.2194838368$.
+The reference count-centered score variance is
+$.004673190758957>0$.
+
+Take independent blocks $I_W,I_J,I_H,I_E$ and
+$n_E=20{,}000\,4^\ell$, $\ell=0,\ldots,5$.
+The balanced allocation sets $n_W=n_J=n_H=n_E$; the additional-training
+allocation sets
+$n_W=n_J=n_H=\operatorname{round}\{20{,}000(n_E/20{,}000)^{5/4}\}$.
+Every expected selected count equals $.1$ times its block size, so
+selected information increases in all four blocks while the law remains
+fixed. Exact multinomial sampling of sufficient observed-cell counts
+implements the same i.i.d. experiment without materializing every row.
+With $n_{\rm tr}=\min(n_W,n_J,n_H)$, prescribe
+\[
+ \lambda_W=\lambda_J=\mu
+ =.02\left\{\frac{20{,}000}{n_{\rm tr}}
+             \frac{\log n_E}{\log20{,}000}\right\}^{1/2}.
+\]
+Both estimators receive the same records, dictionaries, penalties,
+calibrated weights, bridge regressions, and evaluation-variance formula.
+The calibration objective-gap acceptance bound is
+$\min(10^{-6},.01\lambda_W^2)$; retain the existing fitting algorithm
+and record achieved gaps. For the direct joint linear solve, use the objective
+$\widehat{\mathcal Q}_J(\theta)
+=\|\widehat F\theta\|^2/2+\lambda\|\theta\|^2/2
+-\lambda\widehat\ell^\top\theta$.
+The residual $r=(\widehat F^\top\widehat F+\lambda I)\theta
+-\lambda\widehat\ell$ gives the objective-gap bound
+$\|r\|^2/(2\lambda)$ in this normalization, without division of the
+objective by $\lambda$.
+
+Write $n=n_E$ and let $M_{\rm tr}$ denote the selected-training-count
+scale. Fixed dimension and exact dictionaries give
+$\delta_n\asymp\sqrt{\log n/M_{\rm tr}}+\log n/M_{\rm tr}$.
+The penalties have order $\delta_n$; calibration and joint
+objective gaps for $\widehat{\mathcal Q}_J$ of order $\delta_n^2$ and bridge-coefficient errors of
+order $\sqrt{\delta_n}$ meet the numerical conditions of
+Theorem~\ref{thm:mnar_learning}. Consequently,
+$r_K+r_T+r_W=O_p(\delta_n)$,
+$e_H+e_W+\|\widehat\theta-\theta_0\|=O_p(\sqrt{\delta_n})$, and
+$|b^{\rm M}_{\widehat\eta}|=O_p(\delta_n^{3/2})$.
+Since the limiting centered-score variance is positive and finite,
+a sufficient negligible-bias condition is
+\[
+ \sqrt n\left(\frac{\log n}{M_{\rm tr}}\right)^{3/4}\longrightarrow0,
+ \qquad\text{equivalently}\qquad
+ \frac{M_{\rm tr}}{n^{2/3}\log n}\longrightarrow\infty.
+\]
+Both allocations satisfy it. The generic sufficient standardized-bias
+orders are $n^{-1/4}(\log n)^{3/4}$ and
+$n^{-7/16}(\log n)^{3/4}$, respectively.
+These are theoretical upper orders, not asserted finite-sample decay
+rates.
+
+Bounded support, fixed overlap, convergent nuisance estimates, and
+positive limiting score variance supply the moment and variance
+conditions for Theorem~\ref{thm:mnar_weak}. Exact nominal coverage
+also requires vanishing fitting, count, and evaluation-check failure
+probabilities. Retain every failed replication as a return of the full
+prespecified parameter space. Numerical precision on the finite grid
+does not establish the asymptotic numerical-error conditions beyond
+that grid. Likewise, the experiment does not verify a uniform coverage
+theorem or an asymptotic rate. Calibration-error diagnostics use the
+specified exact calibrated reference with minimum Euclidean coefficient norm; distance to the
+physical inverse-response weight need not vanish when calibration is
+nonunique.

@@ -1,0 +1,15 @@
+{
+  "datasets": 42000,
+  "method_evaluations": 252000,
+  "failures": 26233,
+  "cells": 42,
+  "methods": [
+    "direct_anchor",
+    "dual_only",
+    "full_covariate",
+    "full_system",
+    "oracle_anchor",
+    "raw"
+  ],
+  "all_prespecified_rows_retained": true
+}

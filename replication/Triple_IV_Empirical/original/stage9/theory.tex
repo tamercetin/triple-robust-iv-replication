@@ -1,0 +1,355 @@
+\section{Optional randomized audits: recovery selection and information}
+\label{mn9-sec:theory}
+This section changes the observation design explicitly. It leaves the preceding
+MAR and observational MNAR results intact. A new indicator $U$ requests a
+previously missing outcome, with known design probability
+\begin{equation}
+ \Prb(U=1\mid Y,V,H,S=0,\mathcal T)=\pi(V,H),\qquad
+ 0<\underline\pi\le\pi\le1.
+ \label{mn9-eq:audit_design}
+\end{equation}
+Here $\mathcal T$ contains independent training and selection data. Outcomes
+requested by $U$ are observed without further nonresponse or measurement
+error. The original mechanism $S$ can depend arbitrarily on $(Y,V,H)$.
+The causal bridge, instrument validity, independent record sampling and
+stated support restrictions remain assumptions. Randomized validation and
+prediction-assisted inverse-probability augmentation are established
+principles; active allocation is studied by \citet{zrnic2024active} and
+\citet{brawand2026active}. The specific additions below concern the projected
+IV moment, its estimated bridge correction, and a joint audit--shadow
+information calculation.
+
+\subsection{Exact recovery and the target loss}
+For a $\mathcal T$-measurable predictor $q(V,H)\in[-1,1]$ and $|Y|\le1$, set
+\begin{equation}
+ \widetilde Y_q=SY+(1-S)\{q+U(Y-q)/\pi\},\quad
+ F_t=a(V)(\widetilde Y_q-tD).
+ \label{mn9-eq:aug}
+\end{equation}
+\begin{proposition}[Audit recovery and variance decomposition]
+\label{mn9-prop:recovery}
+Conditionally on $\mathcal T$, for every such $q,\pi,a$,
+\begin{align}
+ \E[\widetilde Y_q\mid Y,V,H,S,\mathcal T]&=Y,\nonumber\\
+ \E F_t&=\E[a(Y-tD)],\label{mn9-eq:exact}\\
+ \Var(F_t)&=\Var\{a(Y-tD)\}+\mathcal R_a(q,\pi),\nonumber\\
+ \mathcal R_a(q,\pi)&=\E[(1-S)a^2(\pi^{-1}-1)(Y-q)^2].
+ \label{mn9-eq:risk}
+\end{align}
+Under $\E[\phi(Y-\tau_0D)]=Q\beta_0$, $a=\phi^\top\Pi_Q\alpha$
+has zero target drift. For an estimated $\widehat Q$ and
+$\widehat a=\phi^\top\Pi_{\widehat Q}\alpha$, the remaining drift is exactly
+$-(\Pi_{\widehat Q}\alpha)^\top(\widehat Q-Q)\beta_0$.
+No correctness condition on $q$ or shadow exclusion is needed.
+\end{proposition}
+\begin{proof}
+On $S=0$, $\E(U/\pi\mid Y,V,H,S)=1$ and
+$\Var(U/\pi\mid Y,V,H,S)=(1-\pi)/\pi$. On $S=1$ the augmented
+outcome equals $Y$. Iterated expectation and total variance give the
+identities. Multiplication of the causal moment by the projected coefficient,
+followed by addition and subtraction of $\widehat Q\beta_0$, gives the drift.
+\end{proof}
+Thus predictor selection controls variance rather than an unknown recovery
+bias. This protection is purchased with new labels; it is not an identification
+result for unrestricted MNAR in the original observational experiment.
+
+Use $J_0$ to learn a pilot direction $a_p=\phi^\top\alpha$, $J_1$ to
+fit predictors and policies, and a separate $J_2$ to select among $M$ pairs.
+Pilot audits on $J_1,J_2$ use probability $\eta>0$. Candidate pairs and
+$a_p$ are fixed before $J_2$. Their observable losses are
+\begin{equation}
+ \ell_m=(1-S)\frac{U}{\eta}a_p^2(\pi_m^{-1}-1)(Y-q_m)^2,
+ \quad \widehat m\in\argmin_m P_{J_2}\ell_m.
+ \label{mn9-eq:loss}
+\end{equation}
+For a bounded variable $X$ of known range length $R_X$, write
+\begin{equation}
+ b_n(X,\delta)=
+ \sqrt{\frac{2\widehat{\Var}(X)\log(4/\delta)}{n}}
+ +\frac{7R_X\log(4/\delta)}{3(n-1)},\qquad n\ge2,
+ \label{mn9-eq:bernstein}
+\end{equation}
+where the variance has denominator $n-1$. This two-sided empirical Bernstein
+bound follows from \citet[Theorem 4]{maurer2009bernstein}.
+
+\begin{theorem}[Independent target-risk selection]
+\label{mn9-thm:selection}
+Conditionally on $(J_0,J_1,W)$, suppose the $M$ candidate losses have known
+finite ranges. Put $\epsilon_m=b_{n_2}(\ell_m,\delta/M)$. With probability
+at least $1-\delta$ over $J_2$,
+\begin{equation}
+ \mathcal R_{a_p}(q_{\widehat m},\pi_{\widehat m})
+ \le \min_m\{\mathcal R_{a_p}(q_m,\pi_m)+\epsilon_m\}
+       +\epsilon_{\widehat m}.
+ \label{mn9-eq:oracle}
+\end{equation}
+For any final direction $a$ and every pair with $\pi_m\ge\underline\pi$,
+\begin{equation}
+ |\mathcal R_a(q_m,\pi_m)-\mathcal R_{a_p}(q_m,\pi_m)|
+ \le4(\underline\pi^{-1}-1)\norm{a^2-a_p^2}_\infty=:\Delta.
+ \label{mn9-eq:transfer}
+\end{equation}
+Consequently the bound for $\mathcal R_a$ has an additional $2\Delta$.
+\end{theorem}
+\begin{proof}
+The audit design gives $\E\ell_m=\mathcal R_{a_p}(q_m,\pi_m)$.
+Apply the two-sided bound to all $M$ fixed losses and take a union bound.
+On that event, $\mathcal R_{a_p}(\widehat m)\le P_{J_2}\ell_{\widehat m}
++\epsilon_{\widehat m}\le P_{J_2}\ell_m+\epsilon_{\widehat m}
+\le\mathcal R_{a_p}(m)+\epsilon_m+\epsilon_{\widehat m}$ for every $m$.
+For the transfer inequality use $(Y-q_m)^2\le4$, $(1-S)\le1$, and the
+probability floor. Apply it once to the selected pair and once to a comparator.
+\end{proof}
+The theorem does not assert that empirical selection uniformly improves
+precision or that its finite-sample risk certificate is small. If
+$Q_{J_0}\to Q$ and $Q_{H_0}\to Q$ with stable Gram matrices, the pilot
+construction in \eqref{mn8-eq:direction} implies
+$\norm{a-a_p}_\infty=o_p(1)$ for bounded $\phi$, even when the normalized
+pilot direction does not converge to a unique direction.
+
+\begin{proposition}[Bounded target allocation]
+\label{mn9-prop:allocation}
+Fix $q,a$ and let $r(x)=\E[(Y-q)^2\mid X=x,S=0]$, $X=(V,H)$.
+Among policies with $\underline\pi\le\pi\le\overline\pi$ and
+$\E[\pi\mid S=0]\le b$, a minimizer of $\mathcal R_a$ is
+\begin{equation}
+ \pi^*(x)=\operatorname{clip}
+ \{c|a(V)|\sqrt{r(x)},\underline\pi,\overline\pi\}.
+ \label{mn9-eq:allocation}
+\end{equation}
+Here $c$ enforces the budget if possible; zero-risk cells can absorb any
+remaining budget without changing the objective. The statement presumes
+$\underline\pi\le b\le\overline\pi$ and finite risk.
+\end{proposition}
+\begin{proof}
+After removing constants and the factor $\Prb(S=0)$, minimize
+$\E[a^2r/\pi\mid S=0]$. This is convex in the positive policy.
+The pointwise Lagrangian derivative is $-a^2r/\pi^2+\lambda$;
+its clipped minimizer is \eqref{mn9-eq:allocation}. Monotonicity in
+$c=\lambda^{-1/2}$ enforces the budget when positive-risk cells can exhaust
+it. Otherwise set those cells to the cap; the objective is unchanged by
+allocation on zero-risk cells. Integration of the pointwise Lagrangian
+inequality proves global optimality. This is an established allocation
+calculation specialized to the causal moment, not a new generic KKT result.
+\end{proof}
+The implemented policy replaces $r$ by a shrunken audit-residual estimate
+and calibrates its mean on $J_1$. This guarantees the empirical pilot budget,
+not an exact future label count or population-budget equality.
+
+\subsection{Projection training and inference}
+The final projection sample $H_0$, calibration sample $H_1$, and evaluation
+sample $E$ are mutually independent and independent of $\mathcal T=(W,J_0,J_1,J_2)$.
+No selected predictor or policy uses $H_0$. Write
+$Q=\E[\phi\zeta^\top]$, $a_c=\Pi_Q\alpha$,
+$a=\phi^\top a_c$, $h_0=\zeta^\top\beta_0$ and
+$J=\E[aD]$. Stratified projections use conditional $Q_k$ and full-sample
+stratum weights throughout.
+
+\begin{theorem}[Regular inference without channel correctness]
+\label{mn9-thm:regular}
+Conditionally on $\mathcal T$, assume fixed finite support, bounded
+$(\phi,\zeta,Y,D)$, a fixed positive audit floor, uniformly stable
+$Q^\top Q$, comparable diverging $n_{H_0},n_E$, and a uniformly positive
+variance of the normalized score below. Let
+$\widehat M_t=P_E[\widehat a(\widetilde Y_q-tD)]$. Then, uniformly over
+bounded trained $q$, admissible $\pi$, and unit $\alpha$,
+\begin{align}
+ \widehat M_{\tau_0}
+ &= (P_{H_0}-P)(-ah_0)+(P_E-P)\{a(\widetilde Y_q-\tau_0D)\}
+       +O_p(n_{H_0}^{-1}+n_{H_0}^{-1/2}n_E^{-1/2}),
+ \label{mn9-eq:al}\\
+ V_n&=\Var(ah_0)/n_{H_0}
+       +\Var\{a(\widetilde Y_q-\tau_0D)\}/n_E.
+ \label{mn9-eq:variance}
+\end{align}
+The empirical delta-method covariance $\widehat\Sigma$ of
+$(\widehat L,\widehat J)$, including $H_0$ and $E$, consistently estimates
+this variance after evaluation at $\tau_0$. Thus
+\begin{equation}
+ \mathcal C_G=\{t:|\widehat L-t\widehat J|
+ \le z_{1-\alpha/2}\sqrt{(1,-t)\widehat\Sigma(1,-t)^\top}\}
+ \label{mn9-eq:gaussian}
+\end{equation}
+has asymptotic point coverage $1-\alpha$. A slope bounded away from zero
+gives consistency, asymptotic linearity and normality of $\widehat L/\widehat J$.
+The undivided test itself does not require a nonzero slope.
+\end{theorem}
+\begin{proof}
+Conditioning fixes the predictor, policy and direction. Proposition~\ref{mn9-prop:recovery}
+gives $\E[\phi(\widetilde Y_q-\tau_0D)]=Q\beta_0$. Differentiating
+$a_c(Q)^\top Q=0$ yields
+$Da_c[\dot Q]^\top Q\beta_0=-a_c^\top\dot Q\beta_0$.
+The empirical perturbation $\dot Q=\phi\zeta^\top-Q$ therefore contributes
+$-ah_0$, whose mean is zero. The direct evaluation contribution is
+$a(\widetilde Y_q-\tau_0D)$, also centered. Smoothness of the projection on
+a stable Gram neighborhood and bounded second moments give the stated
+quadratic and cross-block remainders, uniformly on the compact admissible
+coefficient set. Conditional independent-block Lindeberg central limit
+theory applies because the audit floor bounds all summands and the
+normalized variance is bounded below. The sample moments and their smooth
+Jacobians converge uniformly, proving covariance consistency. Slutsky's
+lemma proves test coverage; the ratio expansion divides
+\eqref{mn9-eq:al} by $J$ when $|J|$ is bounded below. In the stratified
+case differentiation of the conditional moments includes the estimated
+stratum normalizers; their centered contributions simplify to the same
+$-a h_0$ expression with stratum-specific bridges.
+\end{proof}
+Explicit Jacobians used by the code are as follows. For
+$x_z=\E[\phi T_z]$, $T=(\widetilde Y_q,D)$,
+$r=(Q^\top Q)^{-1}Q^\top\alpha$, $u_z=(Q^\top Q)^{-1}Q^\top x_z$,
+$p_z=x_z-Qu_z$, the derivative with respect to $Q$ is
+$D_z=-p_zr^\top-a_cu_z^\top$. Thus the $H_0$ influence is
+$D_z:(\phi\zeta^\top-Q)$ and the $E$ influence is $aT_z-\E[aT_z]$.
+Use conditional $Q_k$, $x_{kz}=\E[\one\{K=k\}\phi T_z]$ and divide the
+$H_0$ term by $\Prb(K=k)$ in the stratified formula. The implementation
+centers all influences globally. There is no $q$-training influence: its
+population mean is invariant for every fitted $q,\pi$. These statements
+are not a semiparametric efficiency claim for the original MNAR model.
+A vanishing audit floor requires new relative-variance, Lindeberg and
+remainder conditions; it is not covered by the fixed-floor theorem.
+
+\begin{theorem}[Finite-sample audit confidence set]
+\label{mn9-thm:finite}
+Suppose the bridge in stratum $k$ is $h_k(C)=\beta_{k0}+\beta_{k1}C$,
+$C\in\{-1,1\}$, and $|\beta_{k0}|+|\beta_{k1}|\le H_*$.
+Condition on $(\mathcal T,H_0)$ and let $a=\widehat a$ be fixed.
+For $c\in\{0,1\}$ put $G_{kc}=\one\{K=k\}a(V)C^c$ and
+\begin{align}
+ B_H&=H_*\sum_{k=1}^K\max_{c=0,1}
+ \{|P_{H_1}G_{kc}|+b_{n_{H_1}}(G_{kc},\alpha_H/(2K))\},\nonumber\\
+ \mathcal C_F&=\{t\in\Theta:
+ |P_EF_t|\le B_H+b_{n_E}(F_t,\alpha_E)\}.
+ \label{mn9-eq:finite}
+\end{align}
+Use known support ranges, or a common upper range bound for all
+$t\in\Theta$. If $\tau_0\in\Theta$ and all samples are iid under the
+stated design, then $\Prb(\tau_0\in\mathcal C_F)\ge1-\alpha_H-\alpha_E$.
+A singular preliminary fit can return $\Theta$ without invalidating coverage.
+\end{theorem}
+\begin{proof}
+A conditional union bound over the $2K$ calibration coordinates gives
+$|\E G_{kc}|\le|P_{H_1}G_{kc}|+b_{n_{H_1}}(G_{kc},\alpha_H/(2K))$
+simultaneously with probability at least $1-\alpha_H$.
+The duality of the $\ell_1$ bridge constraint and coordinate maximum yields
+$|\E[ah_0]|\le B_H$. Proposition~\ref{mn9-prop:recovery} and the causal
+bridge give $\E F_{\tau_0}=\E[ah_0]$. Independently, the two-sided
+empirical Bernstein bound at the fixed true target has probability
+at least $1-\alpha_E$. On their intersection,
+$|P_EF_{\tau_0}|\le B_H+b_{n_E}(F_{\tau_0},\alpha_E)$.
+No union bound over $t$ is required for point coverage. Integrating the
+conditional bound proves the assertion. Whole-space fallback contains the
+true target whenever the declared target range does.
+\end{proof}
+The empirical variance is a quadratic form in $(1,-t)$. With a common
+range bound, \eqref{mn9-eq:finite} has exactly the piecewise quadratic
+inversion implemented earlier. This is a finite-sample certificate under
+an additional randomized-label design and explicit bridge bounds, not a
+Gaussian certificate inferred from small simulation error.
+
+\subsection{A joint shadow--audit information frontier}
+Consider a known-nuisance parametric subexperiment, separate from the
+learned rich model. Let $A,D\in\{-1,1\}$, $Y\in\{-1,0,1\}$ and
+$H\in\{0,1\}$, with
+\begin{align}
+ p(V)&=(1+\kappa AD)/4,&
+ p_t(y\mid V)&=1/3+t\kappa Ay/2,\nonumber\\
+ q_t(1\mid y,V)&=1/2+\gamma(y-t\kappa A),&
+ \Prb_t(S=1\mid Y,V,H)&=\rho/\{3p_t(Y\mid V)\}.
+ \label{mn9-eq:frontier_law}
+\end{align}
+Audit missing outcomes independently with constant probability $b\in[0,1]$.
+Take $|t|\le T\le1.5$, $0\le\kappa\le.2$, $0\le\gamma\le.125$ and
+$0<\rho\le.25$. All conditional cell probabilities used below are uniformly
+positive before multiplication by the design factors $\rho,b,1-b$.
+The full-law IV moment is $\E[A(Y-tD)]=0$.
+
+\begin{proposition}[Exact audit information increment]
+\label{mn9-prop:information}
+Let $f_{1t}(v,y,h)=p(v)\rho q_t(h\mid y,v)/3$,
+$f_{0t}(v,y,h)=p(v)\{p_t(y\mid v)-\rho/3\}q_t(h\mid y,v)$, and
+$g_t(v,h)=\sum_y f_{0t}(v,y,h)$. Dots denote differentiation in $t$.
+The per-record observed Fisher information satisfies
+\begin{align}
+ I_b(t)&=I_0(t)+b\left\{
+ \sum_{v,y,h}\frac{\dot f_{0t}^2}{f_{0t}}
+ -\sum_{v,h}\frac{\dot g_t^2}{g_t}\right\},\label{mn9-eq:information}\\
+ c\kappa^2(\rho\gamma^2+b)&\le I_b(t)
+ \le C\kappa^2(\rho\gamma^2+b),\label{mn9-eq:order}
+\end{align}
+for fixed positive constants on the displayed domain. Zero-probability
+design branches are omitted. The information increment in braces is
+nonnegative.
+\end{proposition}
+\begin{proof}
+The three observed branches have masses $f_{1t}$, $bf_{0t}$ and
+$(1-b)g_t$. Summing squared derivatives divided by probabilities yields
+\eqref{mn9-eq:information}. For each $(v,h)$, Cauchy--Schwarz gives
+$(\sum_y\dot f_{0t})^2/(\sum_y f_{0t})\le
+\sum_y\dot f_{0t}^2/f_{0t}$, proving nonnegativity.
+Write $z_h=2h-1$. Then $\dot q_t(h\mid y,v)=-\gamma\kappa A z_h$.
+The selected branch alone has information bounded above and below by
+positive multiples of $\rho\gamma^2\kappa^2$, using uniform bounds on
+$p(v),q_t$. The audited $Y$ margin has masses
+$bp(v)\{(1-\rho)/3+t\kappa Ay/2\}$ and derivative
+$bp(v)\kappa Ay/2$. Its information is at least $cb\kappa^2$;
+coarsening cannot increase information by the same Cauchy--Schwarz argument.
+Adding the two disjoint branches proves the lower bound. For the upper
+bound, $f_{0t}$ is bounded away from zero and $|\dot f_{0t}|\le C\kappa$,
+so its audit contribution is at most $Cb\kappa^2$.
+Also $g_t=p(v)\{(1-\rho)/2+\rho\gamma t\kappa A z_h\}$ and
+$\dot g_t=p(v)\rho\gamma\kappa A z_h$, so the unaudited branch
+contributes at most $C\rho^2\gamma^2\kappa^2$.
+Combine this with the selected branch and $\rho^2\le\rho$.
+\end{proof}
+
+\begin{theorem}[Matching benchmark order]
+\label{mn9-thm:frontier}
+For fixed known $(\kappa,\gamma,\rho,b)$ on this domain and any fixed
+nondegenerate compact target interval contained in $[-1.5,1.5]$, the
+minimax squared-error risk based on $n$ records is bounded below and above
+by positive constant multiples of
+\begin{equation}
+ \min\{1,[n\kappa^2(\rho\gamma^2+b)]^{-1}\}.
+ \label{mn9-eq:minimax}
+\end{equation}
+Interpret division by zero as infinity. An attainable estimator, when its
+denominator is positive, is the interval-truncated mean of
+\begin{align}
+ T_i&=-\frac\gamma2 S_i A_i(2H_i-1)
+       +(1-S_i)U_i A_iY_i,\nonumber\\
+ \widehat t&=\frac{P_nT}{\kappa(\rho\gamma^2+b)},\quad
+ \E_t T=\kappa t(\rho\gamma^2+b),\label{mn9-eq:benchmark}\\
+ \E_t T^2&=\rho\gamma^2/4+2b(1-\rho)/3.
+ \label{mn9-eq:second}
+\end{align}
+When $\rho\gamma^2+b=0$ the observed law is independent of $t$.
+\end{theorem}
+\begin{proof}
+The score--Hellinger path inequality gives
+$\norm{\sqrt{p_t}-\sqrt{p_{t'}}}_2
+\le\frac12\int_t^{t'}\sqrt{I_b(u)}\,du$.
+Proposition~\ref{mn9-prop:information} therefore bounds the squared
+Hellinger distance by $C(t-t')^2\kappa^2(\rho\gamma^2+b)$.
+For product experiments it is at most $n$ times this bound. Choose two
+interior targets separated by a sufficiently small constant times
+$\min\{1,[n\kappa^2(\rho\gamma^2+b)]^{-1/2}\}$.
+Their product-law total variation is bounded strictly below one by the
+Hellinger--total-variation inequality. The usual two-point decision
+argument (an estimator within half the separation identifies the nearer
+target) gives a constant times the squared separation as a lower bound.
+For the upper bound,
+$\E[SA(2H-1)]=-2\rho\gamma t\kappa$ and
+$\E[(1-S)UAY]=bt\kappa$, proving the mean formula.
+The two terms in $T$ occupy disjoint branches;
+$\E[S]=\rho$ and $\E[(1-S)UY^2]=2b(1-\rho)/3$ give
+\eqref{mn9-eq:second}. The untruncated estimator is unbiased with variance
+at most $C/[n\kappa^2(\rho\gamma^2+b)]$. Interval truncation decreases
+squared error and bounds it by the squared interval diameter, yielding
+the upper bound. If the denominator vanishes, use its midpoint. At $b=\gamma=0$
+the selected masses and missing margins are independent of $t$; at
+$\kappa=0$ all full-law masses are independent of $t$ as well.
+\end{proof}
+This frontier quantifies an additive audit information source and retains
+the multiplicative causal-relevance bottleneck. It is a result for the
+specified subexperiment. It neither gives the full semiparametric minimax
+rate of TRIV--Rep nor proves efficiency of the split audit learner.

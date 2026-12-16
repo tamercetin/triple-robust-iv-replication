@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "new_independent_datasets": 0,
+  "post_confirmatory": true,
+  "original_datasets_replayed": 24000,
+  "equivalent_method_sets": 122000,
+  "exact_historical_set_strings": 122000,
+  "checked_scientific_fields": 4026000,
+  "numerical_tolerance": {
+    "relative": 2e-13,
+    "absolute": 2e-13
+  },
+  "max_scaled_numeric_error": 2.1419990790434895e-16,
+  "max_absolute_endpoint_error": 0.0,
+  "seconds": 75.35650181770325,
+  "original_failed_evaluations": 4583,
+  "observed_entry_point_sha256": "e335fd6c2e339854bf761caed713adbe8fcb9cbfb0df50cf4a0a94adb5778f05",
+  "interpretation": "Observed-data trace guard replaces truth-specific positivity guard. Within each replay the confidence sets agree exactly before/after the guard replacement; historical numerical outputs agree within recorded tolerance, and all coverage and failure classifications agree. Historical files unchanged."
+}

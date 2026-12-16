@@ -1,0 +1,63 @@
+{
+  "fits": [
+    {
+      "key": "task_soft_linear_200000",
+      "M": 200000,
+      "method": "task_soft_linear",
+      "kind": "linear"
+    },
+    {
+      "key": "task_soft_nested_200000",
+      "M": 200000,
+      "method": "task_soft_nested",
+      "kind": "nested"
+    },
+    {
+      "key": "hard_smd_nested_200000",
+      "M": 200000,
+      "method": "hard_smd_nested",
+      "kind": "nested"
+    },
+    {
+      "key": "prediction_nested_200000",
+      "M": 200000,
+      "method": "prediction_nested",
+      "kind": "nested"
+    },
+    {
+      "key": "task_soft_linear_2000000",
+      "M": 2000000,
+      "method": "task_soft_linear",
+      "kind": "linear"
+    },
+    {
+      "key": "task_soft_nested_2000000",
+      "M": 2000000,
+      "method": "task_soft_nested",
+      "kind": "nested"
+    },
+    {
+      "key": "hard_smd_nested_2000000",
+      "M": 2000000,
+      "method": "hard_smd_nested",
+      "kind": "nested"
+    },
+    {
+      "key": "prediction_nested_2000000",
+      "M": 2000000,
+      "method": "prediction_nested",
+      "kind": "nested"
+    }
+  ],
+  "failures": [],
+  "seconds": 19.74178493100044,
+  "peak_rss_mib": 1032.12109375,
+  "scope": "All fits frozen; no evaluation outcome has been indexed by fit().",
+  "hashes": {
+    "protocol.json": "4b9d346f67888f55b3c8950f996ce6fc1450f6656e3f88ef8756c05d45c75f6f",
+    "implementation_specification.json": "b14686b3269a71a3575f78901c1815124e4186df42c2a094d70fb2ea5b68b8a2",
+    "run_criteo.py": "87ac58447181d71391456b2117ed4de2ebe1b0437b44d7643482ded36e50e88d",
+    "feature_state.json": "b8bc28006a5fb977fbf44ba80587df31c25cda628c821646c0efab3c3e137908",
+    "fit_coefficients.npz": "096311fe6ad83c0cf473df36c0d4f3edeaa78c3603b131f6f2a4eeaa06cae753"
+  }
+}

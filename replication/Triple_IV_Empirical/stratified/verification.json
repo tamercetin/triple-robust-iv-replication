@@ -1,0 +1,10 @@
+{
+  "rows": 7680,
+  "seeds": 160,
+  "paired_seed_replayed": 37,
+  "exact_oracle_max_error": 4.440892098500626e-16,
+  "failed": 0,
+  "empty": 0,
+  "unbounded": 0,
+  "protocol_sha256": "22e95462b20ac0c43ff5136281d4b02c35742ba2c3017b92fa813e40d4c5c0e5"
+}

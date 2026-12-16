@@ -1,0 +1,32 @@
+{
+  "original_code/nonlinear_figures_tables.py": {
+    "archive": "empirical_archive/original_replication.zip",
+    "member": "TRIV_Rep_Unified_Paper/nonlinear/figures_tables.py",
+    "sha256": "b85fe917b9199e934164425d4c56673647c353590f19e1de84be57a4a09a6ef4",
+    "bytes": 7089
+  },
+  "original_code/application_figures_tables.py": {
+    "archive": "empirical_archive/original_replication.zip",
+    "member": "TRIV_Rep_Unified_Paper/application/figures_tables.py",
+    "sha256": "e45ad45c18dc3d775df0cb5308517306de44ae46a1e81d75e9c848ab9946d709",
+    "bytes": 5462
+  },
+  "data/nonlinear_summary.csv": {
+    "archive": "empirical_archive/original_replication.zip",
+    "member": "TRIV_Rep_Unified_Paper/nonlinear/summary.csv",
+    "sha256": "e08971a0315c49b01a060c912de26a2a5e49c3a56a7af7c96ef7083570acd1de",
+    "bytes": 108046
+  },
+  "data/nonlinear_population_ceilings.json": {
+    "archive": "empirical_archive/original_replication.zip",
+    "member": "TRIV_Rep_Unified_Paper/nonlinear/population_ceilings.json",
+    "sha256": "ef70eb8d39f839d265772b687143eeb2483445208a77ccda152d262292712f57",
+    "bytes": 355
+  },
+  "data/application_summary.csv": {
+    "archive": "empirical_archive/original_replication.zip",
+    "member": "TRIV_Rep_Unified_Paper/application/summary.csv",
+    "sha256": "ec9f04dc4af905e78c18e2d7f54636db756624baacd71ba52655c3941883402a",
+    "bytes": 96243
+  }
+}

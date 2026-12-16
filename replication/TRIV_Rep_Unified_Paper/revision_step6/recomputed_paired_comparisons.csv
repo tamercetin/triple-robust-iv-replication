@@ -1,0 +1,13 @@
+study,cell_id,first,second,outcome,all_pairs,used_pairs,finite_pairs_only,difference,mcse
+stage6_mnar,R11,joint,sequential,cover,1000,1000,False,0.194,0.01626741001599913
+stage6_mnar,R12,joint,sequential,cover,1000,1000,False,-0.119,0.0115313473615173
+stage7_rich,R12,repaired_full,joint,cover,1000,1000,False,0.137,0.013653476385793378
+stage7_rich,R08,repaired_full,repaired_omit_training,cover,1000,1000,False,0.517,0.015810153729833274
+stage7_rich,R10,repaired_full,repaired_omit_training,cover,1000,1000,False,0.484,0.015811198373114985
+stage7_rich,R12,repaired_full,repaired_omit_training,cover,1000,1000,False,0.504,0.01581879370351084
+stage8_rich,R06,saturated,pooled_selected,finite_width,500,53,True,0.3620770297752713,0.009200877964784878
+stage8_rich,R10,saturated,pooled_selected,finite_width,500,500,True,0.7025715696996949,0.003903563355456627
+stage8_rich,R12,saturated,pooled_selected,finite_width,500,494,True,0.18430353628301221,0.0007888153382150687
+stage7_projection,P15,projection_CP,coherent_CP,width,200,200,False,0.6660629048731382,0.007948052065659713
+stage8_projection,P15,fixed_UL,adaptive_UL,width,100,100,False,0.6264859201047069,0.011419469467328632
+stage8_projection,P15,adaptive_UL,coherent_CP,width,100,100,False,0.04962735898352359,0.00527276290820127

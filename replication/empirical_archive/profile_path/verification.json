@@ -1,0 +1,18 @@
+{
+  "maximum_score_mean_discrepancy": {
+    "Q, kappa=0": 1.4806949069634534e-15,
+    "Q, kappa=0.4": 1.7486012637846216e-15,
+    "L, kappa=0": 6.526029716624748e-15,
+    "L, kappa=0.4": 6.966649479522857e-15,
+    "P, kappa=0": 2.5673907444456745e-16,
+    "P, kappa=0.4": 3.0531133177191805e-16
+  },
+  "full_line_on_failure": {
+    "pilot": "pilot Gram below cutoff",
+    "response": "all-support relative-probability certificate failed",
+    "outcome": "outcome Gram below cutoff",
+    "calibration": "calibration Jacobian below cutoff",
+    "histogram": "normalized histogram Gram below cutoff"
+  },
+  "candidate_tests_per_successful_fit": 6
+}

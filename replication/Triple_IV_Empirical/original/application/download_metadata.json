@@ -1,0 +1,11 @@
+{
+  "url": "https://huggingface.co/datasets/criteo/criteo-uplift/resolve/2424920019e49d52d72c13ac1143ec5d53af276b/criteo-research-uplift-v2.1.csv.gz",
+  "upstream_repository": "criteo/criteo-uplift",
+  "revision": "2424920019e49d52d72c13ac1143ec5d53af276b",
+  "file": "criteo-research-uplift-v2.1.csv.gz",
+  "sha256": "2716e1bf0fd157a93b5bf86924d9088419dfbac2022c6cd90030220634f616dc",
+  "bytes": 311422618,
+  "verified_against_publisher_file_sha256": true,
+  "download_seconds": 29.83220911026001,
+  "accessed_utc": "2026-10-05"
+}

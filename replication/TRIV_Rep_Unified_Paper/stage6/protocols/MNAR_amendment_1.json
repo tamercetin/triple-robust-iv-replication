@@ -1,0 +1,10 @@
+{
+  "version": "MNAR-empirical-v1.1",
+  "date_utc": "2026-10-06T17:40:42.179942+00:00",
+  "stage": "population-law validation before any MNAR performance run",
+  "original_protocol_preserved": true,
+  "change": "Replace H success probability .5+gamma*(1+.5 ZQ)*Y by .5+gamma*(1+.2 ZQ)*Y.",
+  "reason": "The original heterogeneity factor makes the Bernoulli probability 1.1 for gamma=.4,ZQ=1,Y=1. The corrected factor keeps every declared probability in [.02,.98]. This is a primitive model-validity repair, not performance tuning.",
+  "cells_seeds_replications_methods_changed": false,
+  "all_results_seen_before_change": "None; no MNAR empirical run had begun."
+}

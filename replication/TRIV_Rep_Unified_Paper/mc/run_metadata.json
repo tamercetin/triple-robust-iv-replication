@@ -1,0 +1,11 @@
+{
+  "protocol_sha256": "ca68f7dc2680f874d9043b6a16846e2686d23377ffa13ccc0793e38028c4c5a4",
+  "code_sha256": "32a61824227ef1a4c5e389e378a94f2925899e99035118ce23c32600e2672bc5",
+  "replications_per_cell": 1000,
+  "cells": 34,
+  "method_replicates": 102000,
+  "elapsed_seconds_this_execution": 45.78930424099963,
+  "workers": 4,
+  "numpy_version": "2.3.5",
+  "scope": "low-dimensional Gaussian diagnostic of fitted nuisance-union inference, not the main high-dimensional ML comparison or real-log application"
+}

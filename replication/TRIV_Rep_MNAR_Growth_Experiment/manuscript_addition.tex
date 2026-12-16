@@ -1,0 +1,90 @@
+% Insert after the existing joint-versus-sequential MNAR results.
+% Retain the original MNAR failure results and limitations.
+% Copy tables/paired_results.tex and figures/inference_growth.pdf alongside
+% this file, or adjust their paths. Requires amsmath, booktabs and graphicx.
+\subsection{MNAR inference with increasing observed-outcome information}
+\label{sec:mnar_all_blocks_growth}
+
+The preceding MNAR experiments leave open whether increasing information
+in every estimation block makes the fitted population-moment bias negligible.
+To examine this question, hold the correctly specified one-stratum law fixed
+at $\tau_0=.4$, $\kappa=.3$, $\gamma=.4$, and $\rho=.1$, with outcome-selection
+coefficient $.5$, exact shadow exclusion, and an uncompressed shadow
+measurement. Use the existing instrument, bridge, recovery, and critic
+dictionaries. The bridge is $h_0(C)=C/3$; for every instrument in the specified
+span, $g_a(H,V)=a(A)(H-1/2)/\{.4(1+.2ZQ)\}$ recovers $a(A)Y$ exactly.
+Thus the experiment holds approximation error and the population recovery
+problem fixed while increasing observed outcomes in the calibration,
+joint-estimation, bridge-regression, and evaluation blocks.
+
+Take $n_E=20{,}000\,4^\ell$, $\ell=0,\ldots,5$, independent blocks,
+and either $n_W=n_J=n_H=n_E$ or
+$n_W=n_J=n_H=\operatorname{round}\{20{,}000(n_E/20{,}000)^{5/4}\}$.
+Each expected observed-outcome count equals $.1$ times its block size.
+Both methods receive identical records and use the same calibrated weights,
+bridge regressions, dictionaries, and deterministic penalty
+$\lambda=.02\{(20{,}000/n_{\rm tr})\log n_E/\log20{,}000\}^{1/2}$,
+where $n_{\rm tr}=\min(n_W,n_J,n_H)$.
+Require objective-gap certificates at most
+$\min(10^{-6},.01\lambda^2)$.
+This logarithm-adjusted, planned-count tuning differs from the historical
+realized-count rule and was fixed before the new simulations.
+For the joint procedure, under the stated fixed-dimensional source conditions,
+the generic bounds
+$r_K+r_T+r_W=O_p(\delta_n)$ and $|b_{\widehat\eta}|=O_p(\delta_n^{3/2})$,
+with $\delta_n\asymp\sqrt{\log n_E/M_{\rm tr}}$, give the sufficient condition
+$M_{\rm tr}/(n_E^{2/3}\log n_E)\to\infty$.
+Both allocations satisfy it.
+
+Use 1,000 replications for each of eleven distinct configurations; the
+baseline is shared. Exact multinomial sampling of observed-cell sufficient
+counts implements the finite-support i.i.d. experiment. Invert the fitted
+studentized moment with count-centered variance estimation; failed
+prespecified checks return $\mathbb R$. No oracle bias subtraction or
+additional correction for training uncertainty is used.
+Table~\ref{tab:mnar_growth} reports unconditional coverage, the root mean
+square of $B=\sqrt{n_E}b_{\widehat\eta}/\sqrt{V_{\widehat\eta}}$ across
+successful fits, and unconditional median confidence-set diameter, retaining
+infinite diameters. Here $V_{\widehat\eta}$ is the exact conditional evaluation
+variance. The accompanying experiment report supplies estimation errors,
+variance diagnostics, realized response counts, failures, Monte Carlo
+uncertainty, and all replication records.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Increasing information in all four MNAR blocks.}
+\label{tab:mnar_growth}
+\input{tables/paired_results.tex}
+\par\smallskip\footnotesize
+J: joint; S: sequential. Coverage is in percent, with nominal level $95\%$.
+B denotes equal block sizes; R denotes additional training observations.
+Bias denotes RMS standardized population-moment bias. B0 is shared.
+There are 13 failed replications per method at B0 ($1.3\%$), all returning
+$\mathbb R$, and no failures elsewhere. No empty sets occur.
+\end{table}
+
+Under equal block sizes, joint coverage rises from $75.8\%$ to $94.7\%$,
+RMS standardized bias falls from $1.354$ to $.140$, and median diameter
+falls from $.3558$ to $.0159$. Sequential coverage is $91.1\%$ at baseline
+and $94.7\%$ at the largest allocation. With additional training, joint
+coverage reaches $96.0\%$, RMS standardized bias falls to $.0245$, and
+median diameter is $.0163$; sequential coverage is $96.2\%$.
+The pointwise Monte Carlo standard error of coverage near $95\%$ is
+approximately $.7$ percentage points.
+The mean estimated-to-exact conditional evaluation variance ratio is
+between $.992$ and $1.001$ throughout. Accurate conditional variance
+estimation therefore coexists with substantial undercoverage when fitted
+moment bias remains nonnegligible.
+
+These results support the proposed negligible-bias mechanism under a fixed,
+correctly specified recovery model. They also show that the joint procedure
+requires substantial training information and does not dominate the matched
+sequential procedure. The largest additional-training allocation uses
+approximately $115.85$ million records in each training block and $20.48$
+million evaluation records. This is an asymptotic diagnostic, not a claim
+of modest sample requirements or a row-processing benchmark. The experiment
+does not validate general learned representations, robustness to shadow
+exclusion violations, or uniform coverage beyond the stated model.
+Because $\rho$ is fixed, observed and missing-outcome records increase
+together; this is not an experiment isolating gains from unlabeled records.
+% Retain the earlier MNAR undercoverage and misspecification results.

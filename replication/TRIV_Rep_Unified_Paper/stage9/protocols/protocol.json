@@ -1,0 +1,38 @@
+{
+  "stage": 9,
+  "status": "frozen before confirmatory execution",
+  "replications": {
+    "rich": 500,
+    "frontier": 1000
+  },
+  "seeds": {
+    "diagnostic": 91061021,
+    "confirmatory": 91061093
+  },
+  "rich_datasets": 14000,
+  "frontier_datasets": 48000,
+  "rich_evaluations": 120000,
+  "frontier_evaluations": 96000,
+  "primary": "Point coverage and finite-set width, all failures included",
+  "audit_rates": {
+    "pilot": 0.05,
+    "uniform": 0.02,
+    "adaptive_floor": 0.01,
+    "adaptive_cap": 0.1,
+    "adaptive_pilot_calibrated_mean": 0.02
+  },
+  "alpha": {
+    "regular": 0.05,
+    "finite_projection": 0.01,
+    "finite_evaluation": 0.04
+  },
+  "scope": "Optional randomized audit design; known-nuisance frontier is a separate benchmark; no new real data.",
+  "selection": "ERM of inverse-probability audit residual loss, independent of final projection/evaluation; zero/BIC baselines pay same pilot cost; adaptive and uniform evaluation audits coupled",
+  "cost": "Original labels and pilot plus evaluation audits reported separately; no-audit baseline has fewer labels",
+  "retention": "All prior evidence and Stage8 adverse cells retained",
+  "frontier_cells": 48,
+  "diagnostic_datasets_excluded": 152,
+  "theory_statements": 7,
+  "preconfirmatory_checks": 642,
+  "freeze_utc": "2026-10-06T20:52:51.932398+00:00"
+}

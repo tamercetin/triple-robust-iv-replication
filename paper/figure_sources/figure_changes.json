@@ -1,0 +1,14 @@
+{
+  "public_release_conditional_coverage.pdf": {
+    "before_sha256": "aa81da9a39349ce18349fd646c6f89ccfb8c8da9cfe029be7f0bfc988dfb7558",
+    "after_sha256": "cc93d79555ec8731fa07bee49cc9acbf7ef16923cfc85c575f02d6cd5b74a59a"
+  },
+  "pooled_recovery_comparison.pdf": {
+    "before_sha256": "844afb6005e9b550d0851594fa36083b23e2071324ac4643b635b40098f207c4",
+    "after_sha256": "c0f55168243ec1a6c78480459306b5431ea68c1946cf2c34afd7f371b125198f"
+  },
+  "mar_instrument_alignment.pdf": {
+    "before_sha256": "7a04fe1f31e6b281f35a47f6c7defd205d7c4eeb550bbcefdd8197f2ca4fa91f",
+    "after_sha256": "3c410f82f55b7a664186c922a5b6871b278a9afbc93aa9583242296152ff7f48"
+  }
+}

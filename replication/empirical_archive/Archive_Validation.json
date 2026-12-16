@@ -1,0 +1,37 @@
+[
+  {
+    "file": "empirical_archive/original_replication.zip",
+    "sha256": "039e6af36218bc32f2c76f5dab2ee791fa4636c7088de41f8abb77e3204c6e6f",
+    "size_bytes": 125891227,
+    "members": 475,
+    "crc_verified": true,
+    "source_sha256": "9f242a8e65a6bd7286c381de7b5e0d62f171e28fd9eaec2ecc16e1ef12917c8f",
+    "source_size_bytes": 199711951,
+    "source_members": 1901,
+    "mode": "Criteo helper, Stage 3 verification files, and explicit alignment reference in the nonlinear summary and its generator",
+    "previous_delivery_sha256": "0e57cba314405b55fd1c16efcd5f9d34a154347fc30e753b2c19d550ff416af7",
+    "superseded_repair_sha256": "b9ac229e9857aa7f2a085de6457c518b80db316b2ddd8a9924e26ebfd8fdda54"
+  },
+  {
+    "file": "empirical_archive/growth_experiment.zip",
+    "sha256": "4251bc7dd616fc2b358f58157e9988a18acf5d9b18bb592603668832954102d5",
+    "size_bytes": 22356310,
+    "members": 596,
+    "crc_verified": true,
+    "source_sha256": "4251bc7dd616fc2b358f58157e9988a18acf5d9b18bb592603668832954102d5",
+    "source_size_bytes": 22356310,
+    "source_members": 596,
+    "mode": "unchanged original wrapper"
+  },
+  {
+    "file": "empirical_archive/additional_MNAR_figures.zip",
+    "sha256": "c10718ddf4b5141bc1b3aa1d41e334433897a5759f9f5195fcc6d61a05dcfa88",
+    "size_bytes": 14432385,
+    "members": 49,
+    "crc_verified": true,
+    "source_sha256": "c10718ddf4b5141bc1b3aa1d41e334433897a5759f9f5195fcc6d61a05dcfa88",
+    "source_size_bytes": 14432385,
+    "source_members": 49,
+    "mode": "unchanged original wrapper"
+  }
+]

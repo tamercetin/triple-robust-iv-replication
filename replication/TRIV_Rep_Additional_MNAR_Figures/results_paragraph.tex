@@ -1,0 +1,28 @@
+% Place after the existing joint-MNAR diagnostics, before the separate affine study.
+% Use with figure_insertions.tex; retain the original adverse experiments.
+The additional experiment increases observed-outcome information in all four
+independent estimation and evaluation samples while fixing a correctly
+specified MNAR law. Under equal block sizes, joint-estimator coverage rises
+from $75.8\%$ to $94.7\%$, RMS standardized population-moment bias falls
+from $1.354$ to $.140$, and unconditional median confidence-set diameter
+falls from $.3558$ to $.0159$.
+With additional training, the corresponding final values are $96.0\%$,
+$.0245$, and $.0163$; sequential coverage is $96.2\%$.
+Figure~\ref{fig:mnar-additional-fig01_inference} reports the complete sequences.
+All configurations beyond the shared baseline have bounded confidence sets
+and no fitting failures. The observed improvement therefore does not depend
+on returns of the full parameter space.
+
+The diagnostic figures distinguish declining estimation errors from variance
+accuracy. Mean estimated-to-exact conditional evaluation variance ratios
+remain between $.992$ and $1.001$, including configurations with substantial
+joint undercoverage. Standardized fitted-moment bias remains the relevant
+additional requirement. The sequential estimator has smaller standardized
+bias throughout this design and better coverage at smaller allocations.
+The largest additional-training allocation uses approximately $115.85$
+million records per training sample and $20.48$ million evaluation records.
+Thus the evidence supports an attainable information sequence under the
+stated model, while disclosing large information requirements. The fixed
+response fraction $.1$ increases labeled and unlabeled information together.
+Neither these comparisons nor the exact multinomial implementation establish
+an unlabeled-only gain, general superiority, or a row-processing benchmark.

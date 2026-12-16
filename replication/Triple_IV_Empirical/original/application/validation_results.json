@@ -1,0 +1,19 @@
+{
+  "source_causal_effect": 1.0,
+  "release_moment_root": 1.3333333333333333,
+  "arm_rebalanced_release_root": 1.3333333333333333,
+  "mask_enumeration_mean_error": 2.7755575615628914e-17,
+  "mask_enumeration_variance_error": 6.938893903907228e-18,
+  "unbiased_mask_variance_estimator_error": 0.0,
+  "unobserved_Y_invariance_error": 0.0,
+  "bernstein_noncoverage_probability_fixture": 0.0,
+  "p_equal_one_zero_radius": true,
+  "zero_slope_geometry_checked": true,
+  "original_reported_first_stage_wald_from_printed_numbers": 40.11111111111111,
+  "three_decimal_rounding_wald_range": [
+    27.93877551020408,
+    60.839999999999996
+  ],
+  "original_F_reported": 101.32,
+  "scope": "Exact enumeration and algebra checks; not empirical performance or a Criteo masking experiment."
+}

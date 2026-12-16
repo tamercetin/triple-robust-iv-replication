@@ -1,0 +1,10 @@
+{
+  "version": "MNAR-empirical-v1.2",
+  "date_utc": "2026-10-06T17:44:38.781186+00:00",
+  "stage": "before confirmatory execution",
+  "original_protocol_preserved": true,
+  "change": "Center the shadow-violation term: delta*(2H-1-E[2H-1]) instead of delta*(2H-1).",
+  "reason": "Interaction-dependent H reliability and the centered ZQ treatment interaction make E[2H-1] nonzero. Centering preserves the prespecified marginal response rate rho in the exclusion-violation cell. The law expectation is used only by the generator.",
+  "results_seen_before_change": "Separate-seed diagnostics R04 and R12 completed, R21 checkpointed; R19 failed at population assertion before sampling. No confirmatory MNAR run.",
+  "cells_seeds_replications_methods_changed": false
+}

@@ -1,0 +1,55 @@
+{
+  "cells": 32,
+  "method_replicates": 236000,
+  "fit_failure_method_replicates": 0,
+  "ranges": {
+    "dml_cue": {
+      "coverage_min": 0.946,
+      "coverage_max": 0.963,
+      "rejection_min": 0.036,
+      "rejection_max": 0.533
+    },
+    "half_task": {
+      "coverage_min": 0.947,
+      "coverage_max": 1.0,
+      "rejection_min": 0.0,
+      "rejection_max": 1.0
+    },
+    "hard_smd": {
+      "coverage_min": 0.951,
+      "coverage_max": 0.999,
+      "rejection_min": 0.0,
+      "rejection_max": 1.0
+    },
+    "linear_task": {
+      "coverage_min": 0.952,
+      "coverage_max": 1.0,
+      "rejection_min": 0.0,
+      "rejection_max": 0.519
+    },
+    "prediction": {
+      "coverage_min": 0.887,
+      "coverage_max": 0.976,
+      "rejection_min": 0.024,
+      "rejection_max": 0.907
+    },
+    "task_eval": {
+      "coverage_min": 0.877,
+      "coverage_max": 0.962,
+      "rejection_min": 0.042,
+      "rejection_max": 1.0
+    },
+    "task_ipw": {
+      "coverage_min": 0.915,
+      "coverage_max": 0.999,
+      "rejection_min": 0.001,
+      "rejection_max": 0.75
+    },
+    "task_joint": {
+      "coverage_min": 0.951,
+      "coverage_max": 0.998,
+      "rejection_min": 0.001,
+      "rejection_max": 1.0
+    }
+  }
+}

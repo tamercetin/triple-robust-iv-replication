@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "retained_findings_exact_match": true,
+  "all_retained_paired_comparisons_match": true,
+  "max_numeric_errors": {
+    "cover_difference": 0.0,
+    "cover_difference_mcse": 0.0,
+    "reject_false_difference": 0.0,
+    "reject_false_difference_mcse": 0.0,
+    "alignment_difference": 0.0,
+    "alignment_difference_mcse": 0.0,
+    "J": 0.0,
+    "n": 0.0,
+    "Lq": 0.0,
+    "Lh": 0.0,
+    "M": 0.0,
+    "labels": 0.0,
+    "strength": 0.0,
+    "proxy_reliability": 0.0,
+    "selection": 0.0
+  },
+  "original_tail_timing_not_recovered": true
+}

@@ -1,0 +1,145 @@
+{
+  "seed": 20261018062325,
+  "replications": 1000,
+  "cells": [
+    {
+      "cell_id": "B0",
+      "cell_index": 0,
+      "allocation": "shared_baseline",
+      "ell": 0,
+      "nW": 20000,
+      "nJ": 20000,
+      "nH": 20000,
+      "nE": 20000,
+      "shared_baseline": true
+    },
+    {
+      "cell_id": "B1",
+      "cell_index": 1,
+      "allocation": "balanced",
+      "ell": 1,
+      "nW": 80000,
+      "nJ": 80000,
+      "nH": 80000,
+      "nE": 80000,
+      "shared_baseline": false
+    },
+    {
+      "cell_id": "B2",
+      "cell_index": 2,
+      "allocation": "balanced",
+      "ell": 2,
+      "nW": 320000,
+      "nJ": 320000,
+      "nH": 320000,
+      "nE": 320000,
+      "shared_baseline": false
+    },
+    {
+      "cell_id": "B3",
+      "cell_index": 3,
+      "allocation": "balanced",
+      "ell": 3,
+      "nW": 1280000,
+      "nJ": 1280000,
+      "nH": 1280000,
+      "nE": 1280000,
+      "shared_baseline": false
+    },
+    {
+      "cell_id": "B4",
+      "cell_index": 4,
+      "allocation": "balanced",
+      "ell": 4,
+      "nW": 5120000,
+      "nJ": 5120000,
+      "nH": 5120000,
+      "nE": 5120000,
+      "shared_baseline": false
+    },
+    {
+      "cell_id": "B5",
+      "cell_index": 5,
+      "allocation": "balanced",
+      "ell": 5,
+      "nW": 20480000,
+      "nJ": 20480000,
+      "nH": 20480000,
+      "nE": 20480000,
+      "shared_baseline": false
+    },
+    {
+      "cell_id": "R1",
+      "cell_index": 6,
+      "allocation": "training_rich",
+      "ell": 1,
+      "nW": 113137,
+      "nJ": 113137,
+      "nH": 113137,
+      "nE": 80000,
+      "shared_baseline": false
+    },
+    {
+      "cell_id": "R2",
+      "cell_index": 7,
+      "allocation": "training_rich",
+      "ell": 2,
+      "nW": 640000,
+      "nJ": 640000,
+      "nH": 640000,
+      "nE": 320000,
+      "shared_baseline": false
+    },
+    {
+      "cell_id": "R3",
+      "cell_index": 8,
+      "allocation": "training_rich",
+      "ell": 3,
+      "nW": 3620387,
+      "nJ": 3620387,
+      "nH": 3620387,
+      "nE": 1280000,
+      "shared_baseline": false
+    },
+    {
+      "cell_id": "R4",
+      "cell_index": 9,
+      "allocation": "training_rich",
+      "ell": 4,
+      "nW": 20480000,
+      "nJ": 20480000,
+      "nH": 20480000,
+      "nE": 5120000,
+      "shared_baseline": false
+    },
+    {
+      "cell_id": "R5",
+      "cell_index": 10,
+      "allocation": "training_rich",
+      "ell": 5,
+      "nW": 115852375,
+      "nJ": 115852375,
+      "nH": 115852375,
+      "nE": 20480000,
+      "shared_baseline": false
+    }
+  ],
+  "dgp": {
+    "kappa": 0.3,
+    "gamma": 0.4,
+    "rho": 0.1,
+    "selection": 0.5,
+    "violation": 0.0,
+    "compression": 1.0
+  },
+  "tau": 0.4,
+  "methods": [
+    "joint",
+    "sequential"
+  ],
+  "diagnostic": false,
+  "code_sha256": "5c27205997f147fc2c2e6bf3f645e5d78b8aa1589e9790f73adc54d29886360c",
+  "baseline": "B0 is shared by balanced and training_rich; do not count it twice.",
+  "tuning": ".02*sqrt(20000/min(nW,nJ,nH)*log(nE)/log(20000))",
+  "numerical_tolerance": "min(1e-6,.01*lambda**2)"
+}

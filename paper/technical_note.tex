@@ -1,0 +1,329 @@
+\documentclass[11pt]{article}
+\usepackage{triv-paper}
+\newtheorem{assumption}[theorem]{Assumption}
+\input{mainrefs}
+\input{appendixrefs}
+\newcommand{\NoteTitle}{Confidence Projection in Finite-Support Shadow-Variable Models}
+\hypersetup{pdftitle={\NoteTitle}}
+\title{\NoteTitle}
+\author{\PaperAuthor\\\small\PaperAffiliation\\\small\PaperContact}
+\date{}
+\begin{document}
+\raggedbottom
+\numberwithin{theorem}{section}
+\numberwithin{equation}{section}
+\maketitle
+\noindent This separate technical note considers simultaneous coverage of the identified set. Theorems~\ref{m-thm:inference} and~\ref{m-thm:mnar_weak} of the companion article establish coverage at a candidate structural coefficient by moment-test inversion. Simultaneous coverage requires the confidence region to contain every compatible coefficient in the same sample.
+
+\begin{abstract}
+A moment test can cover any specified compatible coefficient without its inversion containing all compatible coefficients on the same sample. This note gives a finite-support procedure for the latter target when outcomes can be missing not at random. Under a structural bridge, shadow exclusion and bounds on the normalized observation weight and bridge coefficients, the identified set is the projection of a polyhedron. The procedure constructs simultaneous confidence regions for its coefficients or its underlying observed probabilities. Projecting either region outwards yields finite-sample containment at any causal rank. Dual residual bounds separate numerical certification from the statistical coverage argument. In a finite-support experiment the certified sets frequently equal the entire parameter space.
+\end{abstract}
+
+\citet{chenweak2026} use weak shadow measurements to bound population functionals by linear programming and construct intervals by subsampling. Here the objective is the constant-effect coefficient under a structural bridge. A common finite-sample confidence event covers all compatible coefficients simultaneously.
+
+\section{Model, target and simultaneous score inversion}\label{sec:projection_interface}
+Observe iid $O=(V,B,S,SY)$, where $B$ is a fully recorded outcome measurement, $S$ is the response indicator, and $V$ includes the variables $(A,C,D)$ entering the bridge, instrument and treatment moments. Write $P_1=P(\cdot\mid S=1)$, $\rho=P(S=1)>0$, and $P_{1n}$ for the empirical distribution over the $M$ respondents in $n$ evaluation records when $M>0$. A compatible full-data distribution reproduces the law of $O$ and satisfies $Y(d)=t d+\varepsilon$, $Y=Y(D)$,
+$\E[Y-tD-h(C)\mid A]=0$ for an admissible $h$, and $S\ind B\mid(Y,V)$. The bounds below are part of the model. Let $\Theta_I(P)$ be the set of coefficients $t\in\Theta$ attained by at least one such law. The inferential target here is a random set $\widehat C$ with $P\{\Theta_I(P)\subseteq\widehat C\}\ge1-\alpha$. Coverage of each compatible $t$ separately does not imply this simultaneous probability guarantee \citep{chernozhukovhongtamer2007}.
+
+For a preliminary construction fix $L_s$ score specifications using training independent of evaluation. Each score has full-record coefficients $f_{0,\ell},v_\ell$ and respondent coefficient $u_\ell$. Put
+$\Psi_\ell(t)=\E f_{0,\ell}-t\E v_\ell+\E_1u_\ell$ and
+$\widehat\Psi_\ell(t)=P_nf_{0,\ell}-tP_nv_\ell+P_{1n}u_\ell$;
+expectations condition on training. Let $R_{f,\ell},R_{v,\ell},R_{u,\ell}$ bound their respective population range lengths. For $M>0$, define
+\[
+ R_\ell(t)=(R_{f,\ell}+|t|R_{v,\ell})\sqrt{\log(6L_s/\alpha)/(2n)}
+                 +R_{u,\ell}\sqrt{\log(6L_s/\alpha)/(2M)}.
+\]
+\begin{theorem}[Simultaneous score bands]\label{mn4-thm:finiteband}
+With probability at least $1-\alpha$, either $M=0$ or
+$|\widehat\Psi_\ell(t)-\Psi_\ell(t)|\le R_\ell(t)$ for all $t$ and $\ell$ simultaneously. If $|\Psi_\ell(t)|\le B_\ell(t)$ for all $\ell$ and $t\in\Theta_I(P)$ on a training event of probability $1-\beta$, the intersection $\bigcap_{\ell\le L_s}\{t\in\Theta: |\widehat\Psi_\ell(t)|\le B_\ell(t)+R_\ell(t)\}$ contains that set with probability at least $1-\alpha-\beta$. Return $\Theta$ at zero observed-outcome count.
+\end{theorem}
+\begin{proof}
+Hoeffding controls each of the $3L_s$ full or selected coefficient means at error $\alpha/(3L_s)$. For the selected means, condition on each response pattern with positive count, use its iid $P_1$ observations, and integrate. A union bound needs no independence between these means. Affinity in $t$ gives the asserted event simultaneously over all real $t$. Intersect with the simultaneous bias event and use the triangle inequality. Zero slope or variance is permitted; sample ranges do not substitute for population range bounds.
+\end{proof}
+
+\section{The sharp set and coefficientwise confidence regions}\label{app:H}\label{sec:projection_detail}
+Assume known finite supports, with $V$ containing $(A,C,D)$. Use saturated indicator vectors
+$\xi(Y,V)$, $a(A)$, $\zeta(C)$, and $u(B,V)$, the last containing
+both $(B,V)$ and $V$ indicators. Here $a(A)$ is a vector of indicators
+imposing the conditional bridge equation, rather than an instrument
+required to satisfy conditional centering. Write $\pi_0(Y,V)=P(S=1\mid Y,V)>0$ on the full support, so $\omega=\rho/\pi_0$. Parameterize
+$\omega(Y,V)=\xi(Y,V)^\top w$ and
+$h(C)=\zeta(C)^\top h$, where $h$ on the right is the bridge
+coefficient vector. Set
+$\mathsf A=\E_1[u\xi^\top]$,
+$b=\E u$,
+$\mathsf B=\E_1[aY\xi^\top]$,
+$d=\E[aD]$, and $Q=\E[a\zeta^\top]$.
+For imposed model bounds $W\ge1$, $0\le H_{\rm br}<\infty$, and a closed
+parameter interval $\Theta$, possibly $\R$, the identified set under
+these bounded finite-support restrictions is
+\begin{equation}
+ \begin{split}
+ \Theta_I(P)
+ =\operatorname{proj}_t\bigl\{(w,h,t):
+ &\ \rho\mathbf1\le w\le W\mathbf1,\quad
+    \|h\|_{\ell^1}\le H_{\rm br},\quad t\in\Theta,
+ \\
+ &\ \mathsf Aw=b,\qquad
+    \mathsf Bw-td-Qh=0
+ \bigr\}.
+ \end{split}
+ \label{eq:main_projection}
+\end{equation}
+\begin{theorem}[Sharp bounded finite-support projection]\label{mn4-thm:sharp}
+Under the support and bound restrictions just stated, \eqref{eq:main_projection} is the sharp identified set under the shadow and constant-effect bridge model. It is a possibly empty or unbounded interval when $\Theta$ is an interval; endpoints are linear-program optima. Neither calibration uniqueness nor a rank lower bound is required.
+\end{theorem}
+\begin{proof}
+A compatible law supplies $w=\rho/\pi_0$, its bounds, and the bridge coefficients, so all constraints are necessary. Conversely, feasible $w$ defines $dP^w=\omega\,dP_1$. Saturated calibration implies $\E_1\omega=1$ and preserves the full $(B,V)$ marginal. Selection probability $\rho/\omega\in(0,1]$ depends on $(Y,V)$ and generates the observed selected measure $\rho P_1$ and missing measure $(\omega-\rho)P_1$. Hence it reproduces the observed law and satisfies exclusion. Since $A,C,D$ are in $V$, the causal equations give the bridge. Set $\varepsilon=Y-tD$ and $Y(d)=td+\varepsilon$ to obtain the constant-effect model. Splitting bridge coefficients into positive and negative parts gives a polyhedron; its one-dimensional projection is a polyhedron, proving the endpoint claims.
+\end{proof}
+
+For integrated sensitivity, replace the two equalities by
+$|\mathsf Aw-b|\le\Delta_B$ and $|\mathsf Bw-td-Qh|\le\Delta_C$, retaining zero allowance for the $V$ calibration rows. Denote the resulting feasible set of triples $(w,h,t)$ by $\mathcal G_\Delta(P)$.
+\begin{proposition}[Scope of integrated sensitivity]\label{mn4-prop:senssharp}
+Within each $V$ cell allow every pairing of the admissible missing $Y$ and $B$ marginals. Its projection is sharp for these integrated restrictions, the weight/bridge bounds, and $\omega_0=\rho/P(S=1\mid Y,V)$, allowing selection to depend on $B$. It is only an outer set for stronger $L^2$ discrepancy restrictions implying these integrated bounds. At zero allowance it agrees with the exact-shadow projection.
+\end{proposition}
+\begin{proof}
+Weighting $(Y,V)$ functions by $\omega_0$ proves necessity. Given feasible $w$, the missing $(Y,V)$ marginal is $\mu_Y=(\omega-\rho)P_{1,Y,V}$ and the observed missing $(B,V)$ marginal is $\mu_B=P_{B,V}-\rho P_{1,B,V}$. Exact $V$ rows give equal mass $m_v$ in each $v$. Couple them by $\mu_Y(y,v)\mu_B(b,v)/m_v$ when $m_v>0$, and zero otherwise, then add $\rho P_1$. The resulting law has $P(S=1\mid Y,V)=\rho/\omega$ and exactly the specified integrated discrepancies; the same potential-outcome construction supplies the target. If additional joint cells are forbidden, require a coupling supported on the allowed cells. At zero discrepancy the preceding theorem supplies a shadow-independent coupling. Norm-ball restrictions imply coordinate bounds by Cauchy--Schwarz, but those bounds do not generally imply the norm ball.
+\end{proof}
+
+\paragraph{One containment argument for both implementations.}
+If an event $E$ of probability at least $1-\alpha$ embeds every compatible full law into a computed feasible region $\widehat{\mathcal F}$, then pathwise on $E$,
+$\Theta_I\subseteq\operatorname{proj}_t\widehat{\mathcal F}$. Any verified outer enlargement has the same coverage. This is simultaneous containment because the event is common to all compatible laws. The two following constructions establish the required embeddings with different statistical regions.
+
+\paragraph{Coefficientwise CP or Hoeffding bands.}
+Let the dimensions of $(\xi,u,a,\zeta)$ be $(m,p,r,q)$, $n$ the total count, $M$ the observed-outcome count, and $|Y|\le Y_*$, $|D|\le D_*$. For $M>0$, put $L_*=pm+p+rm+r+rq+1$, $e_k=\sqrt{\log(2L_*/\alpha)/(2k)}$, and $\underline\rho=\max(0,\widehat\rho-e_n)$.
+\begin{lemma}[Simultaneous coefficient event]\label{mn4-lem:matrixevent}
+Except on an event of probability at most $\alpha$ on $M>0$,
+\[
+ \begin{gathered}
+ \|\widehat{\mathsf A}-\mathsf A\|_{\max}\le e_M,\qquad
+ \|\widehat{\mathsf B}-\mathsf B\|_{\max}\le2Y_*e_M,\\
+ \|\widehat b-b\|_\infty,|\widehat\rho-\rho|,\|\widehat Q-Q\|_{\max}\le e_n,\qquad
+ \|\widehat d-d\|_\infty\le2D_*e_n.
+ \end{gathered}
+\]
+\end{lemma}
+\begin{proof}
+There are $L_*$ scalar coefficients, with ranges one, $2Y_*$ or $2D_*$. Apply two-sided Hoeffding with error $\alpha/L_*$ to each, condition on the response pattern for selected coefficients, integrate, and use a union bound. No rank or minimum cell-probability condition is used.
+\end{proof}
+For $s=\pm1$, retain $\underline\rho\mathbf1\le w\le W\mathbf1$, $\|h\|_{\ell^1}\le H_{\rm br}$, $t\in\Theta$, $st\ge0$, and impose
+\begin{equation}\label{mn4-eq:samplecal}
+\begin{split}
+ |\widehat{\mathsf A}w-\widehat b|&\le\Delta_B+e_M(\mathbf1^\top w)\mathbf1+e_n\mathbf1,\\
+ |\widehat{\mathsf B}w-t\widehat d-\widehat Qh|&\le\Delta_C+2Y_*e_M(\mathbf1^\top w)\mathbf1+2D_*e_nst\mathbf1+e_nH_{\rm br}\mathbf1.
+\end{split}
+\end{equation}
+\begin{theorem}[Coefficientwise projection coverage]\label{mn4-thm:projection}
+The union of these two target projections contains $\operatorname{proj}_t\mathcal G_\Delta(P)$ with probability at least $1-\alpha$, for every $\rho>0$ and every causal/recovery rank. Return $\Theta$ at $M=0$. Four endpoint LPs compute the sign-branch intervals, retaining empty and unbounded cases.
+\end{theorem}
+\begin{proof}
+On the coefficient event, nonnegative $w$ gives
+$|(\widehat{\mathsf A}-\mathsf A)w|\le e_M\mathbf1^\top w$ and the corresponding outcome bound $2Y_*e_M\mathbf1^\top w$. Treatment and bridge errors are bounded by $2D_*e_n|t|$ and $e_nH_{\rm br}$. Every population-feasible triple is therefore sample-feasible with $st=|t|$, simultaneously. The common containment argument proves coverage, including the zero-count rule. Split $h=h^+-h^-$ with $\mathbf1^\top(h^++h^-)\le H_{\rm br}$ to obtain LPs.
+\end{proof}
+\begin{corollary}[Entrywise exact-binomial bands]\label{mn4-cor:binomial}
+A simultaneous event with bounds $(E_A,E_B,e_b,e_d,E_Q,\underline\rho)$ may replace the statistical allowances by $E_Aw+e_b$ and $E_Bw+e_dst+H_{\rm br}q_*$, where $(q_*)_j=\max_k(E_Q)_{jk}$. Coverage is unchanged. Such an event follows from Bonferroni Clopper--Pearson intervals for the full $(B,V)$ probabilities, selected $(Y,V,B)$ probabilities and $\rho$, with exact known zeros retained.
+\end{corollary}
+\begin{proof}
+Nonnegative $w$ gives the first two matrix products; $st=|t|$ and $\|h\|_{\ell^1}\le H_{\rm br}$ give the remaining allowances. Each primitive count is binomial marginally, conditionally on the selected count where applicable. Integrate and union-bound; propagate primitive intervals through the known linear combinations, choosing endpoints according to coefficient signs. Independence of counts is unnecessary.
+\end{proof}
+\begin{corollary}[Outer consistency]\label{mn4-cor:projectioncons}
+At fixed finite supports, fixed $W,H_{\rm br}$, compact $\Theta$, $\rho>0$, and nonempty population projection, the maximum distance from the sample projection to the population projection tends to zero in probability; the supremum for an empty set is zero. This is not uniform near rank loss.
+\end{corollary}
+\begin{proof}
+Coefficients converge and radii vanish as $M/n\to_p\rho$. Any violating subsequence has a further almost-surely convergent subsequence of coefficients. Compactness of $(w,h,t)$ and passage to one sign yield a limiting population-feasible triple, contradicting positive target distance. No inner approximation is asserted. Taking $\alpha_n\downarrow0$ with $\log(1/\alpha_n)/M\to_p0$ additionally makes containment probability tend to one.
+\end{proof}
+
+\section{Confidence regions for the observed probabilities}\label{note:obs}
+A common probability vector can tighten the coefficientwise approach by imposing the same observed-data law in all cell restrictions. Specialize to a binary shadow measurement $H=B$. To avoid confusion with the bridge bound $H_{\rm br}$, subscripts on a cell probability index values of the measurement by $h\in\{0,1\}$. Write
+$p_{0vh}=P(S=0,V=v,H=h)$,
+$p_{1vyh}=P(S=1,V=v,Y=y,H=h)$, and
+$s_{vy}=\sum_hp_{1vyh}$.
+The unobserved masses are
+$x_{vy}=P(S=0,V=v,Y=y)$ and
+$z_{vyh}=P(S=0,V=v,Y=y,H=h)$;
+$z$ allocates the missing-outcome mass $x$ across shadow-variable
+values. For $q_{vy}=P(H=1\mid Y=y,V=v)$, compatibility requires
+\[
+\begin{gathered}
+ p\in\Delta_{\rm obs},
+ \quad x,z\ge0,
+ \quad \rho=\sum_{vy}s_{vy},
+ \quad
+ \nu_v=\sum_hp_{0vh}+\sum_ys_{vy},
+ \\
+ \sum_yz_{vyh}=p_{0vh},
+ \quad
+ \sum_hz_{vyh}=x_{vy},
+ \quad
+ z_{vy1}=q_{vy}x_{vy},
+ \quad
+ p_{1vy1}=q_{vy}s_{vy},
+ \\
+ \rho(x_{vy}+s_{vy})\le Ws_{vy},
+ \qquad
+ \sum_{v:A(v)=a_*,\,y}y(x_{vy}+s_{vy})
+ =\sum_{v:A(v)=a_*}
+   \nu_v\{tD(v)+h(C(v))\}.
+\end{gathered}
+\]
+Here $0\le q_{vy}\le1$, $\Delta_{\rm obs}$ is the observed
+probability simplex, and $W<\infty$ is a supplied bound on the
+true normalized inverse-probability-of-observation weight
+$\omega_0=\rho/\Prb(S=1\mid Y,V)$.
+For the linear-program implementation, the finite bounds on $t$ and the bridge coefficients are maintained model restrictions. If they are imposed only for computation, the coverage target is the projection of the completions satisfying those bounds. Conditional probabilities $q_{vy}$ at
+null $(Y,V)$ cells can be assigned any value in $[0,1]$.
+
+Build simultaneous confidence regions for $p$, $q$, and $(\rho,\nu)$ with errors
+$\alpha_P,\alpha_q,\alpha_A$ summing to $\alpha_0$. Conditional-binomial intervals for $q_{vy}$ are $[0,1]$ for zero selected cell counts. A common-probability region can use binomial bands; the split-sample likelihood method instead uses an independent fit $\widetilde p$ and a fresh multinomial count vector.
+\begin{lemma}[Split-likelihood region]\label{mn7-lem:universal}
+For an independently trained probability vector $\widetilde p$ and evaluation counts $C_o$, the region
+$\mathcal P_{\rm UL}=\{p:\sum C_o\log p_o\ge\sum C_o\log\widetilde p_o+\log\alpha_P\}$
+has coverage at least $1-\alpha_P$, including boundary laws. Use $0\log p=0$; a threshold $-\infty$ imposes no restriction.
+\end{lemma}
+\begin{proof}
+Conditional on training, the likelihood ratio on the support of $p_0$ has expectation
+$\{\sum_{o:p_{0o}>0}\widetilde p_o\}^{n_{\rm ev}}\le1$. Markov's inequality bounds rejection by $\alpha_P$. A true null cell is never observed; if $\widetilde p$ vanishes at an observed cell the threshold is $-\infty$. Integrate over training. This is the split-likelihood construction of \citet{wasserman2020}.
+\end{proof}
+Relax the shared-shadow products by
+$q^-x\le z_1\le q^+x$ and $q^-s\le p_{11}\le q^+s$, and replace $\rho$ in $\rho(x+s)\le Ws$ by $\rho^-$. Keep all probability and mass identities jointly. For $u=xv$ on a bounded rectangle, retain the four McCormick inequalities
+\[
+ u\ge\ell_xv+\ell_vx-\ell_x\ell_v,\quad u\ge u_xv+u_vx-u_xu_v,\quad
+ u\le u_xv+\ell_vx-u_x\ell_v,\quad u\le\ell_xv+u_vx-\ell_xu_v.
+\]
+
+These are McCormick envelopes \citep{mccormick1976}. Apply them to
+$t\nu_v$ and $h(C(v))\nu_v$. A likelihood constraint can itself be relaxed by upper tangents to the log. For every positive evaluation count introduce $\ell_o$ and impose, at retained points $a>0$,
+$\ell_o\le\log a-1+p_o/a$ and $\sum_o C_o\ell_o\ge c$, where
+$c=\sum_o C_o\log\widetilde p_o+\log\alpha_P$. When $c=-\infty$ the likelihood condition is omitted.
+\begin{theorem}[Joint-probability projection coverage]\label{mn7-thm:projection}
+The resulting outer projection, or an interval containing it with verified outer endpoints, simultaneously contains the entire maintained identified set with probability at least $1-\alpha_0$. No affine shadow regression, nonzero relevance, or identified selection law is required. Solver failure may return the prespecified parameter range.
+\end{theorem}
+\begin{proof}
+Fix the common confidence event and any compatible full law. Its $(p,x,z,\rho,\nu,t,h)$ obey all mass and causal constraints. Its common $q$ lies in the intervals; nonnegative masses and $\rho^-\le\rho$ preserve the relaxed weight bound. Each actual bilinear product satisfies the four envelopes, by expanding products of nonnegative distances to rectangle endpoints. For positive-count cells choose $\ell_o=\log p_o$; true null cells have zero count almost surely. Concavity gives every tangent inequality and the confidence region gives their aggregate lower bound. Thus every compatible law embeds on the same event. The common containment argument and the union bound prove the claim. Relaxed optimizers need not themselves be compatible laws.
+\end{proof}
+
+\section{Certifying the outer endpoints}\label{note:numerical}
+An endpoint must be bounded in the direction that preserves containment.
+For minimization this requires a lower bound on the optimum, not a
+feasible primal objective. Maximization is handled by negating the objective.
+\begin{proposition}[Common endpoint and infeasibility certificate]\label{mn4-prop:duality}\label{mn7-prop:certificate}
+For $\inf\{c^\top x:Gx\le g,Ex=e\}$, let $\mathcal B$ index the bounded coordinates, with $|x_j|\le B_j$ for $j\in\mathcal B$. For $\lambda\ge0$, unrestricted $\mu$, and $r=c+G^\top\lambda+E^\top\mu$, require $r_j=0$ on every unbounded coordinate. Then
+\begin{equation}\label{mn7-eq:dual}
+ \inf c^\top x\ge-\lambda^\top g-\mu^\top e-\sum_{j\in\mathcal B} B_j|r_j|.
+\end{equation}
+The same feasible set is empty if, with zero residual on unbounded coordinates,
+$\lambda^\top g+\mu^\top e+\sum_{j\in\mathcal B}B_j|(G^\top\lambda+E^\top\mu)_j|<0$.
+\end{proposition}
+\begin{proof}
+For any feasible $x$, $c^\top x=r^\top x-\lambda^\top Gx-\mu^\top Ex\ge-\sum B_j|r_j|-\lambda^\top g-\mu^\top e$. Apply the same inequality to $c=0$ for infeasibility. Objectives $c=\pm e_t$ provide outward lower/upper endpoints; uncertified primal feasible endpoints have the wrong direction. Failed certificates may return the full parameter range (or sign branch).
+\end{proof}
+For finite likelihood threshold, one retained tangent bounds $\ell_o\le U_o$ on $p_o\in[0,1]$; the aggregate inequality gives
+$\ell_o\ge\{c-\sum_{r\ne o}C_rU_r\}/C_o$ at positive counts. Thus all likelihood auxiliaries have finite bounds without imposing a probability floor. Omit zero-count auxiliaries and, at $c=-\infty$, all likelihood constraints. Rational or outward-rounded certificates concern supplied numerical coefficients; statistical coverage still requires valid confidence bands and outward-rounded statistical inputs.
+
+\paragraph{Likelihood approximation and adaptive refinement.}
+\begin{proposition}[Fixed relative tangent grids need not contract]\label{mn7-prop:mesh}
+On a fixed positive alphabet with $K>1$ and empirical probabilities $\widehat p\to p_0>0$, suppose each coordinate has finitely many relative tangency points, including $a_o=\widehat p_o$ or $(n\widehat p_o+1/2)/(n+K/2)$, and one. Other distinct points stay separated from $a_o$ in relative distance. For fixed $\alpha_P$, the likelihood relaxation alone contains a nonvanishing simplex neighborhood of $\widehat p$ with probability tending to one.
+\end{proposition}
+\begin{proof}
+For $T_a(p)=\log a-1+p/a$, strict concavity gives $T_b(a)>T_a(a)$ for $b\ne a$. Separation and positivity give a common neighborhood in which the base tangent is the minimum. At $a_o=\widehat p_o$, its count-weighted sum is the saturated log likelihood throughout that simplex neighborhood, and exceeds the training likelihood threshold. For the smoothed base, $n\widehat p_o/a_o-n=K/2-(n+K/2)/\{2(n\widehat p_o+1/2)\}=O_p(1)$. At $\widehat p$ tangents majorize the saturated likelihood, and their sum changes by less than $\log(1/\alpha_P)/2$ in a sufficiently small fixed neighborhood; the threshold is lower by at least $\log(1/\alpha_P)$. This concerns the likelihood relaxation only, not failure of the unrelaxed method.
+\end{proof}
+\begin{proposition}[Containment at finite adaptive stops]\label{mn8-prop:adaptive}
+Any data-dependent finite sequence of positive tangency points preserves the simultaneous containment in Theorem~\ref{mn7-thm:projection}. At a finite computational stopping index $K$, the best verified bounds $\max_{k\le K}L_k$, $\min_{k\le K}U_k$ retain coverage. A cap does not certify convergence.
+\end{proposition}
+\begin{proof}
+On the original confidence event, every compatible embedding satisfies $\log p_o\le\log a-1+p_o/a$ for every positive $a$ simultaneously. Hence all finite, adaptively chosen cuts preserve feasibility. Verified endpoints contain each compatible target after every round; taking their intersection and substituting a finite random index preserves that pathwise inclusion. No new statistical error allocation is needed.
+\end{proof}
+\begin{lemma}[Exact endpoint refinement]\label{mn8-lem:convergence}
+On a compact outer domain with a nonempty exact-likelihood feasible set, suppose exact LP optimizers have $p_o\ge\delta>0$ at every positive-count cell. With exact tangents at optimizer coordinates, retained cuts, exact solves and no cap, endpoint objectives converge to their exact-likelihood optima with the remaining outer constraints unchanged.
+\end{lemma}
+\begin{proof}
+For minimization, nested cuts make objectives monotone and bounded above by the exact-likelihood optimum. Take a convergent optimizer subsequence. Every later iterate satisfies each earlier coordinate tangent. Passing first along later iterates and then along the earlier subsequence gives $\ell_o^*\le\log p_o^*$; the positive floor justifies continuity. The aggregate inequality and other closed constraints make the limit exact-likelihood feasible. Its objective is the monotone limit, so equals the optimum. Reverse objectives for maximization. McCormick and shadow-interval relaxations remain; any numerical tangency floor must eventually be inactive here.
+\end{proof}
+\begin{proposition}[Likelihood accuracy and contraction]\label{mn8-prop:contraction}
+On a fixed positive alphabet with comparable training/evaluation sizes and $\widetilde p-p_0=O_p(n^{-1/2})$, uniformly over $p$ with
+$\sum C_o\log p_o\ge\sum C_o\log\widetilde p_o+\log\alpha_P-\varepsilon_n$, $\varepsilon_n\ge0$,
+$\|p-p_0\|_1=O_p(n^{-1/2}+\sqrt{\varepsilon_n/n})$.
+If active coordinates and their nearest tangency points are in $[\delta,1]$ within distance $h_n$, total tangent error is at most $nh_n^2/(2\delta^2)$. Thus $h_n=O(n^{-1/2})$ retains root-$n$ likelihood contraction, without asserting contraction of a partially identified target set.
+\end{proposition}
+\begin{proof}
+Subtract the likelihood inequality from the saturated likelihood:
+$n\KL(\widehat p\Vert p)\le n\KL(\widehat p\Vert\widetilde p)+\log(1/\alpha_P)+\varepsilon_n$.
+Fixed positivity and root-$n$ probability errors bound the first right term by $O_p(1)$. Pinsker and $\|\widehat p-p_0\|_1=O_p(n^{-1/2})$ prove the uniform rate. Taylor's integral remainder gives
+$0\le\log a+(p-a)/a-\log p\le(p-a)^2/(2\delta^2)$; weight by counts to obtain the stated error.
+\end{proof}
+
+\paragraph{Implementation used in the experiment.}
+The cutting-plane implementation \citep{kelley1960} adds one upper
+tangent for each positive-count cell at
+$a_o^{(k)}=\min\{1,\max(p_o^{(k)},10^{-10})\}$, where $p^{(k)}$ is
+the current endpoint solution. All earlier cuts remain. The numerical
+floor applies to the tangency point, not to feasible probabilities.
+Stop when the log-likelihood shortfall
+$[c-\sum_o C_o\log p_o^{(k)}]_+$ is at most $0.05$ or after 30 rounds
+per endpoint. The fixed cap does not imply convergence to the unrelaxed
+endpoint. Report the best verified outward bounds through the stopping
+round. If no valid bounds can be verified, return the parameter range.
+
+The implementation computes the dual residual correction in exact rational arithmetic for the supplied LP coefficients and coordinate bounds. Its floating-point inequalities are relaxed outwards, and the residual correction uses the original coordinate box, which every compatible embedding must satisfy on the confidence event. The reported certificate therefore applies to the relaxed system intersected with that box. The Clopper--Pearson inputs use numerical beta quantiles widened by $10^{-12}$ and truncated to $[0,1]$. The dual calculation certifies the optimization bound conditional on those inputs. An end-to-end numerical guarantee also requires verified enclosures for the statistical quantiles.
+\section{What simultaneous coverage looks like in the finite-support experiment}\label{sec:stage6_projection}
+
+Let $A,D\in\{-1,1\}$, $V=(A,D)$, $C$ be constant, and
+$Y\in\{-1,0,1\}$. At $\tau_0=.8$, set
+\[
+ \begin{aligned}
+ P(A=a,D=d)&=(1+\kappa ad)/4,\qquad
+ (p_{-1},p_0,p_1)=
+ (1/3-\tau_0\kappa a/2,1/3,1/3+\tau_0\kappa a/2),\\
+ P(Y=y\mid A=a,D=d)&=p_y,\qquad
+ P(S=1\mid Y=y,V)=\rho/(3p_y),\\
+ P(H=1\mid Y=y,V)&=1/2+\gamma(y-\tau_0\kappa a),
+ \qquad H\ind S\mid (Y,V).
+ \end{aligned}
+\]
+The target space is $[-1.5,1.5]$, $\rho\le\omega\le2$, and $|h|\le1$.
+The design varies instrument relevance $\kappa$, measurement slope
+$\gamma$, response rate $\rho$ and record count. The 15 sample configurations use eight distinct single-record laws indexed by $(\kappa,\gamma,\rho)$. For each configuration an independent population program determines the reference identified interval. It chooses missing masses
+$0\le x_{vy}\le(2-\rho)P_1(v,y)$, enforces
+$\sum_y x_{vy}P(H=h\mid v,y,S=1)=P(v,h,S=0)$ and imposes the structural
+bridge. The endpoints agree with \eqref{eq:main_projection} to $10^{-7}$.
+
+The original comparison includes 500 replications in each cell. Both
+Clopper--Pearson (CP) and Hoeffding projections contain the complete
+population interval in all 7,500 cases; the former returns the entire
+parameter range in 7,498 and the latter in 7,500. The zero-radius
+plug-in alternative often returns an empty set; its point coverage
+ranges from 10.6\% to 72.4\%. The first two coverage frequencies concern simultaneous containment;
+the plug-in frequencies concern point coverage within each cell.
+
+The common-probability constraints reduce the mean diameter in cell
+P15 ($n=320{,}000$): 2.334 versus 3.000 for coefficientwise CP in a
+separate 200-replication comparison (paired reduction .666, MCSE
+.00795). Both procedures return the full range in the remaining cells.
+\par\medskip\noindent\begin{minipage}{\linewidth}
+Figure~\ref{fig:projection_comparison} reports a separate 100-replication
+adaptive-refinement comparison. The refinement cap was reached in
+70.67\% of the 1,500 fits; none failed and all contained the reference
+set. The cap concerns numerical refinement, not coverage.
+
+\par\smallskip{\centering
+ \includegraphics[width=.92\linewidth]{figures/projection_comparison.pdf}
+ \captionof{figure}{Projection refinement in the finite-support experiment.
+ Panel A: cap frequencies, with pointwise 95\% Wilson intervals (100
+ matched replications per cell). Panel B: mean diameter in P15, with
+ $\pm1.96$ MCSE. The values are 2.3735 (adaptive), 3.0000 (fixed grid),
+ and 2.3239 (jointly constrained CP). All three give 3 in P01--P14.
+ Each sample configuration contributes 100 replications to the pooled frequency.}
+ \label{fig:projection_comparison}\par}\end{minipage}\par\medskip
+
+The reproduction package indexes the design in
+\path{empirical_archive/extended_results/projection_design.csv}
+and the method summaries in \path{projection_methods.csv} and
+\path{coherent_projection_methods.csv} in that directory. Under
+\path{TRIV_Rep_Unified_Paper/} in \path{empirical_archive/original_replication.zip},
+the 200-replication joint comparison is in
+\path{stage7/results/projection_summary.csv} and
+\path{stage7/results/projection_paired.csv}. The 100-replication
+refinement summary is in \path{stage8/results/projection_summary.csv}.
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

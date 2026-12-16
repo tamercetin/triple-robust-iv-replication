@@ -1,0 +1,9 @@
+{
+  "rows": 4500,
+  "datasets": 1500,
+  "cells": 15,
+  "replications": 100,
+  "all_expected_keys": true,
+  "frozen_hashes_unchanged": true,
+  "failures": 0
+}

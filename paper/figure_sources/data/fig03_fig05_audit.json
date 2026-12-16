@@ -1,0 +1,42 @@
+{
+  "fig03": {
+    "observation_rows": 43948,
+    "quantile_rows": 44,
+    "density_grid_rows": 17644,
+    "x_limits": {
+      "standardized_population_bias": [
+        -3.898582988925659,
+        4.302831130384414
+      ],
+      "variance_ratio": [
+        0.5852968601288271,
+        1.5291862939841023
+      ]
+    },
+    "all_observed_tails_within_axes": true,
+    "distribution_intervals": "empirical, not confidence intervals"
+  },
+  "fig05": {
+    "quantile_rows": 11948,
+    "cells": [
+      "B0",
+      "B3",
+      "R5"
+    ],
+    "x_limits": [
+      -3.55,
+      3.55
+    ],
+    "y_limits": [
+      -5.887147800397423,
+      6.6403490815460575
+    ],
+    "all_order_statistics_within_axes": true,
+    "all_panels_share_axes": true,
+    "plotting_positions": "(rank - 0.5) / successful_fits"
+  },
+  "source_rows": 22000,
+  "successful_source_rows": 21974,
+  "no_simulations": true,
+  "no_source_records_modified": true
+}

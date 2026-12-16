@@ -1,0 +1,6 @@
+numpy
+scipy
+pandas
+matplotlib
+# Python 3.12 and TeX Live (pdflatex, bibtex) were used for edition 2.1.
+# Exact installed versions are recorded in stage6/audit/environment.json.

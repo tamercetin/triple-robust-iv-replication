@@ -1,0 +1,15 @@
+{
+  "source_sha256": "aac28c781ae7f3ac4eca73cb4b91e26ac001ef3e460f86f117528e0425e92b7b",
+  "figures": [
+    "fig01_inference",
+    "fig02_learning"
+  ],
+  "formats": [
+    "pdf",
+    "svg",
+    "png450dpi"
+  ],
+  "palette": "black, gray, white",
+  "new_simulations": 0,
+  "frozen_results_modified": false
+}

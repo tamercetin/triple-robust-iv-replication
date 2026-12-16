@@ -1,0 +1,246 @@
+{
+  "file_sha256": "2716e1bf0fd157a93b5bf86924d9088419dfbac2022c6cd90030220634f616dc",
+  "publisher_checksum_match": true,
+  "rows": 13979592,
+  "columns": [
+    "f0",
+    "f1",
+    "f2",
+    "f3",
+    "f4",
+    "f5",
+    "f6",
+    "f7",
+    "f8",
+    "f9",
+    "f10",
+    "f11",
+    "treatment",
+    "conversion",
+    "visit",
+    "exposure"
+  ],
+  "missing_cells": 0,
+  "nonfinite_feature_cells": 0,
+  "binary_one_counts": {
+    "treatment": 11882655,
+    "conversion": 40774,
+    "visit": 656929,
+    "exposure": 428212
+  },
+  "binary_one_rates": {
+    "treatment": 0.8500001287591226,
+    "conversion": 0.002916680257907384,
+    "visit": 0.046992000911042324,
+    "exposure": 0.03063122299992732
+  },
+  "control_exposed_rows": 0,
+  "conversion_without_visit_rows": 0,
+  "contingency": [
+    {
+      "treatment": 0,
+      "conversion": 0,
+      "visit": 0,
+      "exposure": 0,
+      "rows": 2016832
+    },
+    {
+      "treatment": 0,
+      "conversion": 0,
+      "visit": 0,
+      "exposure": 1,
+      "rows": 0
+    },
+    {
+      "treatment": 0,
+      "conversion": 0,
+      "visit": 1,
+      "exposure": 0,
+      "rows": 76042
+    },
+    {
+      "treatment": 0,
+      "conversion": 0,
+      "visit": 1,
+      "exposure": 1,
+      "rows": 0
+    },
+    {
+      "treatment": 0,
+      "conversion": 1,
+      "visit": 0,
+      "exposure": 0,
+      "rows": 0
+    },
+    {
+      "treatment": 0,
+      "conversion": 1,
+      "visit": 0,
+      "exposure": 1,
+      "rows": 0
+    },
+    {
+      "treatment": 0,
+      "conversion": 1,
+      "visit": 1,
+      "exposure": 0,
+      "rows": 4063
+    },
+    {
+      "treatment": 0,
+      "conversion": 1,
+      "visit": 1,
+      "exposure": 1,
+      "rows": 0
+    },
+    {
+      "treatment": 1,
+      "conversion": 0,
+      "visit": 0,
+      "exposure": 0,
+      "rows": 11055129
+    },
+    {
+      "treatment": 1,
+      "conversion": 0,
+      "visit": 0,
+      "exposure": 1,
+      "rows": 250702
+    },
+    {
+      "treatment": 1,
+      "conversion": 0,
+      "visit": 1,
+      "exposure": 0,
+      "rows": 385634
+    },
+    {
+      "treatment": 1,
+      "conversion": 0,
+      "visit": 1,
+      "exposure": 1,
+      "rows": 154479
+    },
+    {
+      "treatment": 1,
+      "conversion": 1,
+      "visit": 0,
+      "exposure": 0,
+      "rows": 0
+    },
+    {
+      "treatment": 1,
+      "conversion": 1,
+      "visit": 0,
+      "exposure": 1,
+      "rows": 0
+    },
+    {
+      "treatment": 1,
+      "conversion": 1,
+      "visit": 1,
+      "exposure": 0,
+      "rows": 13680
+    },
+    {
+      "treatment": 1,
+      "conversion": 1,
+      "visit": 1,
+      "exposure": 1,
+      "rows": 23031
+    }
+  ],
+  "features": {
+    "f0": {
+      "min": 12.616364906986496,
+      "max": 26.74525510669564,
+      "mean": 19.62029748724442,
+      "sd": 5.377463629463962,
+      "distinct_values": null
+    },
+    "f1": {
+      "min": 10.059654474774549,
+      "max": 16.34418683323554,
+      "mean": 10.069976509475106,
+      "sd": 0.10475572707307969,
+      "distinct_values": 60
+    },
+    "f2": {
+      "min": 8.214382844395335,
+      "max": 9.051961945804948,
+      "mean": 8.44658230692245,
+      "sd": 0.29931608908815704,
+      "distinct_values": null
+    },
+    "f3": {
+      "min": -8.39838674285089,
+      "max": 4.679881620097284,
+      "mean": 4.178923067825266,
+      "sd": 1.3366449492762364,
+      "distinct_values": 552
+    },
+    "f4": {
+      "min": 10.280525225748212,
+      "max": 21.12350773431505,
+      "mean": 10.338837294853896,
+      "sd": 0.34330813664244914,
+      "distinct_values": 260
+    },
+    "f5": {
+      "min": -9.011891520498516,
+      "max": 4.115453421277861,
+      "mean": 4.028512923193422,
+      "sd": 0.4310974289197804,
+      "distinct_values": 132
+    },
+    "f6": {
+      "min": -31.429783775633886,
+      "max": 0.294442711255606,
+      "mean": -4.155355515113871,
+      "sd": 4.577913961819066,
+      "distinct_values": 1645
+    },
+    "f7": {
+      "min": 4.833814577796811,
+      "max": 11.998400591725757,
+      "mean": 5.101764646545401,
+      "sd": 1.2052476869910351,
+      "distinct_values": null
+    },
+    "f8": {
+      "min": 3.63510661177053,
+      "max": 3.971857989350875,
+      "mean": 3.933580837984482,
+      "sd": 0.05665958239542065,
+      "distinct_values": 3743
+    },
+    "f9": {
+      "min": 13.190055934673358,
+      "max": 75.29501735734412,
+      "mean": 16.027638330068854,
+      "sd": 7.018974627882664,
+      "distinct_values": 1594
+    },
+    "f10": {
+      "min": 5.300374864042156,
+      "max": 6.473917229316857,
+      "mean": 5.333395557015007,
+      "sd": 0.16822884142973474,
+      "distinct_values": null
+    },
+    "f11": {
+      "min": -1.383940669255639,
+      "max": -0.1686792210005612,
+      "mean": -0.17096724767851554,
+      "sd": 0.022832767548823917,
+      "distinct_values": 136
+    }
+  },
+  "identifier_columns": [],
+  "event_time_columns": [],
+  "release_weight_columns": [],
+  "native_outcome_observation_indicator": false,
+  "identity_note": "No user/campaign key is released; one row cannot be independently verified as one unique physical user. No deduplication is performed.",
+  "scope": "Full-file schema and descriptive census only; no fitted effects, mask-study results, or causal conclusions.",
+  "elapsed_seconds": 26.46766720300002
+}

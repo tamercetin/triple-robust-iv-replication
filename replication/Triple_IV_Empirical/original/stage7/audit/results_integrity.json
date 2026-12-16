@@ -1,0 +1,19 @@
+{
+  "frozen_code_unchanged": true,
+  "rich": {
+    "rows": 124000,
+    "datasets": 24000,
+    "cells": 24,
+    "unique_keys": true,
+    "all_expected_replications": true,
+    "failures": 44228
+  },
+  "projection": {
+    "rows": 9000,
+    "datasets": 3000,
+    "cells": 15,
+    "unique_keys": true,
+    "all_expected_replications": true,
+    "failures": 0
+  }
+}

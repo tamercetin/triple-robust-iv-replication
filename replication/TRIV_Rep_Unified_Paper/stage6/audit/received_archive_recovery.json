@@ -1,0 +1,2577 @@
+{
+  "original_bytes": 46120593,
+  "complete_entries": [
+    {
+      "name": "TRIV_Rep_Unified_Paper/PROJECT_OBJECTIVE.txt",
+      "bytes": 2647,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/README.txt",
+      "bytes": 6294,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/REUSE_AND_APPLICATION_DECISIONS.txt",
+      "bytes": 3310,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/TRIV_Rep_Integration_Audit.pdf",
+      "bytes": 219431,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/TRIV_Rep_JMLR_Decision_and_Next_Step.pdf",
+      "bytes": 255467,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/TRIV_Rep_JMLR_Decision_and_Next_Step.tex",
+      "bytes": 13466,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/TRIV_Rep_Stage5_Integration_Audit.pdf",
+      "bytes": 229522,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/TRIV_Rep_Unified_Full_Paper.pdf",
+      "bytes": 738542,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/TRIV_Rep_Unified_Supplement.pdf",
+      "bytes": 1164161,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/README.txt",
+      "bytes": 2902,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/analyze_results.py",
+      "bytes": 5292,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/census_table.tex",
+      "bytes": 589,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/coverage.pdf",
+      "bytes": 20407,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/coverage.png",
+      "bytes": 123131,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/data_audit.py",
+      "bytes": 3568,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/data_audit_results.json",
+      "bytes": 5275,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/design_execution_record_v05.json",
+      "bytes": 604,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/download_metadata.json",
+      "bytes": 532,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/evaluation_metadata.json",
+      "bytes": 1745,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/execution_record.json",
+      "bytes": 414,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/feature_state.json",
+      "bytes": 5832,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/figures_tables.py",
+      "bytes": 5462,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/final_validation.json",
+      "bytes": 449,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/findings.json",
+      "bytes": 12185,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/fit_coefficients.npz",
+      "bytes": 20876,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/fit_diagnostics.json",
+      "bytes": 3674,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/fit_freeze.json",
+      "bytes": 1733,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/implementation_specification.json",
+      "bytes": 3132,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/label_counts.csv.gz",
+      "bytes": 72003,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/mask_inference.py",
+      "bytes": 3761,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/paired_augmentation.csv",
+      "bytes": 21588,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/pipeline_validation.json",
+      "bytes": 549,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/protocol.json",
+      "bytes": 6758,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/protocol.sha256",
+      "bytes": 80,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/reference_diagnostics.csv",
+      "bytes": 62469,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/replications.csv.gz",
+      "bytes": 10414430,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/results_findings.tex",
+      "bytes": 6612,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/run_criteo.py",
+      "bytes": 19109,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/source_ledger.json",
+      "bytes": 1878,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/split_metadata.json",
+      "bytes": 650,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/summary.csv",
+      "bytes": 96243,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/table_all.tex",
+      "bytes": 8404,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/table_focus.tex",
+      "bytes": 838,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/table_ranges.tex",
+      "bytes": 582,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/table_references.tex",
+      "bytes": 571,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/validate_application.py",
+      "bytes": 3643,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/validate_pipeline.py",
+      "bytes": 2366,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/application/validation_results.json",
+      "bytes": 779,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/audit_literature_evidence.csv",
+      "bytes": 979,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/audit_render_checks.json",
+      "bytes": 353,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/audit_source_inventory.json",
+      "bytes": 16553,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/audit_verification/formal/executable_runs.json",
+      "bytes": 6355,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/audit_verification/formal/population.csv",
+      "bytes": 17019,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/audit_verification/formal/reference_regimes.csv",
+      "bytes": 4454,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/audit_verification/formal/verification.json",
+      "bytes": 637,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/audit_verification/growing/executable_runs.json",
+      "bytes": 10664,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/audit_verification/growing/reference_sieves.csv",
+      "bytes": 8416,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/audit_verification/growing/regularization_paths.csv",
+      "bytes": 4369,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/audit_verification/growing/verification.json",
+      "bytes": 784,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/build.py",
+      "bytes": 1075,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/claim_map.csv",
+      "bytes": 15799,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/document_verification.json",
+      "bytes": 823,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/edition_13_pdf_checks.json",
+      "bytes": 252,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/edition_notes.json",
+      "bytes": 1085,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/empirical_preservation_manifest.json",
+      "bytes": 18020,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/CLAIM_SCOPE.md",
+      "bytes": 5555,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/README.md",
+      "bytes": 10032,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/SHA256SUMS.txt",
+      "bytes": 12076,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/TRIV_Rep_Manuscript.pdf",
+      "bytes": 742133,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/TRIV_Rep_Selective_Integration_Note.pdf",
+      "bytes": 69264,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/audit/clean_rebuild.json",
+      "bytes": 699,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/audit/core_crossreview.md",
+      "bytes": 6187,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/audit/document_qa.json",
+      "bytes": 552,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/audit/final_resolutions.json",
+      "bytes": 850,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/audit/identity_checks.json",
+      "bytes": 129310,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/audit/literature_sources.md",
+      "bytes": 16765,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/audit/manuscript_text.txt",
+      "bytes": 152223,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/audit/mathematical_review.md",
+      "bytes": 7395,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/audit/pre_profile_document_qa.json",
+      "bytes": 1245,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/audit/profile_integration_qa.json",
+      "bytes": 1711,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/audit/replication_checksums_before_rerun.json",
+      "bytes": 422,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/audit/representation_notes.txt",
+      "bytes": 3422,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/audit/reproducibility_check.json",
+      "bytes": 804,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/audit/result_validation.json",
+      "bytes": 50696,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/audit/selective_integration.md",
+      "bytes": 4072,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/audit/selective_integration_note.tex",
+      "bytes": 10203,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/audit/selective_integration_qa.json",
+      "bytes": 1245,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/audit/stacked_checks.json",
+      "bytes": 424,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/code/build_paper.py",
+      "bytes": 1597,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/code/check_bundle.py",
+      "bytes": 5599,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/code/check_identities.py",
+      "bytes": 24073,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/code/config.json",
+      "bytes": 927,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/code/estimators.py",
+      "bytes": 5036,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/code/inference_utils.py",
+      "bytes": 3282,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/code/package_release.py",
+      "bytes": 1706,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/code/simulate.py",
+      "bytes": 22449,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/code/stacked_demo.py",
+      "bytes": 10747,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/figures/label_weakness_scale.pdf",
+      "bytes": 25641,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/figures/representation_bias.pdf",
+      "bytes": 22139,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/figures/robustness_bias.pdf",
+      "bytes": 30270,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/figures/weak_instrument_inference.pdf",
+      "bytes": 19561,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/main.tex",
+      "bytes": 2915,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/references.bib",
+      "bytes": 12316,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/requirements.txt",
+      "bytes": 142,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/results/finite_replications.csv",
+      "bytes": 4608674,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/results/replications.csv",
+      "bytes": 5615648,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/results/representation_replications.csv",
+      "bytes": 621044,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/results/run_metadata.json",
+      "bytes": 1603,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/results/stacked_replications.csv",
+      "bytes": 298014,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/results/stacked_summary.csv",
+      "bytes": 941,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/results/summary.csv",
+      "bytes": 25090,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/results/weak_replications.csv",
+      "bytes": 360070,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/README.txt",
+      "bytes": 2201,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/TRIV_Rep_Profile_Correction.pdf",
+      "bytes": 360237,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/TRIV_Rep_Profile_Correction.tex",
+      "bytes": 29009,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/code/build_tables.py",
+      "bytes": 3511,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/code/profile_correction.py",
+      "bytes": 5887,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/code/validate_and_simulate.py",
+      "bytes": 8213,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/requirements.txt",
+      "bytes": 72,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/results/coverage_table.tex",
+      "bytes": 645,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/results/derivative_validation.json",
+      "bytes": 65,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/results/document_qa.json",
+      "bytes": 481,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/results/empirical_interpretation.tex",
+      "bytes": 1020,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/results/experiment_scope.json",
+      "bytes": 421,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/results/larger_pretext/derivative_validation.json",
+      "bytes": 65,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/results/larger_pretext/local_bias_orders.csv",
+      "bytes": 965,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/results/larger_pretext/replications.csv",
+      "bytes": 380852,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/results/larger_pretext/simulation_summary.csv",
+      "bytes": 2240,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/results/latex_build.txt",
+      "bytes": 13830,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/results/local_bias_orders.csv",
+      "bytes": 965,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/results/local_orders_table.tex",
+      "bytes": 766,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/results/reference_regularity.csv",
+      "bytes": 1413,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/results/replications.csv",
+      "bytes": 357350,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/results/simulation_summary.csv",
+      "bytes": 2213,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/results/smooth_population.csv",
+      "bytes": 27150,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/profile_correction/results/source_provenance.json",
+      "bytes": 1419,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/unified_audit/README.txt",
+      "bytes": 2699,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/unified_audit/TRIV_Rep_Unified_Theorem_Audit.pdf",
+      "bytes": 378962,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/unified_audit/TRIV_Rep_Unified_Theorem_Audit.tex",
+      "bytes": 36484,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/unified_audit/code/audit_checks.py",
+      "bytes": 6741,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/unified_audit/code/union_simulation.py",
+      "bytes": 20319,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/unified_audit/requirements.txt",
+      "bytes": 25,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/unified_audit/results/boundary_derivative.csv",
+      "bytes": 283,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/unified_audit/results/document_qa.json",
+      "bytes": 343,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/unified_audit/results/latex_build.txt",
+      "bytes": 6840,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/unified_audit/results/pipeline_smoke.json",
+      "bytes": 2565,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/unified_audit/results/population_grid.csv",
+      "bytes": 15871,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/unified_audit/results/source_provenance.json",
+      "bytes": 985,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/unified_audit/results/symbolic_boundary.json",
+      "bytes": 381,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/supplements/unified_audit/results/verification_summary.json",
+      "bytes": 560,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tables/finite_support.tex",
+      "bytes": 1790,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tables/finite_support_n16000.tex",
+      "bytes": 1790,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tables/finite_support_n4000.tex",
+      "bytes": 1793,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tables/inference.tex",
+      "bytes": 1037,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tables/representation.tex",
+      "bytes": 921,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tables/simulation_numbers.tex",
+      "bytes": 815,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tables/stacked.tex",
+      "bytes": 1008,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tex/abstract.tex",
+      "bytes": 2019,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tex/core_theory.tex",
+      "bytes": 27316,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tex/discussion.tex",
+      "bytes": 5342,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tex/experiments.tex",
+      "bytes": 14337,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tex/finite_learning.tex",
+      "bytes": 7096,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tex/implementation.tex",
+      "bytes": 4529,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tex/inference.tex",
+      "bytes": 26390,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tex/introduction.tex",
+      "bytes": 7230,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tex/profile_correction.tex",
+      "bytes": 6032,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tex/profile_experiment.tex",
+      "bytes": 2086,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tex/related_work.tex",
+      "bytes": 8753,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tex/repair_appendix.tex",
+      "bytes": 5583,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tex/representation.tex",
+      "bytes": 23413,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tex/representation_compatibility.tex",
+      "bytes": 1812,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tex/reproducibility.tex",
+      "bytes": 3637,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tex/setup.tex",
+      "bytes": 6635,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/coherent/tex/stacked_experiment.tex",
+      "bytes": 5140,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/README.txt",
+      "bytes": 6762,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/audit/archive_replay.json",
+      "bytes": 883,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/audit/baseline_fingerprints.json",
+      "bytes": 2240,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/audit/claim_ledger.json",
+      "bytes": 3025,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/audit/environment.json",
+      "bytes": 265,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/audit/literature_sources.json",
+      "bytes": 3790,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/audit/pdf_qa.json",
+      "bytes": 849,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/audit/result_checks.json",
+      "bytes": 1269,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/audit/result_replay_checks.json",
+      "bytes": 208,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/audit/simulation_manifest.json",
+      "bytes": 749,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/audit/theory_checks.json",
+      "bytes": 1219,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/code/build.py",
+      "bytes": 1510,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/code/experiment.py",
+      "bytes": 10129,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/code/make_outputs.py",
+      "bytes": 6029,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/code/package.py",
+      "bytes": 1194,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/code/verify_archive.py",
+      "bytes": 2131,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/code/verify_results.py",
+      "bytes": 2831,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/code/verify_theory.py",
+      "bytes": 6065,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/figures/coverage.pdf",
+      "bytes": 25624,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/figures/population_bias.pdf",
+      "bytes": 14991,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/references.bib",
+      "bytes": 5376,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/report.pdf",
+      "bytes": 415857,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/report.tex",
+      "bytes": 3524,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/requirements.txt",
+      "bytes": 76,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/results/coverage_table.tex",
+      "bytes": 1017,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/results/oracle_table.tex",
+      "bytes": 346,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/results/oracle_variances.csv",
+      "bytes": 694,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/results/paired_coverage.csv",
+      "bytes": 3243,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/results/population_bias.csv",
+      "bytes": 2965,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/results/replications.csv",
+      "bytes": 6087643,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/results/set_shapes.csv",
+      "bytes": 6550,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/results/summary.csv",
+      "bytes": 12581,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/results/width_table.tex",
+      "bytes": 1132,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/tex/correction.tex",
+      "bytes": 5954,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/tex/decision.tex",
+      "bytes": 7957,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/tex/duality.tex",
+      "bytes": 9721,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/tex/experiments.tex",
+      "bytes": 9190,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/tex/problem.tex",
+      "bytes": 4319,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/correction_comparison/tex/variance.tex",
+      "bytes": 6328,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/formal/README.txt",
+      "bytes": 3697,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/formal/TRIV_Rep_Formal_Specification.pdf",
+      "bytes": 370531,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/formal/TRIV_Rep_Formal_Specification.tex",
+      "bytes": 45311,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/formal/code/cue_guard.py",
+      "bytes": 6774,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/formal/code/verify.py",
+      "bytes": 8162,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/formal/project_state.json",
+      "bytes": 1790,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/formal/qa/document_qa.json",
+      "bytes": 370,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/formal/qa/extracted_text.txt",
+      "bytes": 37213,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/formal/qa/mathematical_review.txt",
+      "bytes": 2437,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/formal/requirements.txt",
+      "bytes": 24,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/formal/results/executable_runs.json",
+      "bytes": 6355,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/formal/results/population.csv",
+      "bytes": 17019,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/formal/results/reference_regimes.csv",
+      "bytes": 4454,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/formal/results/verification.json",
+      "bytes": 637,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/growing/README.txt",
+      "bytes": 4508,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/growing/TRIV_Rep_Growing_Complexity.pdf",
+      "bytes": 386464,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/growing/TRIV_Rep_Growing_Complexity.tex",
+      "bytes": 51917,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/growing/code/regularized_triv.py",
+      "bytes": 7865,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/growing/code/verify.py",
+      "bytes": 7130,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/growing/project_state.json",
+      "bytes": 2087,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/growing/qa/document_qa.json",
+      "bytes": 393,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/growing/qa/extracted_text.txt",
+      "bytes": 42364,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/growing/qa/mathematical_review.txt",
+      "bytes": 2578,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/growing/requirements.txt",
+      "bytes": 24,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/growing/results/executable_runs.json",
+      "bytes": 10664,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/growing/results/reference_sieves.csv",
+      "bytes": 8416,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/growing/results/regularization_paths.csv",
+      "bytes": 4369,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/growing/results/verification.json",
+      "bytes": 784,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/README.md",
+      "bytes": 4149,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/SHA256SUMS.txt",
+      "bytes": 3304,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/audit/encoder_theory_checks.json",
+      "bytes": 4023,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/audit/environment.json",
+      "bytes": 93,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/audit/literature_sources.json",
+      "bytes": 8230,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/audit/pdf_quality.json",
+      "bytes": 363,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/audit/reconciliation.csv",
+      "bytes": 2654,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/audit/report_text.txt",
+      "bytes": 87287,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/audit/result_checks.json",
+      "bytes": 273,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/audit/source_inventory.json",
+      "bytes": 4227,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/code/build.py",
+      "bytes": 1510,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/code/encoder_experiment.py",
+      "bytes": 5474,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/code/make_ledgers.py",
+      "bytes": 9322,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/code/make_outputs.py",
+      "bytes": 4875,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/code/verify_encoder_theory.py",
+      "bytes": 3391,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/figures/encoder_coverage.pdf",
+      "bytes": 16924,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/references.bib",
+      "bytes": 13565,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/report.pdf",
+      "bytes": 442948,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/report.tex",
+      "bytes": 3804,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/requirements.txt",
+      "bytes": 62,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/results/encoder_replications.csv",
+      "bytes": 1404833,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/results/encoder_summary.csv",
+      "bytes": 3764,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/results/encoder_table.tex",
+      "bytes": 848,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/tex/decision.tex",
+      "bytes": 7462,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/tex/encoder.tex",
+      "bytes": 6449,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/tex/experiments.tex",
+      "bytes": 5662,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/tex/literature.tex",
+      "bytes": 9152,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/tex/next_steps.tex",
+      "bytes": 8430,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/tex/reconciliation.tex",
+      "bytes": 7563,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/tex/restoration.tex",
+      "bytes": 8335,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/reconciliation/tex/two_sample.tex",
+      "bytes": 14417,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/README.md",
+      "bytes": 3896,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/SHA256SUMS.txt",
+      "bytes": 4281,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/audit/archive_replay.json",
+      "bytes": 494,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/audit/baseline_fingerprints.json",
+      "bytes": 864,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/audit/claim_ledger.json",
+      "bytes": 2047,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/audit/environment.json",
+      "bytes": 191,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/audit/literature_sources.json",
+      "bytes": 3190,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/audit/pdf_quality.json",
+      "bytes": 535,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/audit/report_text.txt",
+      "bytes": 48362,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/audit/result_checks.json",
+      "bytes": 639,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/audit/simulation_manifest.json",
+      "bytes": 358,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/audit/theory_checks.json",
+      "bytes": 1195,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/code/build.py",
+      "bytes": 1510,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/code/experiment.py",
+      "bytes": 6990,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/code/make_outputs.py",
+      "bytes": 6258,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/code/package.py",
+      "bytes": 1576,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/code/verify_theory.py",
+      "bytes": 6844,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/figures/coverage.pdf",
+      "bytes": 24660,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/figures/population_orders.pdf",
+      "bytes": 15530,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/references.bib",
+      "bytes": 3986,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/report.pdf",
+      "bytes": 438078,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/report.tex",
+      "bytes": 3522,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/requirements.txt",
+      "bytes": 90,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/results/coverage_table.tex",
+      "bytes": 969,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/results/paired_coverage.csv",
+      "bytes": 2600,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/results/population_bias.csv",
+      "bytes": 2457,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/results/population_curves.csv",
+      "bytes": 16350,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/results/power_width_table.tex",
+      "bytes": 914,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/results/replications.csv",
+      "bytes": 4461205,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/results/set_shapes.csv",
+      "bytes": 4559,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/results/summary.csv",
+      "bytes": 10170,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/tex/contribution.tex",
+      "bytes": 8771,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/tex/experiments.tex",
+      "bytes": 7899,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/tex/geometry.tex",
+      "bytes": 9917,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/tex/inference.tex",
+      "bytes": 8049,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/tex/learner.tex",
+      "bytes": 5888,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical/tangent/tex/model.tex",
+      "bytes": 5695,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/historical_preservation_manifest.json",
+      "bytes": 45371,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/MNAR_development_manifest.json",
+      "bytes": 12923,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/Stage5_Integration_Audit.tex",
+      "bytes": 13480,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/compilation_summary.txt",
+      "bytes": 246,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/empirical_preservation.json",
+      "bytes": 60508,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/final_document_checks.json",
+      "bytes": 1291,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/frozen_files_baseline.json",
+      "bytes": 60478,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/integration_verification.json",
+      "bytes": 720,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/mnar_result_crosswalk.json",
+      "bytes": 17911,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_README.txt",
+      "bytes": 8896,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_claim_map.csv",
+      "bytes": 11226,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_document_verification.json",
+      "bytes": 724,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_manifest.json",
+      "bytes": 70632,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_proof_registry.json",
+      "bytes": 20030,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_result_crosswalk.csv",
+      "bytes": 7843,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_sources/application/census_table.tex",
+      "bytes": 589,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_sources/application/table_all.tex",
+      "bytes": 8404,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_sources/application/table_focus.tex",
+      "bytes": 838,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_sources/application/table_ranges.tex",
+      "bytes": 582,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_sources/application/table_references.tex",
+      "bytes": 571,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_sources/manuscript.tex",
+      "bytes": 80884,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_sources/mc/table_all_cells.tex",
+      "bytes": 2754,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_sources/mc/table_followup.tex",
+      "bytes": 322,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_sources/nonlinear/table_ablations.tex",
+      "bytes": 1569,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_sources/nonlinear/table_coverage.tex",
+      "bytes": 2893,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_sources/nonlinear/table_rejection.tex",
+      "bytes": 364,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_sources/nonlinear/table_scalability.tex",
+      "bytes": 494,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_sources/restored/anchor_fixed.tex",
+      "bytes": 35838,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_sources/restored/anchor_growing.tex",
+      "bytes": 42938,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_sources/restored/basics.tex",
+      "bytes": 36842,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_sources/restored/historical_evidence.tex",
+      "bytes": 5862,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_sources/restored/main_extension.tex",
+      "bytes": 10502,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_sources/supplement.tex",
+      "bytes": 84361,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/pre_MNAR_verify_document.py",
+      "bytes": 5072,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/primary_sources_checked.csv",
+      "bytes": 1173,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/proof_preservation.json",
+      "bytes": 27955,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/reference_checks/stage1/audit/stage1_verification.json",
+      "bytes": 8458,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/reference_checks/stage1/code/build_audit.py",
+      "bytes": 9731,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/reference_checks/stage1/code/verify_stage1.py",
+      "bytes": 5775,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/reference_checks/stage2/audit/stage2_verification.json",
+      "bytes": 12761,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/reference_checks/stage2/code/build_audit.py",
+      "bytes": 7915,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/reference_checks/stage2/code/mnar_learners.py",
+      "bytes": 5736,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/reference_checks/stage2/code/verify_stage2.py",
+      "bytes": 13881,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/reference_checks/stage3/audit/stage3_verification.json",
+      "bytes": 9862,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/reference_checks/stage3/code/build_audit.py",
+      "bytes": 6393,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/reference_checks/stage3/code/stage3_inference.py",
+      "bytes": 5942,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/reference_checks/stage3/code/verify_stage3.py",
+      "bytes": 17485,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/reference_checks/stage4/audit/stage4_verification.json",
+      "bytes": 13602,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/reference_checks/stage4/code/build_audit.py",
+      "bytes": 9467,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/reference_checks/stage4/code/stage4_inference.py",
+      "bytes": 17582,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/reference_checks/stage4/code/verify_stage4.py",
+      "bytes": 13999,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/source_versions.json",
+      "bytes": 1628,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/stage1_editorial_differences.json",
+      "bytes": 2,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/stage2_editorial_differences.json",
+      "bytes": 6496,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/stage3_editorial_differences.json",
+      "bytes": 7125,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/stage4_editorial_differences.json",
+      "bytes": 2,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/topic_coverage.csv",
+      "bytes": 4767,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/update_records.py",
+      "bytes": 11187,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration/verify_integration.py",
+      "bytes": 7309,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration_audit.tex",
+      "bytes": 16187,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/integration_ledger.csv",
+      "bytes": 8922,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/jmlr2e.sty",
+      "bytes": 15712,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/literature_audit/Audited_Manuscript_Identity.json",
+      "bytes": 893,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/literature_audit/README.txt",
+      "bytes": 262,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/literature_audit/TRIV_Rep_Claim_Assessment.csv",
+      "bytes": 3128,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/literature_audit/TRIV_Rep_Literature_Comparison.csv",
+      "bytes": 14406,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/literature_audit/TRIV_Rep_Novelty_Audit.pdf",
+      "bytes": 286798,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/literature_audit/TRIV_Rep_Novelty_Audit.tex",
+      "bytes": 32789,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/literature_audit/TRIV_Rep_Source_Registry.json",
+      "bytes": 22054,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/literature_audit/audit_references.tex",
+      "bytes": 10338,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/literature_evidence.csv",
+      "bytes": 5696,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/literature_revision_preservation.json",
+      "bytes": 377,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/manuscript.tex",
+      "bytes": 86794,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/analyze.py",
+      "bytes": 3434,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/coverage_diagnostic.pdf",
+      "bytes": 31410,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/coverage_diagnostic.png",
+      "bytes": 98082,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/figures_tables.py",
+      "bytes": 4529,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/findings.json",
+      "bytes": 1631,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/followup.py",
+      "bytes": 3310,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/followup_metadata.json",
+      "bytes": 129,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/followup_protocol.json",
+      "bytes": 1038,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/followup_protocol.sha256",
+      "bytes": 89,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/followup_replications.csv.gz",
+      "bytes": 668780,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/followup_summary.csv",
+      "bytes": 611,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/paired_comparisons.csv",
+      "bytes": 2544,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/protocol.json",
+      "bytes": 9281,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/protocol.sha256",
+      "bytes": 80,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/replications.csv.gz",
+      "bytes": 3414541,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/run_metadata.json",
+      "bytes": 509,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/simulation.py",
+      "bytes": 12397,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/summary.csv",
+      "bytes": 32120,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/table_all_cells.tex",
+      "bytes": 2754,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/table_followup.tex",
+      "bytes": 322,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/validate.py",
+      "bytes": 3712,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mc/validation_results.json",
+      "bytes": 1225,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage1/README.txt",
+      "bytes": 1530,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage1/TRIV_Rep_MNAR_Stage1.pdf",
+      "bytes": 504258,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage1/TRIV_Rep_MNAR_Stage1.tex",
+      "bytes": 49349,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage1/audit/Nathan_Correspondence_Provenance.csv",
+      "bytes": 660,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage1/audit/Refine_39_Comment_Dispositions.csv",
+      "bytes": 4889,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage1/audit/empirical_return.json",
+      "bytes": 548,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage1/audit/package_manifest.json",
+      "bytes": 1628,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage1/audit/source_identities.json",
+      "bytes": 1476,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage1/audit/stage1_verification.json",
+      "bytes": 8458,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage1/code/build_audit.py",
+      "bytes": 9731,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage1/code/verify_stage1.py",
+      "bytes": 5775,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage1/figures/causal_core.pdf",
+      "bytes": 126339,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage1/figures/causal_core.tex",
+      "bytes": 1749,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage1/figures/identification_geometry.pdf",
+      "bytes": 140565,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage1/figures/identification_geometry.tex",
+      "bytes": 1685,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage1/figures/observation_models.pdf",
+      "bytes": 132370,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage1/figures/observation_models.tex",
+      "bytes": 2098,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/README.txt",
+      "bytes": 1976,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/TRIV_Rep_MNAR_Stage2.pdf",
+      "bytes": 599807,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/TRIV_Rep_MNAR_Stage2.tex",
+      "bytes": 46237,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/audit/completion_record.json",
+      "bytes": 1347,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/audit/empirical_return.json",
+      "bytes": 549,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/audit/package_manifest.json",
+      "bytes": 2091,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/audit/proof_register.csv",
+      "bytes": 1875,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/audit/source_record.json",
+      "bytes": 1046,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/audit/stage2_verification.json",
+      "bytes": 12761,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/code/build_audit.py",
+      "bytes": 7915,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/code/mnar_learners.py",
+      "bytes": 5736,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/code/verify_stage2.py",
+      "bytes": 13881,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/figures/causal_atlas.pdf",
+      "bytes": 160591,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/figures/causal_atlas.svg",
+      "bytes": 263072,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/figures/causal_atlas.tex",
+      "bytes": 3466,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/figures/figure_style.tex",
+      "bytes": 1048,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/figures/learning_architecture.pdf",
+      "bytes": 195985,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/figures/learning_architecture.svg",
+      "bytes": 359370,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/figures/learning_architecture.tex",
+      "bytes": 3288,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/figures/observation_atlas.pdf",
+      "bytes": 187852,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/figures/observation_atlas.svg",
+      "bytes": 270239,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage2/figures/observation_atlas.tex",
+      "bytes": 2815,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage3/README.md",
+      "bytes": 2993,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage3/TRIV_Rep_MNAR_Stage3.pdf",
+      "bytes": 418624,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage3/TRIV_Rep_MNAR_Stage3.tex",
+      "bytes": 45357,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage3/audit/compiled_text.txt",
+      "bytes": 33113,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage3/audit/completion_record.json",
+      "bytes": 690,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage3/audit/empirical_return.json",
+      "bytes": 1040,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage3/audit/literature_record.json",
+      "bytes": 1055,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage3/audit/package_manifest.json",
+      "bytes": 1937,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage3/audit/proof_register.csv",
+      "bytes": 2911,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage3/audit/source_record.json",
+      "bytes": 2023,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage3/audit/stage3_verification.json",
+      "bytes": 9862,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage3/code/build_audit.py",
+      "bytes": 6393,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage3/code/stage3_inference.py",
+      "bytes": 5942,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage3/code/verify_stage3.py",
+      "bytes": 17485,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage4/MANIFEST.sha256",
+      "bytes": 1176,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage4/README.md",
+      "bytes": 6455,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage4/TRIV_Rep_MNAR_Stage4.pdf",
+      "bytes": 443907,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage4/TRIV_Rep_MNAR_Stage4.tex",
+      "bytes": 42508,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage4/audit/compiled_text.txt",
+      "bytes": 32838,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage4/audit/completion_record.json",
+      "bytes": 623,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage4/audit/empirical_return.json",
+      "bytes": 1178,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage4/audit/literature_record.json",
+      "bytes": 1950,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage4/audit/proof_register.csv",
+      "bytes": 3559,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage4/audit/source_record.json",
+      "bytes": 2490,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage4/audit/stage4_verification.json",
+      "bytes": 13602,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage4/code/build_audit.py",
+      "bytes": 9467,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage4/code/stage4_inference.py",
+      "bytes": 17582,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/development_sources/stage4/code/verify_stage4.py",
+      "bytes": 13999,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/figures/causal_atlas.pdf",
+      "bytes": 160591,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/figures/causal_atlas.svg",
+      "bytes": 263072,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/figures/causal_atlas.tex",
+      "bytes": 3466,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/figures/figure_style.tex",
+      "bytes": 1048,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/figures/learning_architecture.pdf",
+      "bytes": 195719,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/figures/learning_architecture.svg",
+      "bytes": 324509,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/figures/learning_architecture.tex",
+      "bytes": 3273,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/figures/observation_atlas.pdf",
+      "bytes": 187852,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/figures/observation_atlas.svg",
+      "bytes": 270239,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/figures/observation_atlas.tex",
+      "bytes": 2815,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/integration_notes.tex",
+      "bytes": 12745,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/main_identification.tex",
+      "bytes": 2731,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/main_inference.tex",
+      "bytes": 7681,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/main_learning.tex",
+      "bytes": 6940,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/main_model.tex",
+      "bytes": 2759,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/main_score.tex",
+      "bytes": 2889,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/main_weak.tex",
+      "bytes": 8124,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/references_additions.bib",
+      "bytes": 4250,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/supplement_1.tex",
+      "bytes": 22551,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/supplement_2.tex",
+      "bytes": 35240,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/supplement_3.tex",
+      "bytes": 39195,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/mnar/supplement_4.tex",
+      "bytes": 35045,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/native_report_review.txt",
+      "bytes": 759,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/next_study/README.txt",
+      "bytes": 622,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/next_study/cells.csv",
+      "bytes": 7469,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/next_study/freeze_protocol.py",
+      "bytes": 9653,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/next_study/protocol.json",
+      "bytes": 8211,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/next_study/protocol_hashes.json",
+      "bytes": 172,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/nonlinear/alignment.pdf",
+      "bytes": 16150,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/nonlinear/alignment.png",
+      "bytes": 113959,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/nonlinear/analyze.py",
+      "bytes": 2815,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/nonlinear/ceiling_verification.json",
+      "bytes": 70,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/nonlinear/computing_environment.json",
+      "bytes": 205,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/nonlinear/coverage.pdf",
+      "bytes": 22921,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/nonlinear/coverage.png",
+      "bytes": 79263,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/nonlinear/exclusion_population_drift.json",
+      "bytes": 253,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/nonlinear/experiment.py",
+      "bytes": 12882,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/nonlinear/figures_tables.py",
+      "bytes": 7089,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/nonlinear/findings.json",
+      "bytes": 1230,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/nonlinear/paired_comparisons.csv",
+      "bytes": 34402,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/nonlinear/population_ceilings.json",
+      "bytes": 355,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/nonlinear/protocol.json",
+      "bytes": 11061,
+      "CRC_verified": true
+    },
+    {
+      "name": "TRIV_Rep_Unified_Paper/nonlinear/protocol.sha256",
+      "bytes": 80,
+      "CRC_verified": true
+    }
+  ],
+  "truncated_entry": "TRIV_Rep_Unified_Paper/nonlinear/replications.csv.gz",
+  "offset": 33120757
+}

@@ -1,0 +1,10 @@
+cell_id,method,coverage,mcse,replications,failures
+F00,evaluation_only,0.939,0.005351588549206677,2000,0
+F00,joint_training_variance,0.9485,0.004942051699446293,2000,0
+F00,population_nuisance_diagnostic,0.949,0.004919298730510276,2000,0
+F01,evaluation_only,0.9535,0.004708383480558906,2000,0
+F01,joint_training_variance,0.9565,0.004561126505590477,2000,0
+F01,population_nuisance_diagnostic,0.9505,0.004850244839180801,2000,0
+F02,evaluation_only,0.9465,0.005031786462082825,2000,0
+F02,joint_training_variance,0.947,0.005009540897128201,2000,0
+F02,population_nuisance_diagnostic,0.947,0.005009540897128201,2000,0

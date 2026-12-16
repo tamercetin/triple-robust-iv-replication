@@ -1,0 +1,65 @@
+{
+  "runs": [
+    {
+      "cell_id": "G04",
+      "rep": 10000,
+      "seconds": 0.09976773800008232,
+      "peak_rss_MiB": 119.31640625,
+      "records": 60000,
+      "labels": 2633,
+      "method_evaluations": 6,
+      "failed_methods": 5
+    },
+    {
+      "cell_id": "G04",
+      "rep": 10001,
+      "seconds": 0.17104419899987988,
+      "peak_rss_MiB": 135.89453125,
+      "records": 60000,
+      "labels": 2731,
+      "method_evaluations": 6,
+      "failed_methods": 0
+    },
+    {
+      "cell_id": "G04",
+      "rep": 10002,
+      "seconds": 0.1864876749987161,
+      "peak_rss_MiB": 135.765625,
+      "records": 60000,
+      "labels": 2665,
+      "method_evaluations": 6,
+      "failed_methods": 0
+    },
+    {
+      "cell_id": "G08",
+      "rep": 10000,
+      "seconds": 0.6164053669999703,
+      "peak_rss_MiB": 342.9765625,
+      "records": 240000,
+      "labels": 10774,
+      "method_evaluations": 6,
+      "failed_methods": 0
+    },
+    {
+      "cell_id": "G08",
+      "rep": 10001,
+      "seconds": 0.6290085969994834,
+      "peak_rss_MiB": 342.96875,
+      "records": 240000,
+      "labels": 10749,
+      "method_evaluations": 6,
+      "failed_methods": 0
+    },
+    {
+      "cell_id": "G08",
+      "rep": 10002,
+      "seconds": 0.6433759299998201,
+      "peak_rss_MiB": 342.92578125,
+      "records": 240000,
+      "labels": 10602,
+      "method_evaluations": 6,
+      "failed_methods": 0
+    }
+  ],
+  "scope": "Fresh single-threaded processes; includes generating actual records, all six fits, covariance and inversion; excludes Python import/startup. Diagnostic seeds. Machine-specific measurements."
+}

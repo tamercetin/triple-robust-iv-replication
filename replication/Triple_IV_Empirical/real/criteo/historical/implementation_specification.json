@@ -1,0 +1,16 @@
+{
+  "version": "0.6-before-execution",
+  "status": "Implementation choices resolving unspecified numerical details, fixed before Criteo model fits or remask outcomes. The v0.5 protocol is unchanged.",
+  "row_rng": "NumPy default_rng(seed).permutation(N); ordered blocks in protocol order; first M rows of instrument block give nested budgets.",
+  "feature_qr": "Pivoted economic QR separately on base and nested c; sort retained original indices, keeping intercept first. For each, apply pivoted QR again to [c,Z*c] and sort retained indices. Gates apply to empirical Grams without rescaling or further column deletion.",
+  "sd": "Population standard deviation (ddof=0) of calibration rows.",
+  "q_design": "[b_nested,c_nested without intercept,D], matching the earlier nonlinear implementation; duplicated nonconstant coordinates are retained under ridge. Minimize selected-sample average squared loss plus 0.1 times squared penalized coefficients; intercept unpenalized.",
+  "q_training": "One fit per outcome, common to all methods and log budgets. The q and bridge training masks use the first and second children of SeedSequence(2026100554).",
+  "bridge": "For each M use full nested outcome-free B=mean(bb'), C=mean(cc'), G=mean(bc'), t=mean(bD). W=B^{-1}G, H=G'W. Require minimum eigenvalues of B,C,H at least 1e-8. T=(H+1e-6 I)^{-1}W'. hD=Tt; hY=T mean_bridge(b*[q+S(Y-q)/.02]). The two outcome heads and D head are shared across methods at that M.",
+  "directions": "Soft=(B+G C^{-1}G'/lambda)^{-1}t in the stated dictionary. Hard nested=B^{-1}[t-G H^{-1}G'B^{-1}t], with no bridge ridge in the exact hard constraint. Prediction nested=B^{-1}t. No normalization or sign tuning.",
+  "mask_rng": "NumPy default_rng(2026100553), one vector of one million uniforms per replication; reuse across both eta values, all label budgets, methods, outcomes and q ablations.",
+  "evaluation": "Feasible sparse accumulators receive only selected outcome values. Full evaluation labels are first read by the auditor after a fit-freeze record is written. Training and reference quantities are fixed over remasks. Primary interval inversion uses the affine inequality directly, retaining exact zero-slope cases; selected-variance zero returns R for Gaussian inference.",
+  "failures": "Record each failed fit with its gate and reason; do not change dictionaries, thresholds, masks or seeds. No substitution of successful methods for failed ones.",
+  "reporting": "1000 replicates per setting; Wilson intervals for coverage, paired replication-level standard errors for augmentation coverage and Gaussian mean-width contrasts; Bernstein widths are deterministic conditional on fits. Width is infinite for R. Ratios are defined only for finite positive denominators. Conditional row independence is not assumed, since the only randomization assessed is the artificial independent observation mask.",
+  "data_sharing": "Do not redistribute raw records or evaluation-level fitted arrays. Include code, aggregate/replication results, calibration parameters, fit coefficients and hashes sufficient to reproduce from the pinned public release."
+}

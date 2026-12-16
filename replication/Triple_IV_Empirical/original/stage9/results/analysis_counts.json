@@ -1,0 +1,14 @@
+{
+  "rich": {
+    "independent_datasets": 14000,
+    "evaluations": 120000,
+    "sha256": "ba4d4040fa29d420c738269a0d9501c141635da47b6183801d7191a54c166cd2",
+    "summary_rows": 240
+  },
+  "frontier": {
+    "independent_datasets": 48000,
+    "evaluations": 96000,
+    "sha256": "d04105ed50824faa622eeaeee88b7cd8b35a3c0859a1dab0af70bec5257114d4",
+    "summary_rows": 96
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "replications": 1000,
+  "method_evaluations": 192000,
+  "seconds": 143.6208554170007,
+  "peak_rss_mib": 1995.85546875,
+  "direct_inference_checks": [
+    {
+      "eta": 0.0,
+      "labels": 1000,
+      "config": 0,
+      "max_error": 5.637851296924623e-18
+    },
+    {
+      "eta": 0.0,
+      "labels": 1000,
+      "config": 31,
+      "max_error": 1.835554278017959e-16
+    },
+    {
+      "eta": 0.0,
+      "labels": 10000,
+      "config": 0,
+      "max_error": 1.3010426069826053e-18
+    },
+    {
+      "eta": 0.0,
+      "labels": 10000,
+      "config": 31,
+      "max_error": 1.83772268236293e-16
+    },
+    {
+      "eta": 0.0,
+      "labels": 100000,
+      "config": 0,
+      "max_error": 5.421010862427522e-19
+    },
+    {
+      "eta": 0.0,
+      "labels": 100000,
+      "config": 31,
+      "max_error": 1.995474098459571e-16
+    },
+    {
+      "eta": 0.8,
+      "labels": 1000,
+      "config": 0,
+      "max_error": 4.336808689942018e-17
+    },
+    {
+      "eta": 0.8,
+      "labels": 1000,
+      "config": 31,
+      "max_error": 1.8556829572182734e-16
+    },
+    {
+      "eta": 0.8,
+      "labels": 10000,
+      "config": 0,
+      "max_error": 4.7704895589362195e-18
+    },
+    {
+      "eta": 0.8,
+      "labels": 10000,
+      "config": 31,
+      "max_error": 1.8279648628105605e-16
+    },
+    {
+      "eta": 0.8,
+      "labels": 100000,
+      "config": 0,
+      "max_error": 7.589415207398531e-19
+    },
+    {
+      "eta": 0.8,
+      "labels": 100000,
+      "config": 31,
+      "max_error": 1.6054323669079107e-16
+    }
+  ],
+  "code_sha256": "87ac58447181d71391456b2117ed4de2ebe1b0437b44d7643482ded36e50e88d",
+  "finite_sample_scope": "Conditional on fixed release and all fitted functions; mask randomness only.",
+  "failures": []
+}

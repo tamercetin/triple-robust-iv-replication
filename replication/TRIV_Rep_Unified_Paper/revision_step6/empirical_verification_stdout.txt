@@ -1,0 +1,310 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+{
+  "status": "passed",
+  "summary_fields_compared": 3012,
+  "aggregates": {
+    "stage6_mar": {
+      "independent_datasets": 42000,
+      "method_evaluations": 252000,
+      "failed": 26233,
+      "failure_reasons": {
+        "label-domain check failed": 25845,
+        "full-covariate label-domain check failed": 388
+      }
+    },
+    "stage6_mnar": {
+      "independent_datasets": 24000,
+      "method_evaluations": 122000,
+      "failed": 4583,
+      "failure_reasons": {
+        "recovery critic Gram gate": 4583
+      }
+    },
+    "stage6_projection": {
+      "independent_datasets": 7500,
+      "method_evaluations": 22500,
+      "failed": 0,
+      "failure_reasons": {}
+    },
+    "stage7_rich": {
+      "independent_datasets": 24000,
+      "method_evaluations": 124000,
+      "failed": 44228,
+      "failure_reasons": {
+        "affine recovery strength gate": 39670,
+        "recovery critic Gram gate": 4434,
+        "Singular matrix": 124
+      }
+    },
+    "stage7_projection": {
+      "independent_datasets": 3000,
+      "method_evaluations": 9000,
+      "failed": 0,
+      "failure_reasons": {}
+    },
+    "stage8_rich": {
+      "independent_datasets": 14000,
+      "method_evaluations": 60000,
+      "failed": 19182,
+      "failure_reasons": {
+        "affine recovery strength gate": 11356,
+        "pooled recovery strength gate": 6722,
+        "recovery critic Gram gate": 965,
+        "Singular matrix": 130,
+        "pooled slope zero": 8,
+        "selected fit unavailable": 1
+      }
+    },
+    "stage8_projection": {
+      "independent_datasets": 1500,
+      "method_evaluations": 4500,
+      "failed": 0,
+      "failure_reasons": {}
+    }
+  },
+  "paired_comparisons": [
+    {
+      "study": "stage6_mnar",
+      "cell_id": "R11",
+      "first": "joint",
+      "second": "sequential",
+      "outcome": "cover",
+      "all_pairs": 1000,
+      "used_pairs": 1000,
+      "finite_pairs_only": false,
+      "difference": 0.194,
+      "mcse": 0.01626741001599913
+    },
+    {
+      "study": "stage6_mnar",
+      "cell_id": "R12",
+      "first": "joint",
+      "second": "sequential",
+      "outcome": "cover",
+      "all_pairs": 1000,
+      "used_pairs": 1000,
+      "finite_pairs_only": false,
+      "difference": -0.119,
+      "mcse": 0.0115313473615173
+    },
+    {
+      "study": "stage7_rich",
+      "cell_id": "R12",
+      "first": "repaired_full",
+      "second": "joint",
+      "outcome": "cover",
+      "all_pairs": 1000,
+      "used_pairs": 1000,
+      "finite_pairs_only": false,
+      "difference": 0.137,
+      "mcse": 0.013653476385793378
+    },
+    {
+      "study": "stage7_rich",
+      "cell_id": "R08",
+      "first": "repaired_full",
+      "second": "repaired_omit_training",
+      "outcome": "cover",
+      "all_pairs": 1000,
+      "used_pairs": 1000,
+      "finite_pairs_only": false,
+      "difference": 0.517,
+      "mcse": 0.015810153729833274
+    },
+    {
+      "study": "stage7_rich",
+      "cell_id": "R10",
+      "first": "repaired_full",
+      "second": "repaired_omit_training",
+      "outcome": "cover",
+      "all_pairs": 1000,
+      "used_pairs": 1000,
+      "finite_pairs_only": false,
+      "difference": 0.484,
+      "mcse": 0.015811198373114985
+    },
+    {
+      "study": "stage7_rich",
+      "cell_id": "R12",
+      "first": "repaired_full",
+      "second": "repaired_omit_training",
+      "outcome": "cover",
+      "all_pairs": 1000,
+      "used_pairs": 1000,
+      "finite_pairs_only": false,
+      "difference": 0.504,
+      "mcse": 0.01581879370351084
+    },
+    {
+      "study": "stage8_rich",
+      "cell_id": "R06",
+      "first": "saturated",
+      "second": "pooled_selected",
+      "outcome": "finite_width",
+      "all_pairs": 500,
+      "used_pairs": 53,
+      "finite_pairs_only": true,
+      "difference": 0.3620770297752713,
+      "mcse": 0.009200877964784878
+    },
+    {
+      "study": "stage8_rich",
+      "cell_id": "R10",
+      "first": "saturated",
+      "second": "pooled_selected",
+      "outcome": "finite_width",
+      "all_pairs": 500,
+      "used_pairs": 500,
+      "finite_pairs_only": true,
+      "difference": 0.7025715696996949,
+      "mcse": 0.003903563355456627
+    },
+    {
+      "study": "stage8_rich",
+      "cell_id": "R12",
+      "first": "saturated",
+      "second": "pooled_selected",
+      "outcome": "finite_width",
+      "all_pairs": 500,
+      "used_pairs": 494,
+      "finite_pairs_only": true,
+      "difference": 0.18430353628301221,
+      "mcse": 0.0007888153382150687
+    },
+    {
+      "study": "stage7_projection",
+      "cell_id": "P15",
+      "first": "projection_CP",
+      "second": "coherent_CP",
+      "outcome": "width",
+      "all_pairs": 200,
+      "used_pairs": 200,
+      "finite_pairs_only": false,
+      "difference": 0.6660629048731382,
+      "mcse": 0.007948052065659713
+    },
+    {
+      "study": "stage8_projection",
+      "cell_id": "P15",
+      "first": "fixed_UL",
+      "second": "adaptive_UL",
+      "outcome": "width",
+      "all_pairs": 100,
+      "used_pairs": 100,
+      "finite_pairs_only": false,
+      "difference": 0.6264859201047069,
+      "mcse": 0.011419469467328632
+    },
+    {
+      "study": "stage8_projection",
+      "cell_id": "P15",
+      "first": "adaptive_UL",
+      "second": "coherent_CP",
+      "outcome": "width",
+      "all_pairs": 100,
+      "used_pairs": 100,
+      "finite_pairs_only": false,
+      "difference": 0.04962735898352359,
+      "mcse": 0.00527276290820127
+    }
+  ]
+}

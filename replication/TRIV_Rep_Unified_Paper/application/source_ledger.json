@@ -1,0 +1,45 @@
+{
+  "date_utc": "2026-10-05",
+  "original": {
+    "file": "Triple_Robust_Instrumental_Variable_Estimation.pdf",
+    "sha256": "dfbec784eda3a9c73b5bf9b06173139b7d8699973376cb2a7d4f9596c363def3",
+    "pages_reviewed_for_application": [
+      33,
+      34,
+      35,
+      58
+    ],
+    "status": "Direct PDF extraction and review; old regressions not independently reproduced"
+  },
+  "primary_sources": [
+    {
+      "url": "https://arxiv.org/html/2111.10106v1",
+      "role": "Original dataset paper: timing, source assignment, sampling and unreleased identifiers"
+    },
+    {
+      "url": "https://ailab.criteo.com/criteo-uplift-prediction-dataset/",
+      "role": "Publisher documentation, schema and v2 erratum"
+    },
+    {
+      "url": "https://huggingface.co/datasets/criteo/criteo-uplift/blob/main/criteo-research-uplift-v2.1.csv.gz",
+      "role": "Publisher file/checksum; actual pinned file downloaded and audited"
+    },
+    {
+      "url": "https://github.com/criteo-research/large-scale-ITE-UM-benchmark",
+      "role": "Publisher reference repository and original download pointer"
+    },
+    {
+      "url": "https://doi.org/10.1080/01621459.1952.10483446",
+      "role": "Classical weighting attribution; original article inspected from CMU academic copy"
+    }
+  ],
+  "access_notes": {
+    "yelp_current_documentation": "Official landing/documentation pages returned 403 to retrieval. No inference of absent fields from that access failure; Yelp conclusions grounded in supplied original, not unverified current schema.",
+    "original_criteo_download": "go.criteo.net HTTPS file link returned 404; publisher Hugging Face copy used, with verified published hash."
+  },
+  "own_evidence": [
+    "data_audit_results.json",
+    "validation_results.json"
+  ],
+  "scope": "Source documentation and full released-file census; no original-population causal assertion."
+}

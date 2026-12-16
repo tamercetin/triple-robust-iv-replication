@@ -1,0 +1,11 @@
+{
+  "version": "0.6",
+  "status": "Completed prescribed application experiment",
+  "protocol_amended": false,
+  "implementation_details_frozen_before_fit": true,
+  "fit_freeze": "fit_freeze.json",
+  "evaluation": "evaluation_metadata.json",
+  "full_results": "replications.csv.gz",
+  "new_population_causal_effect_claimed": false,
+  "next": "Consolidated full main paper and supplement; final audit after that."
+}

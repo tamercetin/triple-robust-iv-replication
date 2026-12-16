@@ -1,0 +1,12 @@
+[
+  "supplement.tex",
+  "nonlinear/table_coverage.tex",
+  "nonlinear/table_ablations.tex",
+  "nonlinear/table_scalability.tex",
+  "nonlinear/table_rejection.tex",
+  "restored/historical_evidence.tex",
+  "restored/anchor_fixed.tex",
+  "restored/anchor_growing.tex",
+  "restored/main_extension.tex",
+  "restored/basics.tex"
+]

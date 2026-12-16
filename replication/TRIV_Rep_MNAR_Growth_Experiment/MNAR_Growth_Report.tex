@@ -1,0 +1,288 @@
+\documentclass[10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,array,graphicx,microtype}
+\usepackage[margin=.8in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}
+{\Large\bfseries MNAR estimation with increasing information}\\[4pt]
+{\large TRIV--Rep: matched joint and sequential procedures}\\[3pt]
+Fixed-law Monte Carlo study \quad $1{,}000$ replications per configuration
+\end{center}
+
+\textbf{Finding.} Increasing observed outcomes in all four blocks reduces
+standardized population-moment bias and brings joint-estimator coverage
+close to the nominal $95\%$ level. At smaller sample sizes, the sequential
+procedure has better coverage. Accurate conditional evaluation variance
+estimation alone does not repair the joint procedure's training bias.
+
+\section*{1. Design and estimators}
+Hold the original finite-support, one-stratum law fixed at
+$\tau_0=.4$, $\kappa=.3$, $\gamma=.4$, $\rho=.1$, outcome-selection
+coefficient $.5$, exact shadow exclusion, and channel reliability one.
+Use four independent blocks: calibrated weights ($W$), instrument and
+recovery estimation ($J$), bridge regressions ($H$), and evaluation ($E$).
+Both estimators receive identical observations within each replication.
+The complete law and exact specification checks appear on page~6.
+
+Let $n_E=20{,}000\,4^\ell$, $\ell=0,\ldots,5$. Equal allocation sets
+$n_W=n_J=n_H=n_E$ (B); additional training sets
+$n_W=n_J=n_H=\operatorname{round}\{20{,}000(n_E/20{,}000)^{5/4}\}$ (R).
+The baseline is shared, giving eleven distinct configurations, 11,000
+datasets, and 22,000 estimator evaluations. Expected observed-outcome
+counts are $.1n_b$ in every block. Different configurations use independent
+streams; estimator comparisons within each configuration are paired.
+
+Retain the original criteria and dictionaries:
+$\phi=(1,Z,Q,ZQ)^\top$, $\zeta=(1,C)^\top$,
+$\eta=(\phi^\top,H\phi^\top)^\top$, and saturated cell critics.
+Both estimators share calibrated weights and bridge regressions. The joint
+procedure estimates instrument and recovery coefficients together; the
+sequential procedure estimates the instrument first and the recovery
+coefficients second. Their limiting instruments are method specific.
+
+Set $n_{\rm tr}=\min(n_W,n_J,n_H)$ and prescribe
+\[
+\lambda_W=\lambda_J=\mu
+=.02\left\{\frac{20{,}000}{n_{\rm tr}}
+\frac{\log n_E}{\log20{,}000}\right\}^{1/2},\qquad
+\epsilon_{\rm opt}\le\min(10^{-6},.01\lambda^2).
+\]
+This planned-count rule, its logarithmic factor, and shrinking objective-gap
+thresholds are disclosed changes from the historical implementation.
+They were frozen before simulation; outcomes do not select tuning.
+The feature dictionaries are fixed, so this is not a test of feature
+learning or increasing sieve dimension.
+
+Invert $\widehat\Psi(t)=\widehat L-t\widehat J$ using the covariance
+centered for normalization by the realized response count. Fitting,
+checks, and inversion use observed data only. Retain every connected
+component; failed checks return $\R$. There is no oracle bias subtraction
+and no additional training-influence correction.
+
+\textbf{Execution and integrity.} Exact multinomial draws of observable
+cell counts are sufficient for these estimators and are equivalent in law
+to drawing and tabulating independent individual records. This shortcut
+is not a benchmark for processing millions of rows. The seed is
+\texttt{20261018062325}. The protocol and estimator hashes were recorded
+before the run; no stochastic pilot selected this design. All planned
+replications are retained. Two exact bias decompositions agree within
+$3.2\times10^{-17}$. Reproduction code, raw outputs, and validation records
+accompany this report.
+
+\newpage
+\section*{2. Complete coverage and confidence-set results}
+\begin{center}\small
+\input{tables/coverage.tex}
+\end{center}
+J: joint; S: sequential. Coverage, successful-fit coverage, and failure
+frequency are percentages. MC intervals are pointwise $95\%$ Wilson
+intervals for Monte Carlo coverage, not causal confidence intervals.
+Median diameter is unconditional and retains infinity. Finite denotes
+the number of nonempty bounded sets. Each row contains 1,000 replications.
+
+At B0, both methods fail on the same 13 datasets because a required
+selected $(V,Y)$ cell is empty and its recovery-critic Gram check fails.
+These returns are the entire real line: failure, full-line, and unbounded
+frequencies all equal $1.3\%$. All other sets are bounded intervals.
+There are no empty, half-line, or disconnected sets in this run.
+Thus later coverage improvements do not depend on fallback.
+
+The largest equal allocation uses $20.48$ million records per block
+($2.048$ million expected observed outcomes per block). The largest
+additional-training allocation uses $115.852375$ million records per
+training block and $20.48$ million evaluation records. Such large counts
+are useful for this asymptotic diagnostic; they disclose demanding
+information requirements rather than modest practical sample needs.
+
+\newpage
+\section*{3. Coverage, standardized bias, and diameter}
+\begin{center}
+\includegraphics[width=.98\textwidth,height=.79\textheight,keepaspectratio]{figures/inference_growth.pdf}
+\end{center}
+Black circles: joint; gray squares: sequential. Error bars are pointwise
+$95\%$ Wilson intervals. B0 appears in both panels but is simulated once.
+Bias is RMS across successful fits; diameters use every replication.
+Increasing the training allocation reduces bias more quickly, while
+coverage fluctuates within Monte Carlo uncertainty at large sample sizes.
+No finite-grid rate or uniform coverage claim follows from these curves.
+
+\newpage
+\section*{4. Estimation errors}
+Conditional on each fitted training sample, define
+$r_K=\|\E[\widehat a\mid C]\|_2$,
+$r_T=\|\widehat aY-T^*\widehat g\|_{L^2(P_1)}$,
+$r_W=\|T\widehat\omega-1\|_{L^2(\nu)}$, and
+$e_H=\|\widehat h_Y-\tau_0\widehat h_D-h_0\|_2$,
+where $P_1=P(\cdot\mid S=1)$ and $\nu=P_{V,H}$.
+For the method-specific limiting instrument $a_*$, let
+$e_a^{\rm rel}=\|\widehat a-a_*\|_2/\|a_*\|_2$ and
+$e_a^{\rm dir}=\|\widehat a/\|\widehat a\|_2-a_*/\|a_*\|_2\|_2$.
+
+\begin{center}\small
+\input{tables/learning_errors.tex}
+\end{center}
+Entries are RMS across successful fits; the normalization is applied
+within each replication before aggregation. Instrument and recovery
+residuals are divided by the fitted instrument norm to permit comparison
+despite the different instrument scales. Shared calibration and bridge
+fits explain identical $r_W$ and $e_H$ values across methods.
+
+The joint procedure has a substantially larger instrument error and
+conditional moment error at smaller sample sizes. Its smaller recovery
+residual is insufficient to offset these errors. All reported error
+measures decline with increasing information. This does not establish
+general superiority of either objective.
+
+Calibration is nonunique. The RMS selected-$L^2$ error relative to the exact
+calibrator with minimum Euclidean coefficient norm falls from $.2418$
+at B0 to $.00983$ at B5 and $.00418$ at R5. Distance to the physical
+inverse-response weight need not vanish. The archive includes both
+diagnostics, recovery-function errors, fixed-penalty population targets,
+signed bias components, and solver certificates.
+
+\newpage
+\section*{5. Bias, variance, and paired comparisons}
+Define $b_{\widehat\eta}=P\widehat\psi_{\tau_0}$ for the fitted population
+moment and $V_{\widehat\eta}$ for its count-centered conditional
+evaluation variance. Report
+$B=\sqrt{n_E}b_{\widehat\eta}/\sqrt{V_{\widehat\eta}}$,
+$Z=\sqrt{n_E}\widehat\Psi(\tau_0)/\sqrt{\widehat V}$, and
+$Z_c=\sqrt{n_E}\{\widehat\Psi(\tau_0)-b_{\widehat\eta}\}/\sqrt{V_{\widehat\eta}}$.
+$Z_c$ is a diagnostic only; it is not used for inference.
+\begin{center}\small
+\input{tables/bias_variance.tex}
+\end{center}
+The mean $\widehat V/V_{\widehat\eta}$ is close to one throughout;
+$Z_c$ also has standard deviation close to one. Joint $Z$ has standard
+deviation $1.686$ at B0, consistent with substantial random training bias.
+RMS bias, rather than its signed mean alone, captures that dispersion.
+These conditional variance comparisons do not estimate the total variance
+over repeated training samples or justify ignoring training uncertainty.
+The intended asymptotic justification is that standardized training bias
+vanishes as all blocks grow.
+
+At B0, the paired joint-minus-sequential coverage difference is
+$-15.3$ percentage points (MCSE $1.36$); at B5 it is $0.0$ (MCSE $.40$);
+at R5 it is $-.2$ (MCSE $.20$).
+At B5 the paired mean diameter difference is $-.000309$; at R5 it is
+$-.000147$, based on all 1,000 finite pairs in each cell.
+The complete paired table and Monte Carlo errors are in
+\texttt{results/paired\_comparisons.csv}. A small width reduction at
+large samples does not establish a general efficiency advantage.
+Rejection of the fixed false value $.8$ is $89.4\%$ and $96.6\%$
+at B0 (joint/sequential), and $100\%$ for both methods thereafter;
+this saturated comparison is not a sensitive local-power assessment.
+
+\newpage
+\section*{6. Full law, theoretical conditions, and interpretation}
+Let $U,Z,Q,C,D\in\{-1,1\}$, $P(U=1)=1/2$, and, conditionally on $U$,
+draw $Z,Q,C$ independently with means $.3U,.7U,.6U$. Set
+$\E[D\mid U,Z,Q,C]=.3U+.3\{.8Z+.2(ZQ-.21)\}$.
+For $Y\in\{-1,0,1\}$, let $P(Y=0\mid D,U)=.2$ and
+$P(Y=\pm1\mid D,U)=\{.8\pm(.4D+.2U)\}/2$.
+Given $Y,V$, generate the shadow measurement with
+$P(H=1\mid Y,V)=.5+.4(1+.2ZQ)Y$ and independently draw
+$S$ with $P(S=1\mid Y,V,H)=.1(1+.5Y+.1D)$, where
+$V=(Z,Q,C,D)$ and $A=(Z,Q)$.
+Latent $U$ and missing outcomes never enter fitting.
+
+The law gives $\E[Y-.4D-C/3\mid A]=0$, shadow exclusion,
+and relative observation probabilities in $[.4,1.6]$.
+The instrument $Z-(3/7)Q$ satisfies $\E[a\mid C]=0$ and
+$\E[aD]=.2184$.
+For every dictionary instrument,
+$g_a(H,V)=a(A)(H-1/2)/\{.4(1+.2ZQ)\}$ belongs to the
+recovery span and satisfies $T^*g_a=aY$.
+Thus all critic, bridge, and recovery approximation errors are zero.
+
+Finite-law calculations establish fixed positive nonzero singular values
+for the calibration and joint restriction matrices (minimum $.19180107$
+and $.15125647$); the bridge cross-moment matrix has minimum singular
+value $.45694639$. The coefficient-minimum-norm exact calibrator has
+values in $[.57375,2.48538]$, interior to $[0,4]$.
+The joint target has nonzero relevance $.00356556$ and positive reference
+count-centered variance $.00467319$. These checks establish an attainable
+fixed-dimensional specification; they are not empirical estimates.
+
+For the joint procedure, with $M_{\rm tr}\asymp .1n_{\rm tr}$ and
+$\delta_n\asymp\sqrt{\log n_E/M_{\rm tr}}$, the stated one-half source
+conditions and numerical tolerances give generic sufficient orders
+$r_K+r_T+r_W=O_p(\delta_n)$, coefficient errors
+$O_p(\sqrt{\delta_n})$, and
+$|b_{\widehat\eta}|=O_p(\delta_n^{3/2})$.
+Consequently, a sufficient bias condition is
+\[
+\sqrt{n_E}\left(\frac{\log n_E}{M_{\rm tr}}\right)^{3/4}\to0,
+\qquad\text{equivalently}\qquad
+\frac{M_{\rm tr}}{n_E^{2/3}\log n_E}\to\infty.
+\]
+Both allocations satisfy this condition; the corresponding upper orders
+are $n_E^{-1/4}(\log n_E)^{3/4}$ and
+$n_E^{-7/16}(\log n_E)^{3/4}$. No sharper coefficient rate is inferred
+from the objective-gap threshold. Bounded support, fixed positive response
+probabilities, stable limiting moments, and vanishing check-failure
+probabilities supply the remaining pointwise inference requirements.
+Numerical accuracy on a finite grid does not establish asymptotic accuracy
+beyond that grid. The detailed derivation is in \texttt{theory\_conditions.tex}.
+
+\textbf{Scientific scope.} The study supplies the previously missing
+all-block information sequence for a correctly specified MNAR model.
+It supports declining fitted-moment bias and informative large-sample
+inference, while documenting worse small-sample joint coverage and large
+information requirements. It does not validate arbitrary representation
+learning, shrinking response probabilities, weakening instruments,
+increasing dictionary dimension, deteriorating shadow strength, or
+misspecified recovery. With $\rho$ fixed, labeled and unlabeled information
+increase together, so the study does not isolate an unlabeled-only gain.
+The earlier adverse MNAR results remain relevant and should stay in the paper.
+
+\newpage
+\section*{7. Observed-outcome accounting and reproduction}
+\begin{center}\small
+\input{tables/label_counts.tex}
+\end{center}
+All entries are in thousands. The two record-count columns are planned;
+the four $\overline M$ columns are realized Monte Carlo mean observed-outcome
+counts. Expected counts are $.1n_b$. Both methods share these exact counts.
+The raw archive also supplies minima, maxima, and each replication's
+observed-outcome ledger. Counts increase in every training and evaluation
+block, with the law and response probability fixed.
+
+\textbf{Reproduce from the package directory.}
+\begin{verbatim}
+python code/run_experiment.py --preflight
+python code/run_experiment.py --run --workers 4
+python code/analyze_results.py
+python code/make_report.py
+\end{verbatim}
+Install the pinned Python dependencies in \texttt{requirements.txt}.
+Building the PDF additionally requires a LaTeX installation with the
+packages listed in the report preamble. Existing batch files are reused;
+move or remove \texttt{results/confirmatory} to recompute every dataset.
+The archived run is frozen and its seed is not a source of independent
+pilot replications.
+
+\textbf{Package index.}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \texttt{PROTOCOL.md}, \texttt{protocol\_freeze.json}: pre-execution
+design, seed, source hashes, and changes from the historical procedure.
+\item \texttt{code/}, \texttt{legacy/}: current wrapper and unchanged
+original fitting modules.
+\item \texttt{results/replications.csv.gz}: all 22,000 estimator
+evaluations, including failed fits and complete confidence sets.
+\item \texttt{results/summary.csv}, \texttt{paired\_comparisons.csv}:
+all summaries, error diagnostics, paired comparisons, and MCSEs.
+\item \texttt{results/validation.json}, \texttt{preflight.json}:
+sample accounting and deterministic algebra/numerical checks.
+\item \texttt{manuscript\_addition.tex}, \texttt{theory\_conditions.tex},
+\texttt{tables/}, \texttt{figures/}: editable integration material.
+\end{itemize}
+The additions are provided separately for insertion after the existing
+MNAR results. No earlier numerical result has been replaced.
+\end{document}

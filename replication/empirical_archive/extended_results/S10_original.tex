@@ -1,0 +1,620 @@
+\section{Essential Experimental Laws and Protocols}\label{app:J}
+\subsection{Gaussian Experiment: Complete Specification and Results}\label{sec:gaussian_protocol}
+Specify the Gaussian law and information allocation before reporting its completed comparisons.
+
+\paragraph{Design and Reporting}
+The first completed study evaluates uncertainty propagation under the three protected nuisance regimes. It is a low-dimensional Gaussian diagnostic, with a matched comparison of the same fitted score using evaluation-only versus joint training/evaluation variance. It does not establish high-dimensional representation-learning superiority. The use of explicit estimands, scenarios, performance measures and Monte Carlo uncertainty follows the simulation-reporting principles in \citet{morris2019}.
+
+\emph{Data-generating law and information budget.}
+Use \eqref{m-eq:witness} with $\gamma=1/2$, $\beta=3/4$, $b=2/3$, $\omega=1/2$, $\tau_0=3/2$, and independent standard Gaussian primitive errors. Write $C=U+\sigma_C e_W$ to vary proxy noise. The treatment coefficient multiplying $Z$ is $\kappa_D$; since the normalized identifying direction is proportional to $Z-\gamma Q$, its moment strength is $\kappa_{\rm mom}=\kappa_D/\sqrt{1+\gamma^2}$. Set
+$p_0(V)=\rho\{1+\eta\tanh C\},\qquad \kappa_D=\delta\sqrt{1+\gamma^2}/\sqrt{n\rho}.$
+Labels are generated independently of the outcome given $V$, and only selected outcomes enter feasible training or evaluation. The Gaussian law satisfies the moment-envelope extension of Theorem~\ref{thm:regular}; it is not an instance of the bounded-outcome corollary.
+
+The main protocol was frozen before its outcomes: $n=L=5{,}000$, $M=50{,}000$, expected evaluation labels $n\rho\in\{100,500\}$, strength $\delta\in\{0,3,10\}$, $\eta=0.6$, and $\sigma_C=1$. Crossing these settings with the three protected regimes, their intersection, and an unprotected failure case gives 30 cells. Four further prespecified cells use the $\mathcal M_A$, 500-label, $\delta=3$ setting with $M=5{,}000$, $M=500{,}000$, $\sigma_C=2$, or $\eta=0$, respectively. There are 1,000 replications per cell, using seed 2026100519 and a deterministic cell/replication seed map. Every fitted comparison uses the same samples, outcomes and nuisance fits within a replication.
+
+The always-observed Gaussian log block is generated through its exact sample-mean/Wishart sufficient-statistic distribution. This has the same distribution as aggregating $M$ independent Gaussian rows. Outcome-nuisance and evaluation records are generated individually. The shortcut and Gaussian moment-based covariance are explicit features of this diagnostic; its runtime is not evidence of large-log computational scalability.
+
+\emph{Working models and fitted regimes.}
+The correct outcome regression uses $(1,Z,Q,C,D)$; its misspecified version is an intercept. The correct relative propensity regresses $S/\rho$ on $(1,\tanh C)$; its misspecified version is an intercept. Clip the fitted relative probability to $[0.10,1.90]$. Outcome regressions use only labeled observations. Correct bridge heads and the anchored instrument are fitted as in Section~\ref{sec:threeblock}. The regimes are:
+\begin{itemize}
+\item $\mathcal M_Q$: correct outcome regression and coherent bridge heads; intercept propensity and the unadjusted cue $Z$.
+\item $\mathcal M_H$: correct propensity and coherent bridge heads; intercept outcome regression and cue $Z$.
+\item $\mathcal M_A$: correct propensity and learned valid linear instrument; intercept outcome regression and zero bridge heads.
+\item Intersection: correct outcome/propensity regressions, coherent heads and the learned instrument.
+\item Outside the union: intercept outcome/propensity fits, cue $Z$ and zero bridge heads.
+\end{itemize}
+The population nuisance diagnostic fixes the relevant working functions at their population limits. It uses the same evaluation records but additional population information, so it is an oracle reference for calibration, not a feasible equal-information competitor. In this one-dimensional valid-instrument space, distinct valid linear moment constructions are collinear. A comparison here cannot substantiate a claim of superiority over another rich conditional-moment learner.
+
+\emph{Metrics and reproducibility.}
+I report coverage of a 95\% set, rejection at the false candidate $\tau_0+1$, the full confidence-set geometry, conditional median bounded length, median absolute root error, clipping, and variance shares. Ratios can have unstable tails under weak identification, so bounded lengths are explicitly conditional and root-error medians replace an unqualified RMSE claim. At zero identifying strength, the alternative candidate can also be compatible; its rejection frequency is not identification power. All outcomes, including fit failures, remain in the denominator. The prespecified failure rule returns the whole real line for a failed feasible fit. No failures occurred in the 68,000 feasible method-replicates; there were 102,000 method-replicates including the population reference.
+
+For an estimated coverage $\widehat c$, the Monte Carlo standard error is $\{\widehat c(1-\widehat c)/R\}^{1/2}$. Coverage uncertainty is also reported with Wilson intervals. Differences between the two feasible procedures use the paired replication indicators. The package retains every cell and replication identifier, the deterministic seed map, method, set classification, and failure flag. Analytical derivatives agree with complex-step derivatives to below $8\times10^{-16}$ for the log-moment map and with direct observation reweighting to below $1.3\times10^{-6}$ for the nuisance pipeline.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{mc/coverage_diagnostic.pdf}
+\caption{All protected baseline cells. Each point uses 1,000 replications; bars are pointwise 95\% Wilson intervals for Monte Carlo coverage of the joint-variance method. The horizontal line is nominal 95\% coverage. The population-nuisance curve uses additional information. The two label-budget groups are separated within each panel.}
+\label{fig:coverage}
+\end{figure}
+
+\emph{What the completed experiment shows.}
+Figure~\ref{fig:coverage} and Table~\ref{tab:mc_all} show a substantial role for training uncertainty away from the nuisance intersections. In cell C05 ($\mathcal M_Q$, 500 labels, $\delta=10$), coverage rises from 87.2\% to 95.3\%; the paired gain is 8.1 percentage points with Monte Carlo standard error 0.86 points. In C08 ($\mathcal M_H$, 100 labels, $\delta=10$), it rises from 85.8\% to 94.6\%, a gain of 8.8 points with standard error 0.90 points. These are changes in variance treatment for identical fitted point scores, not an improvement obtained by giving one method extra data.
+
+Across all protected cells, joint-variance coverage ranges from 92.3\% to 97.8\%. Thus the experiment does not show exact finite-sample calibration throughout the grid. At the intersection with 100 expected labels it is conservative, with coverage from 97.0\% to 97.6\%. Estimated nuisance derivative terms can contribute noticeably even where their population counterparts vanish. The smallest protected coverage, C17, is reported and investigated separately below.
+
+At zero causal strength in the protected baseline cells, only 4.2\%--5.8\% of joint confidence sets are bounded. Retaining unbounded and disconnected sets is therefore essential. Conversely, the unprotected zero-strength cell C27 has bounded sets in every replication but only 63.1\% coverage. Additional variance propagation cannot repair its nonzero population drift. Its 100-label counterpart has 94.4\% coverage: apparent near-nominal coverage in a noisy small experiment is not evidence of identification validity.
+
+For the $\mathcal M_A$, 500-label, $\delta=3$ setting, joint coverage is 96.7\%, 95.0\%, and 95.4\% for $M/n=1,10,100$, respectively. These differences do not establish a monotone finite-sample benefit or an ML performance advantage. The full archive also reports false-candidate rejection and set lengths. For example, at 500 labels and $\delta=3$, rejection is 10.6\% in $\mathcal M_H$, 14.7\% in $\mathcal M_A$, 42.3\% in $\mathcal M_Q$, and 70.6\% at the intersection. These are nuisance-quality/score ablations within this law, not fair-comparator rankings across algorithms with different assumptions.
+
+\emph{Disclosed follow-up to the lowest protected cell.}
+C17 gave 92.3\% joint coverage (MCSE 0.84 points), while its population-nuisance reference gave 92.6\%. After seeing this result, I froze a separate follow-up protocol with seed 2026100520 and 2,000 replications per setting: an independent repeat of C17; fourfold increases in $M,L,n$ at the same $\rho$ and fixed $\kappa_D$ (hence $\delta=20$); and the original sample sizes with known propensity but fitted other nuisances. These checks are explicitly post-diagnostic and do not replace C17.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lrrr@{}}\toprule Follow-up & Eval. only & Joint (MCSE) & Pop. nuis.\\\midrule
+Independent repeat of C17 & 93.90 & 94.85 (0.49) & 94.90\\
+Fourfold samples; same causal law & 95.35 & 95.65 (0.46) & 95.05\\
+Known propensity; fitted other nuisances & 94.65 & 94.70 (0.50) & 94.70\\
+\bottomrule\end{tabular}
+
+\caption{Disclosed follow-up coverage percentages; parentheses are Monte Carlo standard errors in percentage points. Each row uses 2,000 new replications.}
+\label{tab:followup}
+\end{table}
+
+The independent repeat gives 94.85\% joint coverage, the larger experiment 95.65\%, and the known-propensity experiment 94.70\%. No follow-up fit failed. These outcomes do not reproduce the original large shortfall or isolate a propensity-estimation defect. Monte Carlo variability and finite-sample calibration remain relevant; the follow-up does not prove exact coverage. The original frozen grid, the trigger, and every follow-up outcome are retained.
+
+\subsection{Nonlinear Experiment: Population Geometry and Complete Results}\label{sec:nonlinear_full}
+Specify the nonlinear population geometry before comparing the fitted representations.
+
+\paragraph{A Nonlinear Proxy Benchmark with an Exactly Known Identifying Direction}\label{sec:binary_benchmark}
+The second study uses bounded nonlinear measurements, multiple valid directions and growing feature dictionaries. Its population geometry is available exactly for diagnostic evaluation; feasible estimators receive only sampled records and logging probabilities.
+
+For $J\ge4$, let $U_j$, $j=1,\ldots,J$, be independent Rademacher variables. Independently across channels and coordinates, let $E_{Qj},E_{Zj},E_{Cj}\in\{-1,1\}$ have respective means $r_Q,r_Z,r_C$, and set
+$Q_j=U_jE_{Qj},\qquad Z_j=U_jE_{Zj},\qquad C_j=U_jE_{Cj},\qquad A=(Q,Z).$
+The proxy design has $(r_Q,r_Z,r_C)=(0.7,0.4,0.6)$ in its baseline cells. The ordinary conditional-IV design sets $Q=C=U$ and keeps $r_Z=0.4$; thus its repeated $Q,C$ coordinates are explicitly duplicates. Define $s_j=(-1)^{j-1}/\sqrt J$, with cyclic indices, and
+\begin{align*}
+ f(U)&=.55\sum_j s_jU_j+.35\sum_j s_jU_jU_{j+1},\\
+ H(U)&=.55\sum_j s_jU_j+.55\sum_j s_jU_jU_{j+1},\\
+ v(Z)&=\frac{.3}{\sqrt J}\sum_j Z_j+
+          \frac{\sqrt{1-.3^2}}{\sqrt J}\sum_j Z_jZ_{j+1},\\
+ D&=\kappa_Dv(Z)+f(U)+\nu,\qquad
+ Y=1.5D+H(U)+.5\nu+e_Y,
+\end{align*}
+where $\nu,e_Y$ are independent uniforms on $[-\sqrt3,\sqrt3]$. Treatment is endogenous through $\nu$ and the shared latent variables. In the proxy design the cue is correlated with $U$, so a raw-cue conditional-IV argument that treats noisy $C$ as the confounder is unavailable.
+
+\begin{proposition}[Exact bridge and finite dictionary geometry]\label{prop:binary_geometry}
+For $r_C>0$, a bridge is
+$h_0(C)=\frac{.55}{r_C}\sum_j s_jC_j+ \frac{.55}{r_C^2}\sum_j s_jC_jC_{j+1}.$
+Let $b$ consist of a constant, all $Q_j,Z_j$, and the four channel products for each cyclic pair $(j,j+1)$. Let $c$ consist of a constant, all $C_j$, and all cyclic products $C_jC_{j+1}$. Their dimensions are $d=1+6J$ and $r=1+2J$. The marginal critic Gram is the identity. For positive channel reliabilities strictly below one in the proxy design, $B=\E[bb^\top]$ and $G^\top B^{-1}G$ are positive definite. The conditional mean $m=\E[D\mid A]$ belongs to $\operatorname{span}(b)$, and $K^*\operatorname{span}(b)\subset\operatorname{span}(c)$.
+
+Writing $v=b^\top\theta_v$, set
+\[
+ \theta_\perp=\theta_v-B^{-1}G(G^\top B^{-1}G)^{-1}G^\top\theta_v,
+ \qquad \nu_v^2=\theta_\perp^\top B\theta_\perp.
+\]
+Then the full $L^2$ identifying projection is $k=\kappa_D b^\top\theta_\perp$. Consequently, $\kappa_D=\delta/(\sqrt{n\rho}\,\nu_v)$ gives $\sqrt{n\rho}\,\|k\|_2=\delta$ exactly.
+\end{proposition}
+\begin{proof}
+Conditional channel independence gives $E[C_j\mid U,A]=r_CU_j$ and $E[C_jC_k\mid U,A]=r_C^2U_jU_k$ for distinct coordinates. Substitution yields $E[h_0(C)\mid U,A]=H(U)$. Since the outcome residual at effect $1.5$ is $H(U)+.5\nu+e_Y$ and its last two terms have zero conditional mean given $(U,A)$, the latent bridge restriction follows. The $C_j$ are independent symmetric signs, so $E[\prod_{j\in I}C_j\prod_{j\in J}C_j]=\mathbf1_{I=J}$; the critic Gram is the identity.
+
+For a coordinate, Bayes gives $E[U_j\mid Q_j=q,Z_j=z]=(r_Qq+r_Zz)/(1+r_Qr_Zqz)$. Multiplying numerator and denominator by $1-r_Qr_Zqz$ gives the linear form $\alpha_Qq+\alpha_Zz$, where $\alpha_Q=r_Q(1-r_Z^2)/(1-r_Q^2r_Z^2)$ and $\alpha_Z=r_Z(1-r_Q^2)/(1-r_Q^2r_Z^2)$. Independence across coordinates makes each latent pair conditional mean a product of these two linear forms. Thus $E[f(U)\mid A]$ and $m(A)=\kappa_Dv(Z)+E[f(U)\mid A]$ belong to $\operatorname{span}(b)$.
+
+Conversely, $E[Q_j\mid C]=r_Qr_CC_j$ and $E[Z_j\mid C]=r_Zr_CC_j$; distinct-coordinate product expectations factor. Hence the adjoint maps the stated instrument dictionary into the stated critic dictionary. In the proxy design, strict positive support on $(Q,Z)$ makes its distinct Walsh monomials linearly independent, giving $B\succ0$. The cross-moment columns occupy mutually orthogonal parity blocks; each has a nonzero coordinate because all reliabilities are positive. Thus $G$ has full column rank and $G^\top B^{-1}G\succ0$.
+
+The independent coordinatewise simultaneous sign changes make different latent-coordinate parity blocks orthogonal in $L^2(P_A)$. The full critic Walsh basis maps each of its monomials to its corresponding parity block. Every block outside the constant, singleton and retained cyclic pairs is therefore orthogonal to $m$ and the instrument dictionary. The range projection of $m$ is consequently attained within these finite blocks. The conditional mean of $f(U)$ is $Kh_f$ for the bridge obtained by dividing its singleton and pair coefficients by $r_C$ and $r_C^2$, respectively, so it contributes zero to the kernel projection.
+
+Minimizing $\|b^\top\theta_v-b^\top\theta\|_2^2$ under $G^\top\theta=0$ gives $B(\theta-\theta_v)+G\lambda=0$ and $G^\top B^{-1}G\lambda=G^\top\theta_v$. Solving gives the displayed $\theta_\perp$, and the full identifying projection is $k=\kappa_Db^\top\theta_\perp$. Positive independent cue noise leaves a nonzero residual component, so $\nu_v^2=\theta_\perp^\top B\theta_\perp>0$. The stated scaling gives $\sqrt{n\rho}\|k\|_2=\sqrt{n\rho}|\kappa_D|\nu_v=\delta$ for nonnegative design $\delta$. In the ordinary-IV design $Q=C=U$, use direct conditional residualization, or equivalently remove exact duplicate columns before representing it; the proxy-design inverse formula is not applied to a singular duplicate-column Gram.
+\end{proof}
+
+
+
+The dictionary's population ceiling is also explicit. Put
+\[
+ u_2=\E\{\E[U_j\mid Q_j,Z_j]^2\}
+ =\frac{r_Q^2+r_Z^2-2r_Q^2r_Z^2}{1-r_Q^2r_Z^2},\quad
+ v_1=1-\frac{r_Z^2}{u_2},\quad v_2=1-\frac{r_Z^4}{u_2^2}.
+\]
+Singleton and pair parity blocks are orthogonal. A dictionary retaining all singletons and $P$ of the $J$ cyclic-pair blocks can therefore retain at most
+$\mathcal I_P=\frac{.09v_1+(P/J).91v_2}{.09v_1+.91v_2}$
+of the full squared identifying norm, with equality for its population projected direction. This follows by projecting each orthogonal block and applying Cauchy--Schwarz. The linear, half and full ceilings are respectively $7.856\%,53.928\%,100\%$ in the ordinary-IV law and $7.075\%,53.538\%,100\%$ in the proxy law. These are exact information restrictions of the stated dictionaries; finite-sample learners can attain less. They are diagnostic reference values, not extra information supplied to a competing method.
+
+This design makes nonlinear information loss testable without defining the winner through an outcome-tuned representation. The feasible dictionaries contain all singletons and either zero, half, or all cyclic-pair blocks. All coordinates enter the data-generating signal. At a fixed $\delta$, changing the label budget also changes $\kappa_D$; such cells are not a fixed-law experiment on adding labels. Comparisons across $M$ hold the causal law and label budget fixed. The diagnostic squared alignment of a fitted direction $b^\top\widehat\theta$ with $k/\|k\|_2$ and its conditional-centering leakage are computed using the known law only after fitting. At $\delta=0$, alignment refers to the design's potential direction; the identifying signal itself is zero.
+
+\paragraph{Matched Comparator Definitions}\label{sec:matched_comparators}
+The task-sieve instrument is the fitted $\lambda$-penalized learner in \eqref{m-eq:empirical_learner}. The matched hard-constraint sieve minimum-distance direction is
+$\widehat\theta_{\rm hard}=\widehat B^{-1} (\widehat t_D-\widehat G\widehat\beta_D).$
+It solves the empirical treatment-predictive problem subject to $\widehat G^\top\theta=0$. This is a specified finite-sieve conditional-moment comparator, informed by the minimax/conditional-moment framework of \citet{dikkala2020} and the partially linear proxy formulations discussed by \citet{bennett2023}; it is not presented as a full reproduction of all estimators in those papers.
+
+When $C$ features are included exactly among $b(A)$, let $E$ select those columns, so $c=E^\top b$. Then $\widehat G=\widehat B E$ and
+\[
+ b^\top\widehat\theta_{\rm hard}
+ =b^\top\widehat B^{-1}\widehat t_D
+   -c^\top(\mathbb P_M cc^\top)^{-1}\mathbb P_M[cD].
+\]
+This is exactly the rich fitted conditional-mean difference $\widehat m(A)-\widehat r(C)$, a treatment-predictive DML instrument in this matched series implementation. I verify this identity numerically and count it once. A separate raw-cue partialling-out DML score uses $J^{-1/2}\sum_jZ_j$ residualized on the same critic dictionary, with the same augmentation, bridge fits and undivided test inversion. It is evaluated only in the ordinary-IV design. These explicit implementations do not imply a ranking over all DML learners, proximal estimators or tuning rules.
+
+\paragraph{Frozen Protocol and Information Matching}
+The frozen protocol uses seed 2026100531 and 1,000 replications per setting. Its 24 baseline cells cross the ordinary-IV and latent-proxy laws with $n=L_q=L_h=5{,}000$, expected labels $n\rho\in\{100,500\}$ in each of the three outcome-bearing blocks, strengths $\delta\in\{0,3,10\}$, and outcome-free sample sizes $M\in\{5{,}000,50{,}000\}$. Baseline $J=16$ gives 48 recorded channel coordinates and dictionaries of dimensions 33, 65 and 97; in the ordinary-IV law $Q=C$ are duplicates. Thus the high dimension is material relative to the number of labeled outcomes, not an assertion of a large ambient text model.
+
+Eight additional cells were fixed before outcomes: two direct-exclusion failures at $\delta=3,10$; two larger dictionaries with $J=32$ at both training budgets; two proxy reliabilities $r_C=0.4,0.8$; and two selection severities $\eta=0,0.9$. Except for their named changes, these use the proxy law with 500 expected labels, $\delta=3$ and $M=50{,}000$. The larger-dictionary cells contain 96 recorded coordinates and 193 full instrument features. In the exclusion-failure law, $0.5Z_1$ is added directly to the outcome; the bridge restriction used by the methods then fails.
+
+All methods receive identical raw observations, labeled outcomes and known logging probabilities. The independent outcome regression minimizes labeled average squared error plus $0.1$ times the squared non-intercept coefficient norm, using $(b,c_{-1},D)$. Its penalty is fixed. The instrument penalty is $\lambda_M=.005\sqrt{5{,}000/M}$. No inference outcomes select a dictionary, regularization parameter or seed. The linear, half and full task learners differ only in their declared instrument/critic feature classes; their outcome regression and full bridge heads are shared. ``Prediction'' uses $\widehat B^{-1}\widehat t_D$ without a leakage penalty. ``IPW'' replaces the augmented outcomes by $SY/p_0$ in both outcome-moment and evaluation blocks. The hard-SMD and DML comparisons are specified in Section~\ref{sec:matched_comparators}.
+
+The primary variance includes evaluation, outcome-moment and outcome-free training contributions; the evaluation-only ablation uses exactly the same fitted score. Retain all quadratic-set geometries, not just bounded intervals. The main archived performance measures are coverage, false-candidate rejection, geometry, conditional bounded length, median absolute root error, direction alignment, leakage, variance shares and failure frequency. At zero strength, rejection of $\tau_0+1$ is rejection of another compatible value, not identification power. Monte Carlo standard errors and Wilson intervals accompany coverage; comparisons on the same records use paired indicators. The numeric failure rule returns $\R$ for the matched pipeline and retains the replication. Exact-law bridge/Gram checks, independent reweighting checks, missing-outcome masking and the empirical rich-DML identity were verified before the main run. Timing-only smoke draws used separate seeds.
+
+\subsection{Public-Log Release and Conditional Masking Evidence}\label{sec:public_evidence}
+Condition on the released advertising records and separate selective masking from source-population causal identification.
+
+\subsubsection{Release Selection and Finite-Mask Inference}\label{sec:release_proof}
+\begin{proposition}[Release transport identity]\label{prop:release}
+Let $P$ be a full source law and $R$ a release indicator with $\Prb(R=1\mid V,Y)=\pi_{\rm rel}(V,Y)$ and $0<\E_P\pi_{\rm rel}<\infty$. For integrable $\pi_{\rm rel}\psi$, the released law satisfies
+$\E_{\rm rel}\psi=\frac{\E_P[\pi_{\rm rel}\psi]}{\E_P\pi_{\rm rel}}.$
+If a source moment is zero, its released value equals $\Cov_P(\pi_{\rm rel},\psi)/\E_P\pi_{\rm rel}$. If a subsequent mask satisfies $\E[S\mid V,Y,R=1]=p_R(V)>0$, then for any fixed $q$ for which the displayed terms are integrable,
+\[
+ \E_{\rm rel}\left[a\left\{q-tD-h_t+\frac S{p_R}(Y-q)\right\}\right]
+ =\E_{\rm rel}[a(Y-tD-h_t)].
+\]
+\end{proposition}
+\begin{proof}
+For integrable $\pi_{\rm rel}\psi$, $E[R\psi]=E[E(R\mid V,Y)\psi]=E[\pi_{\rm rel}\psi]$ and $P(R=1)=E\pi_{\rm rel}$. Their ratio gives the released expectation. The covariance decomposition $E[\pi_{\rm rel}\psi]=\operatorname{Cov}(\pi_{\rm rel},\psi)+E\pi_{\rm rel} E\psi$ gives the zero-source-moment formula. For the new mask, condition on $(V,Y,R=1)$: $E[S(Y-q)/p_R\mid V,Y,R=1]=Y-q$. Thus the augmented bracket has conditional mean $Y-tD-h_t$, and multiplication by fixed $a$ and integration over the released law give the second identity. This correction recovers the released moment, whose source transport remains governed by the first identity.
+\end{proof}
+
+If $\pi_{\rm rel}$ is known and positive, then $\E_{\rm rel}[\psi/\pi_{\rm rel}]/\E_{\rm rel}[1/\pi_{\rm rel}]=\E_P\psi$. That additional weighting requires its own moment/overlap analysis. Estimating the probability of a newly created label mask does not identify undisclosed release weights.
+
+\textbf{Exact counterexample.} Let $Z\sim\mathrm{Bernoulli}(1/2)$, $D=Z$, and $Y(d)=d+\varepsilon$, where $\varepsilon=\pm1$ with equal probabilities independently of $Z$. The individual causal effect is one. Retain a record with probability one if $Y=2$ and probability one-half otherwise. Released probabilities on $(Z,\varepsilon)=(0,-1),(0,1),(1,-1),(1,1)$ are $(.2,.2,.2,.4)$. The released outcome means are zero for $Z=0$ and $4/3$ for $Z=1$. Its IV ratio is therefore $4/3$. Resampling the two assignment groups to equal sizes preserves those within-group means. A correctly weighted new observation mask still targets the released ratio. The example proves possible distortion even with an originally randomized treatment and a constant individual effect; it is not a numerical model of Criteo's unknown release mechanism.
+
+\paragraph{Finite-Sample Masking Guarantee}\label{sec:mask_proof}
+Condition on evaluation records $(V_i,Y_i)_{i=1}^n$ and all training fits. The full outcomes are held by the reference evaluator. The fitting and inference APIs only receive selected outcomes. For fixed $a_i,h_{Y,i},h_{D,i},q_i$, set
+$m_*(t)=n^{-1}\sum_i a_i\{Y_i-h_{Y,i}-t(D_i-h_{D,i})\}.$
+The reference root is defined only when its slope $J_*=n^{-1}\sum_i a_i(D_i-h_{D,i})$ is nonzero. When it is zero, the exact moment set is all of $\R$ or empty according to its intercept; it is not an infinite numerical point estimate.
+
+\begin{proposition}[Independent-mask unbiasedness and finite-sample inversion]\label{prop:mask}
+Assume the new masks are conditionally independent Bernoulli variables with known $p_i\in(0,1]$. For $Y_i,q_i\in[0,1]$, define
+\[
+ \widehat m_S(t)=n^{-1}\sum_i a_i\left\{q_i-h_{Y,i}-t(D_i-h_{D,i})+
+                              \frac{S_i}{p_i}(Y_i-q_i)\right\}.
+\]
+Let $e_i=a_i(Y_i-q_i)$, $c_i=|a_i|\max(q_i,1-q_i)$,
+\begin{align*}
+ V_S&=n^{-2}\sum_i(1-p_i)e_i^2/p_i,&
+ \widehat V_S&=n^{-2}\sum_{i:S_i=1}(1-p_i)e_i^2/p_i^2,\\
+ V_+&=n^{-2}\sum_i(1-p_i)c_i^2/p_i,&
+ B_+&=\max_{i:p_i<1}c_i\max\{1,(1-p_i)/p_i\}/n.
+\end{align*}
+An empty maximum is zero. Then $\E_S\widehat m_S(t)=m_*(t)$, $\Var_S\widehat m_S(t)=V_S$, and $\E_S\widehat V_S=V_S$. For $x=\log(2/\alpha)$ and
+$r_\alpha=B_+x/3+\sqrt{2V_+x+(B_+x/3)^2},$
+the random set $\{t:|\widehat m_S(t)|\le r_\alpha\}$ contains every zero of $m_*$ simultaneously with conditional probability at least $1-\alpha$.
+\end{proposition}
+\begin{proof}
+Condition on every fixed record and training fit. The error is independent of $t$: $\widehat m_S(t)-m_*(t)=\sum_iX_i$, with $X_i=n^{-1}(S_i/p_i-1)e_i$. Independence and $ES_i=p_i$ give $EX_i=0$ and $\operatorname{Var}(X_i)=n^{-2}(1-p_i)e_i^2/p_i$, proving unbiasedness and the variance sum. For each selected-variance term, $E[S_i(1-p_i)e_i^2/p_i^2]=(1-p_i)e_i^2/p_i$, proving $E\widehat V_S=V_S$.
+
+Since $Y_i,q_i\in[0,1]$, $|e_i|\le c_i$. A genuinely random $X_i$ takes the two values $-e_i/n$ and $(1-p_i)e_i/(np_i)$, so $|X_i|\le B_+$ and its variance sum is at most $V_+$. Two-sided Bernstein gives $P(|\sum_iX_i|>r)\le2\exp\{-r^2/[2(V_++B_+r/3)]\}$. The positive solution of $r^2-2B_+xr/3-2V_+x=0$ is exactly $r_\alpha$, with $x=\log(2/\alpha)$. If $V_+=B_+=0$, every summand is zero and radius zero is exact. On the common error event, every zero of $m_*$ is accepted simultaneously because its perturbation is the same scalar for all $t$. No record-sampling randomness or slope division is invoked.
+\end{proof}
+
+The weighting is classical unequal-probability sampling logic \citep{horvitz1952}. Its role here is a verifiable validation target and variance choice; no priority claim is attached to these basic identities. Bounds $[L,U]$ replace $c_i$ by $|a_i|\max(|U-q_i|,|L-q_i|)$.
+
+For a secondary asymptotic Gaussian set, let $V_S>0$ along the array. Sufficient conditional conditions are
+\[
+ \frac{\sum_i |e_i|^3\{(1-p_i)^3/p_i^2+(1-p_i)\}}{n^3 V_S^{3/2}}\to0,
+ \quad
+ \frac{\sum_i (1-p_i)^3e_i^4/p_i^3}{n^4 V_S^2}\to0.
+\]
+The first is Lyapunov's condition. The second is $\Var_S(\widehat V_S)/V_S^2\to0$, giving relative consistency. Thus $(\widehat m_S-m_*)/\sqrt{\widehat V_S}$ is asymptotically standard normal. Large record counts alone do not ensure either ratio is small. The protocol reports positive labels and variance fallbacks rather than silently treating rare conversions as a Gaussian limit.
+
+The reference changes with the fitted direction and heads; the $q=0$ and fitted-$q$ versions share a reference when those objects are held fixed. In a heterogeneous or selected law, different instruments can define different roots. Comparing root errors across them as if there were one known causal truth would be invalid. Conditional remasking does not evaluate randomness from sampling users, fitting instruments or fitting bridges. Those uncertainties remain governed by the main paper's separate theorems for their applicable observation laws.
+
+\subsubsection{Public-Release Experiment: Complete Implementation and Results}\label{sec:application_protocol}
+The publisher file and the complete row census were audited before fitting. The data file has SHA256 \texttt{2716e1bf0fd157a93b5bf86924d9088419dfbac2022c6cd90030220634f616dc}. Its source is \citet{criteofile}; provenance is recorded in \path{application/download_metadata.json} and \path{application/source_ledger.json}.
+\begin{center}\small\begin{table}[ht]\centering
+\begin{tabular}{lrr}\toprule
+Field or check & Count & Percent of rows\\\midrule
+Assigned & 11,882,655 & 85.000013\\
+Exposed & 428,212 & 3.063122\\
+Visit & 656,929 & 4.699200\\
+Conversion & 40,774 & 0.291668\\
+\midrule
+All records & 13,979,592 & 100\\
+Missing cells & 0 & --\\
+Nonfinite feature entries & 0 & --\\
+Exposed controls & 0 & --\\
+Conversions without visits & 0 & --\\\bottomrule
+\end{tabular}
+\caption{Completed census of the pinned public release. Percentages are marginal descriptive frequencies, not causal effects.}\label{tab:census}
+\end{table}
+\end{center}
+\paragraph{Frozen Implementation and Information Boundaries}
+The original protocol is unchanged. Before fitting any real-data models, an implementation specification fixed details not resolved there: population-standard-deviation calibration, sorted pivoted-QR column selection, intercept handling in ridge fitting, the precise bridge linear systems, and the random-number stream. This is an internally frozen design, not an externally registered protocol. The full release census was known before its design. All source, configuration and fitted-coefficient hashes are recorded.
+
+The fixed permutation divides computational row indices into 100,000 feature-calibration rows, two million instrument-training rows, 500,000 outcome-training rows, 500,000 bridge-training rows and one million evaluation rows. The remaining records are unused. The smaller $M=200,000$ instrument block is nested in the larger block. Row indices do not establish distinct physical users; conditional mask inference does not require independence of the fixed records.
+
+The base dictionary has 69 adjustment and 138 instrument coordinates. The nested dictionary adds four squared continuous terms and six products, giving 79 adjustment and 158 instrument coordinates. Four continuous columns use calibration-only centering/scaling followed by $\tanh$. Eight categorical fields use the frozen 64-bin signed SHA256 mapping. Calibration QR retained every proposed column. With $c=c(W)$, the instrument dictionary is $b=(c,Zc)$. No outcome tunes these dictionaries.
+
+Let $B=\overline{bb^\top}$, $C=\overline{cc^\top}$, $G=\overline{bc^\top}$ and $t=\overline{bD}$ in the applicable outcome-free block. Put $W=B^{-1}G$ and $H=G^\top W$. Require minimum eigenvalues of $B,C,H$ at least $10^{-8}$. The fitted directions are
+\begin{align*}
+ \theta_{\rm soft}&=(B+GC^{-1}G^\top/\lambda)^{-1}t,
+ &\lambda&=.005\sqrt{200000/M},\\
+ \theta_{\rm hard}&=B^{-1}\{t-GH^{-1}W^\top t\},
+ &\theta_{\rm pred}&=B^{-1}t.
+\end{align*}
+Soft directions use both dictionaries; hard and prediction directions use the nested dictionary. The common nested heads at each $M$ use
+\[
+ T=(H+10^{-6}I)^{-1}W^\top,\quad
+ \widehat\beta_D=Tt,\quad
+ \widehat\beta_Y=T\overline{b\{q+S(Y-q)/.02\}}_{\rm bridge}.
+\]
+The outcome regression uses selected-label mean squared loss on $(b,c_{-0},D)$ with ridge $.1$ and an unpenalized intercept, then clips predictions to $[0,1]$. Its fit is common across log budgets and directions. Independent Bernoulli$(.02)$ training masks are shared across the two outcomes. Only selected training labels enter fitting; unselected training outcomes are stored as missing.
+
+All fits are frozen before the auditor accesses full evaluation labels. For each of 1,000 repetitions, a fresh vector of one million uniforms is shared across all methods, outcomes, augmentations, label budgets and selection settings. Each record has probability
+\[
+ p_i=\frac{L}{n}\frac{1+\eta\tanh(x_i)}{n^{-1}\sum_j[1+\eta\tanh(x_j)]},
+ \quad L\in\{1000,10000,100000\},\quad\eta\in\{0,.8\},
+\]
+where $x_i$ is calibration-standardized $f_0$. No probability clipping is used. The estimation accumulator receives selected indices and selected labels only. Independent full-array checks agree with it numerically. Full-label residuals are confined to reference and diagnostic calculations.
+
+\paragraph{Targets, Inference and Monte Carlo Uncertainty}
+For each fixed direction and heads, the auditor calculates
+$I_* = n^{-1}\sum_i a_i(Y_i-h_{Y,i}),\qquad s_* = n^{-1}\sum_i a_i(D_i-h_{D,i}).$
+If $s_*\ne0$, its own reference root is $I_*/s_*$. The learned-$q$ and zero-$q$ versions use identical $a,h_Y,h_D$, so their target is exactly the same. The primary set inverts the finite-sample Bernstein bound proved in Proposition~\ref{prop:mask}. Its width is deterministic conditional on the fits and probability vector. The secondary Gaussian set uses the unbiased mask-variance estimate; a nonpositive estimate returns $\R$ and is counted. There is no randomness in the denominator under this fixed-record target. Bounded mask intervals therefore do not demonstrate strong population causal identification.
+
+Coverage uncertainty is summarized by pointwise Wilson intervals for 1,000 independent remasks. Methods within a remask are dependent; paired comparisons use their replication-level differences. These intervals are not simultaneous across the grid. The raw 192,000 method evaluations and all 192 cell summaries are included. An interval returning $\R$ has infinite width. Where a paired width summary excludes such a replication, its finite-pair count and conditional interpretation are explicit; it is not reported as an unconditional width improvement.
+
+\begin{center}\begin{tabular}{@{}llrrr@{}}\toprule
+$M$ & Direction & Slope & Conversion root & Visit root\\\midrule
+200,000 & Soft base & 0.000785 & 0.02892 & 0.21797 \\
+200,000 & Soft nested & 0.000842 & 0.03078 & 0.22098 \\
+200,000 & Hard SMD & 0.000842 & 0.03022 & 0.21897 \\
+200,000 & Prediction & 0.000685 & 0.16815 & 0.71371 \\
+2,000,000 & Soft base & 0.000774 & 0.02754 & 0.21957 \\
+2,000,000 & Soft nested & 0.000827 & 0.02804 & 0.21929 \\
+2,000,000 & Hard SMD & 0.000827 & 0.02788 & 0.21883 \\
+2,000,000 & Prediction & 0.000782 & 0.13538 & 0.52290 \\
+\bottomrule\end{tabular}
+\end{center}
+The roots vary across directions, particularly for prediction. Their proximity or discrepancy is descriptive and does not establish causal validity. The comparisons use each direction's own root throughout.
+
+\subsection{Growing-System and Joint-Recovery Validation}\label{sec:joint_evidence}
+Document the fitted growing-system and joint-recovery procedures with their retained failures and uncertainty calculations. Retain the chronological study identifiers for reproducibility; compare methods within a frozen study, not across independently generated replications.
+
+\subsubsection{Theorem Conditions and Executed Algorithms}\label{sec:empirical_contract}
+Distinguish an implemented algebraic correction from attainment of its inferential hypotheses. Table~\ref{tab:empirical_contract} identifies the applicable result, actual estimator, and conditions not established by a finite grid. None of the simulation diagnostics supplies a data-dependent certificate for an unobserved population residual.
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.22\linewidth}p{.74\linewidth}@{}}
+\caption{Theorem--implementation correspondence. All references concern the stated scientific model; an invalid causal or shadow restriction lies outside it.}\label{tab:empirical_contract}\\
+\toprule Route and result & Implemented object and remaining conditions\\\midrule
+\endfirsthead
+\toprule Route and result & Implemented object and remaining conditions\\\midrule
+\endhead
+\bottomrule\endfoot
+Growing MAR; Theorems~\ref{gr-thm:bias}, \ref{gr-thm:coverage}
+& Five independent blocks; full fitted-system correction and anchor derivative in Section~\ref{sec:stage6_mar}. Require $N=n\rho_n\to\infty$, $B_n^2/N\to0$, $\sqrt N(\beta_{\tau,K}+R_{0,K}+TR_{1,K})\to0$, and the theorem's conditional variance lower bound. The propensity gate checks a domain restriction, not these uniform rates. Full-covariate comparisons match total information, not every fold assignment.\\[4pt]
+Joint MNAR; Theorems~\ref{mn2-thm:combined}, \ref{mn4-thm:uniformAR}
+& Fit calibration on $W$, $(\widehat a,\widehat g)$ on $J$, paired heads on $H$, and the count-normalized score on $E$. The implemented zero-allowance inversion requires $\sqrt{n_E}|b_{\widehat\eta}|/\sigma_{\widehat\eta}=o_p(1)$, relative moments and count control. Learning bounds additionally require recoverability, source, approximation, empirical-Gram and numerical controls. Conditional variance accuracy does not establish negligible drift; the primary grid exhibits substantial undercoverage.\\[4pt]
+Affine MNAR; Theorem~\ref{m-mn7-thm:regular}, Corollary~\ref{mn7-cor:array}
+& Learn the direction independently on $J$; fit the affine channel on $W$, causal projection on $H$, and moment on $E$. Include all $W,H,E$ derivatives in $\widehat v(t)$. Fixed positive support, ranks, nonzero channel slopes and variance nondegeneracy imply the fixed-model result. Changing label, channel or dimension budgets require the Hessian remainder, Lindeberg and relative-variance conditions in \eqref{mn7-eq:array}. A slope $t$ statistic exceeding four is only the declared stability gate.\\[4pt]
+Selected pooled channel; Theorem~\ref{m-mn8-thm:regular}
+& Select a dictionary and direction on $J$; refit and differentiate on independent $W,H,E$. Require asymptotically correct selected dictionaries, uniformly regular empirical-law maps, and nondegenerate variance; under approximation retain $|B_f|=o_p(\sqrt{v_n})$. BIC selection frequency and prediction error do not certify this target-drift condition. Pooling also changes the direction learner relative to the saturated comparator.\\[4pt]
+Approximation allowance; Theorem~\ref{m-mn8-thm:bias}
+& Use simultaneous channel, selected-mass, response-rate and projection-mass bands, plus the independent-evaluation Hoeffding radius. The error allocations sum to .05; retain $\omega\le4$, $h_0\in\operatorname{span}\zeta$, $|h_0|\le1$, and $\Theta=[-1.5,1.5]$, with exact empirical bridge projection or the certified numerical allowance. Obtain point coverage under shadow exclusion without correct dictionary selection. The executed bound is full-range throughout; no useful precision or simultaneous compatible-set guarantee follows from this branch.\\[4pt]
+Compatible-set projection; Theorems~\ref{mn4-thm:projection}, \ref{mn7-thm:projection}; Proposition~\ref{mn8-prop:adaptive}
+& Project simultaneous observed-law regions using declared physical bounds and outward endpoint certificates. Compare against the independently solved population missing-mass LP. The event is $\mathcal I(P)\subseteq\widehat C$, not only $\tau_0\in\widehat C$. Adaptive stopping preserves the outer set; a refinement cap or small numerical gap does not establish exact contraction. Numerical binomial-band rounding is not a formal end-to-end arithmetic coverage proof.\\[4pt]
+Public-log masking; Proposition~\ref{prop:mask}
+& Condition on released records and fitted functions; remask independently with known probabilities. Bernstein inversion covers the fitted direction's fixed-array zero under its boundedness conditions. Gaussian inversion additionally requires relative moments and variance consistency. Neither a native MNAR recovery mechanism nor a common source-population causal effect is validated by these remasks.\\
+\end{longtable}
+
+\paragraph{Coupled residuals and the inference scale.}
+For the joint MNAR fit, retain $r_K=\|K^*\widehat a\|$,
+$e_H=\|\widehat h_Y-\tau_0\widehat h_D-h_0\|$,
+$r_T=\|\widehat aY-T^*\widehat g\|_1$, and
+$e_W=\|\widehat\omega-\omega^\dagger\|_1$ for an exact calibrator.
+Theorem~\ref{mn2-thm:combined} gives
+$|b_{\widehat\eta}|\le r_Ke_H+e_Wr_T$ under dictionary recoverability;
+retain its alternative $r_W\|g_{\widehat a}^{\circ}-\widehat g\|_\nu$
+and the leakage term outside that dictionary condition.
+For the actual fitted score, require
+$\sqrt{n_E}(r_Ke_H+e_Wr_T)/\sigma_{\widehat\eta}\to_p0$
+as a sufficient drift condition, together with the separate standardized
+moment hypotheses in Table~\ref{tab:empirical_contract}.
+The generator audit computes these population residuals after inversion.
+Its recorded distance to the physical $\omega_0$ uses one exact calibrator;
+nonidentification permits other exact calibrators, so failure to approach
+$\omega_0$ alone is not a consistency failure. Conversely, a small empirical
+critic residual or optimization gap does not bound omitted moments or
+population drift without the learning assumptions.
+
+\paragraph{Retained-record budget diagnostics.}
+Table~\ref{tab:mnar_drift_budget} reaggregates the archived joint-MNAR records; no learner, tuning parameter, seed, or replication is changed. For training sigma-field $\mathcal F_r$, its diagnostics use $b_r=\Psi_{\widehat\eta_r}(\tau_0)$ and $\sigma_r^2=\E[\chi_{\widehat\eta_r,\tau_0}^2\mid\mathcal F_r]$ with the centered influence in \eqref{m-eq:mnar_chi}. Failed fits have no fitted population drift and are excluded only from the conditional diagnostic means, never from coverage. In R21, unconditional coverage decomposes as $969/1000=872/1000+(128/1000)(97/128)$. R06 appears in both budget panels as the same common anchor. Panel A keeps $n_E\rho=2,000$ and therefore does not test an array with diverging evaluation-label information. Panel B increases calibration records and their labels together. Near-unit mean variance ratios do not certify negligible standardized drift or the source, lift, critic, and numerical hypotheses.
+
+% Generated by extract_joint_mnar_diagnostics.py; saved-record reaggregation only.
+\begin{table}[!tbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Joint-MNAR drift and variance diagnostics. Records and mean observed labels are in thousands. Coverage is unconditional (\%) with cellwise 95\% Wilson intervals; fallback is the whole-line fit-failure frequency (\%). RMS standardized drift $\{\overline{(\sqrt{n_E}b/\sigma)^2}\}^{1/2}$ and mean variance ratio $\overline{\widehat\sigma^2/\sigma^2}$ use successful fits only. All values are reaggregated from the original 1,000-replication cells.}
+\label{tab:mnar_drift_budget}
+\begin{tabular}{@{}lrrrcrrr@{}}
+\toprule
+Cell & Records & Labels & Successful & Coverage [95\% CI] & Fallback & RMS drift & Var.\ ratio\\
+\midrule
+\multicolumn{8}{@{}l}{\textit{A. Fixed total expected labels}}\\
+R14 & 40 & 7.998 & 988/1000 & 80.0 [77.4, 82.4] & 1.2 & 1.225 & 1.0007\\
+R06 & 80 & 7.998 & 984/1000 & 79.8 [77.2, 82.2] & 1.6 & 1.271 & 0.9966\\
+R13 & 320 & 8.000 & 985/1000 & 75.4 [72.6, 78.0] & 1.5 & 1.365 & 1.0000\\
+\addlinespace
+\multicolumn{8}{@{}l}{\textit{B. Calibration-training budget}}\\
+R23 & 65 & 6.503 & 982/1000 & 63.7 [60.7, 66.6] & 1.8 & 1.922 & 0.9972\\
+R06 & 80 & 7.998 & 984/1000 & 79.8 [77.2, 82.2] & 1.6 & 1.271 & 0.9966\\
+R24 & 140 & 13.997 & 985/1000 & 81.1 [78.6, 83.4] & 1.5 & 1.074 & 0.9995\\
+\addlinespace
+\multicolumn{8}{@{}l}{\textit{C. Regular and sparse-stratum diagnostics}}\\
+R12 & 320 & 31.997 & 1000/1000 & 82.0 [79.5, 84.3] & 0.0 & 1.041 & 1.0007\\
+R21 & 320 & 32.002 & 128/1000 & 96.9 [95.6, 97.8] & 87.2 & 1.437 & 0.9935\\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{.98\linewidth}\footnotesize
+Panel A holds the expected total labels at 8,000 by changing $\rho$; $n_E\rho=2,000$ throughout. Panel B varies only the weight-training record budget, with $\rho=.1$ and all other blocks fixed at 20,000 rows. R06 is the same archived cell in both panels. Panel C contrasts the one-stratum R12 and eight-stratum R21 diagnostics. These finite grids do not verify an asymptotic learning rate.
+\end{minipage}
+\end{table}
+
+\paragraph{Random-count centering.}
+At a protected limit with correct weights and bridge but wrong recovery,
+the retained finite-law calculation gives
+$c=\E_1[\omega(aY-g)]=-.53625\ne0$,
+$\chi=\psi_{\tau_0}+c(1-S/\rho)$,
+$\E\chi^2=11.1724827034$, and
+$\E\psi_{\tau_0}^2=11.5096254100$.
+This verifies the nonvanishing correction in
+Lemma~\ref{mn3-lem:hajek}; see the retained Stage 3 audit,
+\path{integration/reference_checks/stage3/audit/stage3_verification.json}, field \texttt{normalization\_example}.
+The Stage 6 same-fit uncentered ablation isolates this covariance choice,
+but its R12 coverage equals the centered fit's .820 while training drift
+remains substantial. Correct normalization is an influence-function
+requirement, not an empirically established coverage gain in that cell.
+
+\paragraph{Observed-data construction and replay.}
+Use \texttt{fit\_and\_invert} in
+\path{revision_step6/count_normalized_inference.py} for the Stage 6
+joint/sequential construction; use \texttt{infer} in
+\path{stage7/code/repaired_mnar_feasible.py} for the affine repair,
+and \path{stage8/code/pooled_recovery.py} for pooling.
+The Stage 6 simulator's historical positivity check evaluated covariance
+at the known simulation effect. The current entry point instead uses the
+observable $\operatorname{tr}(\widehat\Sigma)>0$ and finite-entry gate;
+retain candidate-specific quadratic inversion. No truth, physical selection
+weight or generator law enters the new entry point. The full replay covers
+24,000 original datasets and 122,000 method evaluations, with identical
+sets before/after this guard change within each replay. Every historical
+set string, coverage indicator and failure classification also agrees
+exactly. Other numerical fields agree within the recorded tolerance;
+this is a post-confirmatory equivalence check, not new validation data.
+The previous affine replay similarly retained 124,000 sets on its 24,000
+datasets. Preserve the original source, frozen protocols, amendments and
+records; the new guard does not repair the observed training drift.
+
+\paragraph{Implementation gates and reproducibility index.}
+For normalized joint inference, use the actual evaluation counts
+$n_E,M_E$ and $\widehat\rho=M_E/n_E$ in the selected mean and its
+centered covariance. For affine and pooled inference, accumulate the
+three block-centered derivative outer products before summing their
+$1/n_W,1/n_H,1/n_E$ contributions. The executed regular procedures use
+channel-slope $t$ thresholds of four, numerical slope and projection-Gram
+thresholds of $10^{-8}$, and nonzero projected-direction checks.
+These are declared stability rules; they do not certify the normalized
+drift, Taylor remainder, or correct-dictionary event.
+The finite pooled procedure does not require the slope $t$ gate, but
+retains an available fit, simultaneous bands, the exact bridge span, and
+its numerical projection allowance. Its band allocations are
+$(\alpha_q,\alpha_s,\alpha_\rho,\alpha_\nu,\alpha_E)
+=(.01,.005,.005,.01,.02)$.
+
+The source-package index distinguishes these current entry points from
+historical simulator diagnostics. Reaggregation of the saved seven-family
+records checks 3,012 summary fields over 116,000 datasets and 594,000
+method evaluations, including failed fits and finite-pair denominators.
+The final revision leaves the algorithms, seeds, replication records and
+adverse cells unchanged; this check is an aggregation audit, not a new
+simulation or verification of asymptotic hypotheses. Optional randomized
+audits remain in Section~\ref{app:O3}, with their additional acquired-label
+budgets and separate information model.
+
+\subsubsection{Frozen Empirical Validation of the Integrated Construction}\label{sec:stage6_design}
+The MAR protocol was frozen in the preceding edition. The MNAR protocol and two primitive-law repairs were frozen before MNAR confirmatory execution. The repairs replace an invalid Bernoulli probability and center the exclusion-violation term to preserve the declared response rate; they change neither the cell grid nor the seed map. Diagnostic and confirmatory seeds are disjoint. These are internally timestamped specifications, not external registrations.
+
+\paragraph{Estimands, Units, Budgets, and Reporting}
+All controlled experiments sample independent units. For a cell with $R$ independent replications, report
+\[
+ \widehat c=R^{-1}\sum_{r=1}^R\one\{\tau_0\in\widehat C_r\},\qquad
+ \operatorname{MCSE}(\widehat c)=\{\widehat c(1-\widehat c)/R\}^{1/2}.
+\]
+Wilson intervals accompany every binary summary in the Stage 6 machine-readable tables. The later affine and pooled studies use the sample-standard-deviation convention, $\operatorname{MCSE}(\widehat c)=\{\widehat c(1-\widehat c)/(R-1)\}^{1/2}$; retain the convention recorded by each study. At $R$ successes out of $R$, the two-sided 95\% Wilson lower endpoint is $R/(R+z_{.975}^2)<1$, even though the plug-in MCSE is zero. Compute intervals cellwise; totals across different laws are descriptive aggregates, not a common-binomial experiment. For matched methods $j,k$ and a reported outcome $Z$, use
+\[
+ \widehat\Delta_{jk}=R^{-1}\sum_r(Z_{jr}-Z_{kr}),\qquad
+ \operatorname{MCSE}(\widehat\Delta_{jk})=\operatorname{sd}(Z_{jr}-Z_{kr})/\sqrt R.
+\]
+All fit failures retain their replication and return the entire scientific parameter space. With $\widehat f$ the failure fraction, decompose $\widehat c=\widehat f+(1-\widehat f)\widehat c_{\rm success}$ when successful fits exist; report $\widehat c_{\rm success}$ as undefined otherwise. Retain unconditional coverage, failure frequency, success-conditional coverage and every confidence-set geometry separately. Finite-width and root-error summaries condition on finiteness; explicitly labeled unconditional widths retain infinite returns. For paired finite-width reductions, report the number of finite pairs as well as the total paired replications. At zero causal relevance, rejection of another compatible value measures size, not power. A full-line return contributes no informative precision.
+
+\paragraph{MAR: Correction after Fitting a Growing Nuisance System}\label{sec:stage6_mar}
+The five independent blocks have sizes $(M,n,n,n,n)$: instrument-mean anchor, nuisance fitting, dual calibration, derivative regression, and evaluation. Only the last four acquire outcomes. The total record count is $M+4n$; the label count is $\sum_{j=1}^4\sum_{i=1}^n S_{ij}$. The frozen 42-cell grid contains 1,000 replications per cell. The target is $\tau_0=1.5$; the generator and correctness regimes are those of Section~\ref{gr-sec:construct}.
+
+Let $\phi_t$ denote the fitted uncorrected moment, $g$ the entire fitted-system equation vector, $\widehat w_t$ its regularized dual, and $\widehat\chi$ the independently fitted anchor. The correction comparison is
+\begin{align*}
+ \psi_t^{\rm raw}&=\phi_t,&
+ \psi_t^{\rm dual}&=\phi_t-\widehat w_t^\top g,\\
+ \psi_t^{\rm direct}&=\psi_t^{\rm dual}
+    +\widehat\lambda_t^{\rm direct}(X)(Z-\widehat\chi(X)),&
+ \psi_t^{\rm full}&=\psi_t^{\rm dual}
+    +\widehat\lambda_t^{\rm full}(X)(Z-\widehat\chi(X)),
+\end{align*}
+where the derivative targets are $\partial_\chi\phi_t$ and
+$\partial_\chi\phi_t-\widehat w_t^\top\partial_\chi g$, respectively.
+The full-covariate comparator pools all three auxiliary labeled blocks for its outcome, observation, and augmented-center regressions; its instrument and treatment regressions additionally use the $M$ outcome-free records. It has the same total information budget. A supplied-true-anchor pipeline is an infeasible diagnostic. Every method inverts its own undivided moment with the covariance of its actually evaluated score pair.
+
+The primary grid crosses three nuisance regimes, $n\in\{10^4,4\times10^4\}$, and zero, two local, and fixed relevance levels. Additional cells vary $M$, dictionary dimension, and record count at fixed label scale. All feature maps, penalties, the global relative-propensity gate $(.1,1.2)$, derivative-cell rules, and seeds remain those in \path{next_study/protocol.json} and \path{next_study/cells.csv}. An implementation adapter is algebraically checked against the archived equations and profile derivatives. No clipping or retuning rescues a failed domain gate.
+
+\paragraph{MNAR: Identified Causal Target with Unidentified Selection}\label{sec:stage6_mnar}
+Let $U,Z,Q,C,D\in\{-1,1\}$, with $P(U=1)=1/2$. Conditional on $U$, $(Z,Q,C)$ are independent and have reliabilities $(.3,.7,.6)$:
+$P(W=w\mid U=u)=\tfrac12(1+r_Wuw),\qquad (r_Z,r_Q,r_C)=(.3,.7,.6).$
+Set $A=(Z,Q)$, $V=(Z,Q,C,D)$ and
+\begin{align*}
+ E[D\mid U,Z,Q]&=.3U+\kappa\{.8Z+.2(ZQ-.21)\},\\
+ P(Y=0\mid D,U)&=.2,\qquad
+ P(Y=\pm1\mid D,U)=\tfrac12\{.8\pm(.4D+.2U)\},\\
+ P(H=1\mid Y,V)&=\tfrac12+\gamma(1+.2ZQ)Y,\\
+ P(S=1\mid Y,V,H)&=\rho\{1+\eta Y+.1D+\delta(2H-1-m_H)\},
+ \qquad m_H=E[2H-1].
+\end{align*}
+The generator alone uses $m_H$. These probabilities are valid throughout the declared grid and $P(S=1)=\rho$. The main law has $(\eta,\delta)=(.5,0)$; $\eta=0$ is an MAR control, while $\delta=.15$ violates the shadow exclusion. With $h_0(C)=C/3$,
+$E[Y-.4D-h_0(C)\mid A]=0,\qquad E[Z-(3/7)Q\mid C]=0.$
+Thus $\tau_0=.4$ is the constant-effect bridge target. A structural witness is $Y(d)=.4d+\varepsilon$, $\varepsilon=Y-.4D$; the bridge, rather than treatment exogeneity, provides the restriction. The selected law has three outcome categories and two measurement categories per $V$ cell: the calibration matrix has a 16-dimensional kernel. For $\gamma>0$, the affine measurement relation recovers conditional outcome means even though selection weights are not unique. A verified alternative positive calibration solution leaves the required outcome functionals unchanged. For $\kappa>0$, a causally centered recovered direction has nonzero relevance.
+
+Four independent observed-data blocks train calibration weights, the joint direction/recovery pair, the paired heads, and evaluation. Their sizes are $(N_W,N,N,N)$; actual labels are counted in each. A declared independent uniform stratum index increases dictionary size by separate conditional fitting. The feature maps within a stratum are
+$\phi=(1,Z,Q,ZQ)^\top,\quad \zeta=(1,C)^\top,\quad \eta_H=(\phi^\top,H\phi^\top)^\top,$
+with normalized indicator bases $\xi=\sqrt{48}\,e_{V,Y}$,
+$u=\sqrt{32}\,e_{V,H}$, and $\chi=\sqrt{48}\,e_{V,Y}$ for weights and critics. Known alphabets contain no unknown probabilities or effect values. Counts are drawn from the exact observable multinomial distribution and are sufficient for these empirical matrices. Missing outcomes and latent $U$ never enter feasible fits.
+
+The calibrated weight fit uses $0\le\omega\le4$ and objective-gap tolerance $10^{-6}$. All three penalties equal $.02\sqrt{2000/M_J}$, with the realized joint-block label count $M_J$ in the relevant stratum. The joint and sequential comparators share weights, paired heads, dictionaries, and records. Writing their observed matrices as $K_c,T_c,M_Y$ and relevance vector $d$, the only direction-learning difference is
+\begin{align*}
+ (\widehat\alpha,\widehat\beta)_{\rm joint}
+ &=\argmin_{\alpha,\beta}\{
+ \|K_c\alpha\|^2+\|T_c\beta-M_Y\alpha\|^2
+ +\lambda(\|\alpha-d\|^2+\|\beta\|^2)\},\\
+ \widehat\alpha_{\rm seq}
+ &=(K_c^\top K_c+\lambda I)^{-1}\lambda d,\qquad
+ \widehat\beta_{\rm seq}=(T_c^\top T_c+\lambda I)^{-1}T_c^\top M_Y\widehat\alpha_{\rm seq}.
+\end{align*}
+This is an explicit matched sequential comparator, not a reproduction of every estimator in \citet{limiao2023,li2ssi2024}. A standard MAR augmentation is a misspecification diagnostic under MNAR. Supplied physical marginal weights are an oracle diagnostic; in the exclusion-violation cell they do not restore the violated shadow relation. A same-fit variance ablation omits response-count centering. A compressed-channel fit replaces $H$ by $B$, where $P(B=H\mid H)=(1+r)/2$; the primary learner retains raw $H$.
+
+Evaluation uses
+\[
+ \widehat L=\Pn(\widehat g-\widehat a\widehat h_Y)
+   +\frac{\sum_i S_i\widehat\omega_i(\widehat a_iY_i-\widehat g_i)}{\sum_i S_i},
+ \qquad \widehat J=\Pn\{\widehat a(D-\widehat h_D)\},
+\]
+and the count-centered covariance of Theorem~\ref{mn3-thm:variance}. Quadratic inversion retains every connected component. Generator-side auditing, performed only after fitting, computes exact population score drift, conditional evaluation variance, causal leakage, bridge error, recovery residual, and distance from physical weights. The last quantity need not vanish when calibration is nonunique. Empirical coverage is not deduced from orthogonality when normalized drift is non-negligible.
+
+The 24 cells vary $(N,\kappa,\gamma,\rho,N_W,r)$, nuisance dimension, an MAR control, and a declared exclusion violation. Each uses 1,000 replications. Five methods run throughout; two compression cells add a sixth method. Thus the rich-law study contains 24,000 datasets and 122,000 method evaluations. This finite-dictionary study tests the stated learning and inference mechanism; it is not a neural-encoder or log-processing scalability benchmark.
+
+\paragraph{Weak Recovery and Confidence Containment of Compatible Values}\label{sec:stage6_projection}
+The projection study uses the subexperiment in Section~\ref{mn4-sec:information}:
+\begin{align*}
+ P(A=a,D=d)&=\tfrac14(1+\kappa ad),\\
+ P_\tau(Y=-1,0,1\mid A=a,D=d)
+   &=\bigl(\tfrac13-\tfrac12\tau\kappa a,\tfrac13,
+                    \tfrac13+\tfrac12\tau\kappa a\bigr),\\
+ P(S=1\mid Y,A,D)&=\rho/\{3P_\tau(Y\mid A,D)\},\\
+ P(H=1\mid Y,A,D)&=\tfrac12+\gamma(Y-\tau\kappa A).
+\end{align*}
+Here $\tau_0=.8$, $\Theta=[-1.5,1.5]$, $\rho\le\omega\le2$, and the constant bridge satisfies $|h|\le1$. The 15 cells cross record budget, causal strength, and recovery strength, with zero-strength and fixed-label-budget checks; each has 500 replications. Positive $\gamma$ and $\kappa$ point-identify the target in this subexperiment. Zero recovery or causal strength leaves $\Theta$ compatible.
+
+An independent population linear program uses missing full-law masses
+$x_{vy}=P(V=v,Y=y,S=0)$, not weights:
+\begin{align*}
+ \sum_y x_{vy}P(H=b\mid v,y,S=1)&=P(V=v,H=b,S=0),\\
+ 0\le x_{vy}&\le(2-\rho)P_1(V=v,Y=y),\\
+ \sum_{v:A=a}\sum_y y\{P(V=v,Y=y,S=1)+x_{vy}\}
+   &=tE[D\one\{A=a\}]\\
+   &\quad+hP(A=a).
+\end{align*}
+Minimizing and maximizing $t$ gives the reference compatible-value interval. The result agrees with the distinct population weight-projection calculation to $10^{-7}$ in every cell.
+
+Three sample procedures use the same counts: simultaneous Clopper--Pearson primitive bands, coefficientwise Hoeffding bounds, and zero-radius plug-in projection as a diagnostic. Both confidence procedures propagate uncertainty through all coefficient matrices and the physical lower-weight bound. Sign-branch linear programs use outward dual bounds and certified infeasibility; uncertified solver outcomes retain the outer fallback. Report
+\[
+ \one\{\tau_0\in\widehat C\},\qquad
+ \one\{\mathcal I(P)\subseteq\widehat C\},\qquad
+ \operatorname{diam}(\widehat C),\qquad
+ \one\{\widehat C=\Theta\}
+\]
+separately. Point coverage does not imply containment, and full-space containment does not establish useful precision. The complete experiment has 7,500 datasets and 22,500 method evaluations. Generic weak-shadow linear programming is established work \citep{chenweak2026}; the experiment concerns the declared causal-bridge and physical-selection projection.
+
+\subsection{Affine-Recovery and Pooled-Channel Validation}\label{sec:recovery_evidence}
+Report the completed affine and pooled recovery studies under their declared observation and fitting designs.
+
+\subsubsection{Affine-Recovery Protocol and Complete Results}\label{sec:stage7_supp}
+The new protocol keeps the Stage-6 rich-law and projection generators,
+including their scientific violations and nonidentification cells. There
+are 1,000 replications in each rich-law cell and 200 in each projection
+cell. The record, label, and stratum budgets are unchanged. Independent
+streams use entropy 202610061833 and
+\texttt{SeedSequence([entropy,study,cell,replication,block])}, with study
+indices 7 and 8. Diagnostic entropy is 202610061832. A pre-confirmatory
+implementation freeze records source hashes and 87 passed numerical
+checks. Diagnostics used 120 rich datasets and 30 projection datasets;
+they are separate from the 27,000 confirmatory datasets. The protocol
+was internally timestamped, not externally registered.
+
+The repaired method conditions on the joint direction fitted on $J$.
+It fits the unknown affine channel separately in each observed $V$ cell
+and stratum on $W$, the causal matrix on $H$, and its moment on $E$.
+Conditional cell probabilities are obtained from the global block counts;
+analytic derivatives retain the stratum normalization. The direction is
+scaled to Euclidean norm one before projection. Fixed gates are minimum
+causal Gram eigenvalue $10^{-8}$, projected direction norm $10^{-8}$,
+nonzero recovery slope $10^{-8}$, and minimum absolute slope divided by
+its selected-OLS sandwich standard error at least four. The direction
+learner retains its original recovery-critic Gram gate. Every failed
+fit returns $\R$; no failed replication is discarded.
+
+The full-variance and evaluation-only repaired methods use exactly the
+same point estimate and gates. The latter is an ablation, not a valid
+inferential recommendation. Both are repeated using the compressed
+channel in R15/R16, retaining the raw-channel primary methods.
+The affine repair is not applicable under arbitrary shadow violations;
+R19 is a stress test outside its scientific assumptions.
+
+\subsubsection{Pooled-Channel Validation and Complete Results}\label{mn8-sec:empirical}
+The protocol, source freeze and seeds are in \path{stage8/protocols}.
+Confirmatory entropy is $202610062002$; generator keys are
+$(\text{entropy},81\text{ or }82,\text{cell},\text{replication},\text{block})$.
+Every earlier adverse cell and compressed-channel comparison is retained.
+There are 14,000 recovery datasets, 1,500 projection datasets, and 64,500
+method evaluations. The 84 recovery and 30 projection diagnostic datasets
+have disjoint entropy and are excluded from these counts.
+
+The dictionary candidates are $1$, $(1,ZQ)$, $(1,Z,Q,ZQ)$, the saturated
+$V$ dictionary, and (when needed) its stratum-specific version. Selected
+least-squares BIC is $m\log(\mathrm{RSS}/m)+2d\log m$, fitted only on $J$.
+Slopes/intercepts are refitted on $W$. The final projection uses $H$ and
+the full moment covariance includes $W,H,E$. The regular slope gate is
+four, unchanged from Stage~7. It is not a finite-sample guarantee.
+The finite-bound procedure uses $W=4$, $H_0=1$, $\Theta=[-1.5,1.5]$ and
+error budgets $(.01,.005,.005,.01,.02)$ for channel, selected masses,
+response rate, covariate masses and evaluation. It does not use the
+regular slope-strength gate, but undefined fits return $\Theta$.
+
+\paragraph{New Stresses and Retained Adverse Laws}
+All original full laws are unchanged. For R25--R28 the marginal law of
+$(U,V,Y)$ and the outcome-dependent response law follow the retained
+generator, with the specified channel replacements:
+\begin{align*}
+ \text{R25:}\quad q(y,v)&=.5+.10C+.06D+.2(1+.2ZQ)y,\\
+ \text{R26:}\quad q(y,v)&=.5+.2(1+.2ZQ)y+.12Z(y^2-.8),\\
+ \text{R27:}\quad q_k(y,v)&=.5+.06(-1)^k
+                  +.2(1+.2ZQ)(.5+k/3)y,\quad k=0,1,2,3,\\
+ \text{R28:}\quad q(y,v)&=q_{\rm R25}(y,v).
+\end{align*}
+R25--R27 use 80,000 rows per block, $\rho=.1$; R27 has four strata and
+$\kappa_k=.05+.10k$. R28 uses 20,000 rows in $J,H,E$, 5,000 in $W$ and
+$\rho=.025$. Other new-cell relevance parameters are $.3$ and the target
+is $.4$. All four channels are valid Bernoulli probabilities; their
+selected laws satisfy shadow exclusion and the physical bound.
+R27's relevance heterogeneity was added before confirmation to prevent
+accidental cancellation of pooled-channel errors; the original diagnostic
+records and the amendment are preserved. The frozen population checks
+use the amended law. R19 retains its deliberate shadow violation and
+supports no asserted coverage guarantee.
+
+\subsection{Additional Cited Experimental Displays}
+\begin{table}[!ht]
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrrrrr}\toprule
+Design & $M/n$ & Task & Hard & Linear & Half & Prediction & IPW & DML cue\\\midrule
+IV & 1 & 23.8 & 24.2 & 1.4 & 11.9 & 5.7 & 5.8 & 8.8\\
+IV & 10 & 52.0 & 51.8 & 5.6 & 31.1 & 5.5 & 12.0 & 9.1\\
+Proxy & 1 & 4.2 & 4.2 & 0.2 & 1.7 & 2.4 & 1.0 & --\\
+Proxy & 10 & 30.1 & 31.4 & 2.9 & 17.1 & 4.7 & 8.1 & --\\
+\bottomrule\end{tabular}
+
+\caption{False-candidate rejection at $\tau_0+1$ (percent), with 500 expected labels and $\delta=3$. Hard SMD equals matched rich-series DML in the ordinary-IV design. Section~\ref{sec:nonlinear_full} specifies the protocol; Section~\ref{app:O1}, including Tables~\ref{tab:nonlinear_all} and~\ref{tab:nonlinear_ablations}, reports the complete results and paired comparisons.}
+\label{tab:nonlinear_rejection}
+\end{table}
+
+

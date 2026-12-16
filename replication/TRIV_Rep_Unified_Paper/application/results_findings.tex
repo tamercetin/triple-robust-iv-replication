@@ -1,0 +1,34 @@
+\paragraph{Completed run.}
+All eight direction fits passed the frozen Gram gates; the smallest recorded instrument-Gram eigenvalue was $7.91\times10^{-6}$, above the $10^{-8}$ threshold. We completed 192 cells with 1,000 matched remasks each, totaling 192,000 method evaluations. No fit was replaced, retuned or omitted. Outcome and bridge training used 10,008 and 9,936 observed labels, respectively. These contained only 24 and 25 conversions, compared with 448 and 461 visits.
+
+\paragraph{Finite-sample protection and its precision cost.}
+The nominal 95\% Bernstein sets covered their own fixed references in all 1,000 repetitions in every cell. Each cell's pointwise 95\% Wilson interval is approximately $[99.62,100]\%$; this observation does not establish population coverage equal to one. The finite-sample theorem gives coverage at least 95\% under the declared masking design. All 192,000 Bernstein sets were bounded intervals because every fixed-reference slope was nonzero. They were often wide: for the nested soft direction at $M=2,000,000$, the conversion width was 8.035 with 1,000 uniform labels and 16.735 with selective labels. At 100,000 labels these widths fell to .576 and .945. These are widths for finite-release moment roots, not probability-effect intervals; they are not truncated to $[-1,1]$.
+
+\paragraph{Gaussian calibration can fail despite many logged records.}
+Gaussian coverage ranged from 55.5\% to 96.4\% across the complete grid. The lowest value was the prediction direction with $M=200,000$, learned $q$, conversion, $\eta=.8$ and 1,000 expected labels; its pointwise Wilson interval was $[52.4,58.6]\%$. This is a substantial calibration failure. It is consistent with non-negligible relative-moment diagnostics, not evidence against the conditional Bernstein guarantee.
+
+\begin{center}\small\input{application/table_ranges}\end{center}
+\noindent In the table, coverage ranges run over both training budgets, all directions and both selection settings. $G_q$ uses learned augmentation; $G_0$ sets $q=0$. Positive counts and zero-positive rates vary only with outcome and masking setting.
+
+At 1,000 expected labels, conversions averaged 2.740 positives under uniform masking and 1.654 under selective masking. No conversion was observed in 6.1\% and 17.9\% of those replications. The zero-$q$ variance estimate then vanished, producing the prescribed whole-line fallback. There were 1,920 such method evaluations, all retained: eight fitted directions multiply the same 61 and 179 zero-positive masks. These are 240 distinct masks, not 1,920 independent events. The remaining 190,080 Gaussian sets were intervals; no other geometries occurred. Learned $q$ produced no zero-variance fallback, but a positive variance estimate alone did not ensure reliable Gaussian calibration.
+
+The nested soft direction illustrates why nominal label counts are insufficient. For conversion with 10,000 uniform labels and $M=2,000,000$, learned-$q$ Gaussian coverage was 84.2\%; at 100,000 labels it was 94.4\%. Under selective masking the corresponding values were 84.0\% and 91.8\%. Its conversion Lyapunov ratios at 1,000 labels were 2.12 and 3.71, and the relative variances of the variance estimator were 5.64 and 18.18. At 100,000 labels the respective pairs fell to .184/.353 and .051/.177. These are finite-array diagnostics, not universal thresholds guaranteeing a particular approximation error. Coverage need not improve monotonically at the smallest budgets.
+
+\paragraph{Paired augmentation comparisons.}
+Holding the learned direction and bridge heads fixed makes the $q$ versus zero-$q$ comparison target-preserving. For visits with the nested soft direction and $M=2,000,000$, learned augmentation reduced mean Gaussian width by 13.6--17.9\% across the six masking settings, with all pairs finite. Its exact conditional variance at 100,000 uniform labels was $1.137\times10^{-9}$ versus $1.667\times10^{-9}$ for zero augmentation, a 31.8\% reduction. This improvement does not establish universally reliable coverage: at 1,000 uniform labels, coverage rose from 87.3\% to 89.4\%, a paired difference of 2.1 percentage points with Monte Carlo standard error .67 points. At 100,000 uniform labels it was 95.2\% versus 94.6\%, a difference of .6 points with standard error .55 points.
+
+Conversion gains were much smaller. At 100,000 uniform labels, mean Gaussian width decreased by 2.8\% and the exact variance by 5.6\%. At 1,000 selective labels, zero augmentation has whole-line fallbacks, so its unconditional mean width is infinite; a finite-pair width comparison is explicitly conditional and cannot be advertised as an unconditional efficiency gain. The complete paired file reports the finite-pair counts, width contrasts and coverage standard errors for every setting.
+
+\begin{center}\small\input{application/table_focus}\end{center}
+\noindent Compact display of the nested soft direction at $M=2,000,000$. Coverage is in percent. $B$ and $G$ denote Bernstein and Gaussian interval widths; the latter are medians. Bernstein coverage is 100\% in all displayed cells. This display choice does not replace the complete all-method tables or imply that directions share a causal target.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=.90\linewidth]{application/coverage.pdf}
+\caption{Conditional Gaussian coverage for the nested soft direction at the larger log-training budget. The complete table retains all directions and settings.}
+\end{figure}
+
+\paragraph{Computation and interpretation.}
+On the recorded single-threaded environment, verified data preparation took 25.25 seconds, calibration/fitting/evaluation-prediction generation 19.74 seconds, and the complete remasking/reference-diagnostic run 143.62 seconds. Peak resident memory across these separate processes was 1,995.86 MiB. These are one-run, machine-specific measurements, including actual rows and file access; they are not a production throughput guarantee. Selected-label sparse accumulation agreed with full-array inference checks to at most $2.0\times10^{-16}$ in the real-data checks.
+
+The experiment demonstrates executable log-scale learning and the distinction between valid finite-sample protection and useful interval width. It also exposes a concrete failure of unqualified Gaussian inference for rare, unevenly weighted positive outcomes. The public-release evidence complements the earlier controlled proxy/weak-instrument experiments. It does not turn the released advertising records into a certified population causal design or support a universal ordering of the learned directions.

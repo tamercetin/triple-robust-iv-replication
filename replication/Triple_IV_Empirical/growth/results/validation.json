@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "distinct_configurations": 11,
+  "generated_datasets": 11000,
+  "estimator_evaluations": 22000,
+  "replications_per_configuration": 1000,
+  "maximum_bias_identity_error": 3.113269597633181e-17,
+  "maximum_alternative_identity_error": 6.0715321659188256e-18,
+  "failures": 26,
+  "all_failed_sets_retained": true,
+  "paired_observations_verified": true,
+  "shared_baseline": "B0 occurs once; figures may display it in both allocation panels."
+}

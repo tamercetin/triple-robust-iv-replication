@@ -1,0 +1,16 @@
+n,rho,kappa,gamma,tau,panel,replications,cell_id
+20000,0.1,0.04,0.0,0.8,projection,500,P01
+20000,0.1,0.04,0.04,0.8,projection,500,P02
+20000,0.1,0.04,0.125,0.8,projection,500,P03
+20000,0.1,0.2,0.0,0.8,projection,500,P04
+20000,0.1,0.2,0.04,0.8,projection,500,P05
+20000,0.1,0.2,0.125,0.8,projection,500,P06
+80000,0.1,0.04,0.0,0.8,projection,500,P07
+80000,0.1,0.04,0.04,0.8,projection,500,P08
+80000,0.1,0.04,0.125,0.8,projection,500,P09
+80000,0.1,0.2,0.0,0.8,projection,500,P10
+80000,0.1,0.2,0.04,0.8,projection,500,P11
+80000,0.1,0.2,0.125,0.8,projection,500,P12
+80000,0.1,0.0,0.125,0.8,zero_causal_strength,500,P13
+80000,0.025,0.2,0.125,0.8,fixed_expected_labels,500,P14
+320000,0.1,0.2,0.125,0.8,larger_sample,500,P15

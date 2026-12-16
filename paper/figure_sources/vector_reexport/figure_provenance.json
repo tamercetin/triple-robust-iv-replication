@@ -1,0 +1,465 @@
+{
+  "font_points_minimum": 9.6,
+  "canvas_width_inches": 6,
+  "inclusion_width_fraction": 0.96,
+  "minimum_final_font_points": 9.216,
+  "no_simulation_or_estimation": true,
+  "figures": {
+    "mar_instrument_alignment": {
+      "title": "Instrument alignment under fixed observed-outcome budgets",
+      "source": "nonlinear_summary.csv and nonlinear_population_ceilings.json",
+      "records": [
+        {
+          "design": "iv",
+          "labels": 100,
+          "M": 5000,
+          "dimension": 33,
+          "mean_alignment": 0.051432981072305,
+          "alignment_mcse": 0.0002821313965328
+        },
+        {
+          "design": "iv",
+          "labels": 100,
+          "M": 5000,
+          "dimension": 65,
+          "mean_alignment": 0.4546339136645452,
+          "alignment_mcse": 0.0005898733549881
+        },
+        {
+          "design": "iv",
+          "labels": 100,
+          "M": 5000,
+          "dimension": 97,
+          "mean_alignment": 0.8688792453989435,
+          "alignment_mcse": 0.0006935855464327
+        },
+        {
+          "design": "iv",
+          "labels": 100,
+          "M": 50000,
+          "dimension": 33,
+          "mean_alignment": 0.0747040791604811,
+          "alignment_mcse": 4.55956547739354e-05
+        },
+        {
+          "design": "iv",
+          "labels": 100,
+          "M": 50000,
+          "dimension": 65,
+          "mean_alignment": 0.5294873730613399,
+          "alignment_mcse": 7.079989226350539e-05
+        },
+        {
+          "design": "iv",
+          "labels": 100,
+          "M": 50000,
+          "dimension": 97,
+          "mean_alignment": 0.9853474035072092,
+          "alignment_mcse": 8.156457856253797e-05
+        },
+        {
+          "design": "iv",
+          "labels": 500,
+          "M": 5000,
+          "dimension": 33,
+          "mean_alignment": 0.0235166277536898,
+          "alignment_mcse": 0.0004045323370718
+        },
+        {
+          "design": "iv",
+          "labels": 500,
+          "M": 5000,
+          "dimension": 65,
+          "mean_alignment": 0.2860165957940331,
+          "alignment_mcse": 0.0015168533553786
+        },
+        {
+          "design": "iv",
+          "labels": 500,
+          "M": 5000,
+          "dimension": 97,
+          "mean_alignment": 0.5788896010092308,
+          "alignment_mcse": 0.0020522780236726
+        },
+        {
+          "design": "iv",
+          "labels": 500,
+          "M": 50000,
+          "dimension": 33,
+          "mean_alignment": 0.0630293003966267,
+          "alignment_mcse": 0.0001712513450306
+        },
+        {
+          "design": "iv",
+          "labels": 500,
+          "M": 50000,
+          "dimension": 65,
+          "mean_alignment": 0.4962240990143231,
+          "alignment_mcse": 0.0003041745991871
+        },
+        {
+          "design": "iv",
+          "labels": 500,
+          "M": 50000,
+          "dimension": 97,
+          "mean_alignment": 0.9336491382857028,
+          "alignment_mcse": 0.0003707524057902
+        },
+        {
+          "design": "proxy",
+          "labels": 100,
+          "M": 5000,
+          "dimension": 33,
+          "mean_alignment": 0.0372853283654968,
+          "alignment_mcse": 0.0003085382840812
+        },
+        {
+          "design": "proxy",
+          "labels": 100,
+          "M": 5000,
+          "dimension": 65,
+          "mean_alignment": 0.3745921865009715,
+          "alignment_mcse": 0.0009228514662956
+        },
+        {
+          "design": "proxy",
+          "labels": 100,
+          "M": 5000,
+          "dimension": 97,
+          "mean_alignment": 0.6845913113964898,
+          "alignment_mcse": 0.0013374985260949
+        },
+        {
+          "design": "proxy",
+          "labels": 100,
+          "M": 50000,
+          "dimension": 33,
+          "mean_alignment": 0.0651002617213862,
+          "alignment_mcse": 5.872381317415569e-05
+        },
+        {
+          "design": "proxy",
+          "labels": 100,
+          "M": 50000,
+          "dimension": 65,
+          "mean_alignment": 0.5137507320256909,
+          "alignment_mcse": 0.0001275199215074
+        },
+        {
+          "design": "proxy",
+          "labels": 100,
+          "M": 50000,
+          "dimension": 97,
+          "mean_alignment": 0.9550560685108658,
+          "alignment_mcse": 0.0002133603982194
+        },
+        {
+          "design": "proxy",
+          "labels": 500,
+          "M": 5000,
+          "dimension": 33,
+          "mean_alignment": 0.0154613678558707,
+          "alignment_mcse": 0.000343061961413
+        },
+        {
+          "design": "proxy",
+          "labels": 500,
+          "M": 5000,
+          "dimension": 65,
+          "mean_alignment": 0.1903836110131501,
+          "alignment_mcse": 0.0016584670296663
+        },
+        {
+          "design": "proxy",
+          "labels": 500,
+          "M": 5000,
+          "dimension": 97,
+          "mean_alignment": 0.3461415068953084,
+          "alignment_mcse": 0.0023275247860321
+        },
+        {
+          "design": "proxy",
+          "labels": 500,
+          "M": 50000,
+          "dimension": 33,
+          "mean_alignment": 0.0502547814935719,
+          "alignment_mcse": 0.0002189192206884
+        },
+        {
+          "design": "proxy",
+          "labels": 500,
+          "M": 50000,
+          "dimension": 65,
+          "mean_alignment": 0.4552851239742349,
+          "alignment_mcse": 0.0005497895985124
+        },
+        {
+          "design": "proxy",
+          "labels": 500,
+          "M": 50000,
+          "dimension": 97,
+          "mean_alignment": 0.8450845434873918,
+          "alignment_mcse": 0.0007892038947341
+        }
+      ],
+      "population_ceilings": {
+        "iv": {
+          "posterior_latent_variance": 1.0000000000000002,
+          "linear_ceiling": 0.07856145251396647,
+          "half_ceiling": 0.5392807262569833,
+          "full_ceiling": 1.0
+        },
+        "proxy": {
+          "posterior_latent_variance": 0.5351562499999999,
+          "linear_ceiling": 0.0707508194012174,
+          "half_ceiling": 0.5353754097006087,
+          "full_ceiling": 1.0
+        }
+      },
+      "error_bars": "Mean +/- 1.96 archived Monte Carlo standard errors",
+      "source_filters": "design in {iv,proxy}, labels in {100,500}, J=16, M in {5000,50000}, strength=3, selection=.6, proxy_reliability=.6",
+      "all_original_panels_and_series_retained": true
+    },
+    "public_release_conditional_coverage": {
+      "title": "Conditional public-release Gaussian coverage",
+      "source": "application_summary.csv",
+      "records": [
+        {
+          "outcome": "conversion",
+          "eta": 0.0,
+          "augmentation": "learned",
+          "expected_labels": 1000,
+          "gaussian_coverage": 0.947,
+          "gaussian_wilson_low": 0.9313253831625082,
+          "gaussian_wilson_high": 0.9592534947514054
+        },
+        {
+          "outcome": "conversion",
+          "eta": 0.0,
+          "augmentation": "learned",
+          "expected_labels": 10000,
+          "gaussian_coverage": 0.842,
+          "gaussian_wilson_low": 0.8180901541085861,
+          "gaussian_wilson_high": 0.8632923430872941
+        },
+        {
+          "outcome": "conversion",
+          "eta": 0.0,
+          "augmentation": "learned",
+          "expected_labels": 100000,
+          "gaussian_coverage": 0.944,
+          "gaussian_wilson_low": 0.927976651850269,
+          "gaussian_wilson_high": 0.956625186614558
+        },
+        {
+          "outcome": "conversion",
+          "eta": 0.0,
+          "augmentation": "zero",
+          "expected_labels": 1000,
+          "gaussian_coverage": 0.96,
+          "gaussian_wilson_low": 0.945990355878742,
+          "gaussian_wilson_high": 0.9704890263145473
+        },
+        {
+          "outcome": "conversion",
+          "eta": 0.0,
+          "augmentation": "zero",
+          "expected_labels": 10000,
+          "gaussian_coverage": 0.837,
+          "gaussian_wilson_low": 0.8128247624397997,
+          "gaussian_wilson_high": 0.858596002340936
+        },
+        {
+          "outcome": "conversion",
+          "eta": 0.0,
+          "augmentation": "zero",
+          "expected_labels": 100000,
+          "gaussian_coverage": 0.94,
+          "gaussian_wilson_low": 0.9235289252086434,
+          "gaussian_wilson_high": 0.953103527324068
+        },
+        {
+          "outcome": "conversion",
+          "eta": 0.8,
+          "augmentation": "learned",
+          "expected_labels": 1000,
+          "gaussian_coverage": 0.901,
+          "gaussian_wilson_low": 0.8809263810632503,
+          "gaussian_wilson_high": 0.9180045586313348
+        },
+        {
+          "outcome": "conversion",
+          "eta": 0.8,
+          "augmentation": "learned",
+          "expected_labels": 10000,
+          "gaussian_coverage": 0.84,
+          "gaussian_wilson_low": 0.8159830663133126,
+          "gaussian_wilson_high": 0.8614147379165099
+        },
+        {
+          "outcome": "conversion",
+          "eta": 0.8,
+          "augmentation": "learned",
+          "expected_labels": 100000,
+          "gaussian_coverage": 0.918,
+          "gaussian_wilson_low": 0.8993527833262955,
+          "gaussian_wilson_high": 0.9334480465797804
+        },
+        {
+          "outcome": "conversion",
+          "eta": 0.8,
+          "augmentation": "zero",
+          "expected_labels": 1000,
+          "gaussian_coverage": 0.921,
+          "gaussian_wilson_low": 0.9026250851159918,
+          "gaussian_wilson_high": 0.9361527842391708
+        },
+        {
+          "outcome": "conversion",
+          "eta": 0.8,
+          "augmentation": "zero",
+          "expected_labels": 10000,
+          "gaussian_coverage": 0.846,
+          "gaussian_wilson_low": 0.8223081403024968,
+          "gaussian_wilson_high": 0.8670437428254991
+        },
+        {
+          "outcome": "conversion",
+          "eta": 0.8,
+          "augmentation": "zero",
+          "expected_labels": 100000,
+          "gaussian_coverage": 0.916,
+          "gaussian_wilson_low": 0.8971749506177824,
+          "gaussian_wilson_high": 0.9316411863222358
+        },
+        {
+          "outcome": "visit",
+          "eta": 0.0,
+          "augmentation": "learned",
+          "expected_labels": 1000,
+          "gaussian_coverage": 0.894,
+          "gaussian_wilson_low": 0.8733895811764342,
+          "gaussian_wilson_high": 0.9115949331369484
+        },
+        {
+          "outcome": "visit",
+          "eta": 0.0,
+          "augmentation": "learned",
+          "expected_labels": 10000,
+          "gaussian_coverage": 0.945,
+          "gaussian_wilson_low": 0.9290916123226244,
+          "gaussian_wilson_high": 0.9575025726252316
+        },
+        {
+          "outcome": "visit",
+          "eta": 0.0,
+          "augmentation": "learned",
+          "expected_labels": 100000,
+          "gaussian_coverage": 0.952,
+          "gaussian_wilson_low": 0.936933911349866,
+          "gaussian_wilson_high": 0.963606698979192
+        },
+        {
+          "outcome": "visit",
+          "eta": 0.0,
+          "augmentation": "zero",
+          "expected_labels": 1000,
+          "gaussian_coverage": 0.873,
+          "gaussian_wilson_low": 0.8509252474282143,
+          "gaussian_wilson_high": 0.8922199907415616
+        },
+        {
+          "outcome": "visit",
+          "eta": 0.0,
+          "augmentation": "zero",
+          "expected_labels": 10000,
+          "gaussian_coverage": 0.955,
+          "gaussian_wilson_low": 0.9403171620637766,
+          "gaussian_wilson_high": 0.9662004877143684
+        },
+        {
+          "outcome": "visit",
+          "eta": 0.0,
+          "augmentation": "zero",
+          "expected_labels": 100000,
+          "gaussian_coverage": 0.946,
+          "gaussian_wilson_low": 0.9302078451539476,
+          "gaussian_wilson_high": 0.9583786862769372
+        },
+        {
+          "outcome": "visit",
+          "eta": 0.8,
+          "augmentation": "learned",
+          "expected_labels": 1000,
+          "gaussian_coverage": 0.917,
+          "gaussian_wilson_low": 0.8982635048659464,
+          "gaussian_wilson_high": 0.9325449785571008
+        },
+        {
+          "outcome": "visit",
+          "eta": 0.8,
+          "augmentation": "learned",
+          "expected_labels": 10000,
+          "gaussian_coverage": 0.929,
+          "gaussian_wilson_low": 0.9113863365698452,
+          "gaussian_wilson_high": 0.9433303046495486
+        },
+        {
+          "outcome": "visit",
+          "eta": 0.8,
+          "augmentation": "learned",
+          "expected_labels": 100000,
+          "gaussian_coverage": 0.95,
+          "gaussian_wilson_low": 0.9346861797557492,
+          "gaussian_wilson_high": 0.9618697376072513
+        },
+        {
+          "outcome": "visit",
+          "eta": 0.8,
+          "augmentation": "zero",
+          "expected_labels": 1000,
+          "gaussian_coverage": 0.87,
+          "gaussian_wilson_low": 0.8477319733455312,
+          "gaussian_wilson_high": 0.8894362253751581
+        },
+        {
+          "outcome": "visit",
+          "eta": 0.8,
+          "augmentation": "zero",
+          "expected_labels": 10000,
+          "gaussian_coverage": 0.924,
+          "gaussian_wilson_low": 0.9059043568759516,
+          "gaussian_wilson_high": 0.9388505519282976
+        },
+        {
+          "outcome": "visit",
+          "eta": 0.8,
+          "augmentation": "zero",
+          "expected_labels": 100000,
+          "gaussian_coverage": 0.946,
+          "gaussian_wilson_low": 0.9302078451539476,
+          "gaussian_wilson_high": 0.9583786862769372
+        }
+      ],
+      "M": 2000000,
+      "method": "task_soft_nested",
+      "error_bars": "Archived pointwise 95% Wilson confidence limits; 1000 matched remasks",
+      "source_filters": "outcome in {conversion,visit}, eta in {0,.8}, augmentation in {learned,zero}",
+      "all_original_panels_and_series_retained": true
+    }
+  },
+  "inputs": {
+    "application_summary.csv": {
+      "sha256": "ec9f04dc4af905e78c18e2d7f54636db756624baacd71ba52655c3941883402a",
+      "bytes": 96243
+    },
+    "nonlinear_population_ceilings.json": {
+      "sha256": "ef70eb8d39f839d265772b687143eeb2483445208a77ccda152d262292712f57",
+      "bytes": 355
+    },
+    "nonlinear_summary.csv": {
+      "sha256": "e08971a0315c49b01a060c912de26a2a5e49c3a56a7af7c96ef7083570acd1de",
+      "bytes": 108046
+    }
+  }
+}

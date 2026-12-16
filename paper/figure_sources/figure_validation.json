@@ -1,0 +1,67 @@
+{
+  "joint_budget_diagnostics.pdf": {
+    "pages": 1,
+    "size_points": [
+      0.0,
+      0.0,
+      432.0,
+      309.6000061035156
+    ],
+    "minimum_text_font_points": 9.300000190734863,
+    "out_of_bounds_text": [],
+    "pdffonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nBXGEVL+DejaVuSerif                   CID TrueType      Identity-H       yes yes yes     21  0\n",
+    "render_inspected": true
+  },
+  "mnar_paired_comparison.pdf": {
+    "pages": 1,
+    "size_points": [
+      0.0,
+      0.0,
+      432.0,
+      295.20001220703125
+    ],
+    "minimum_text_font_points": 9.300000190734863,
+    "out_of_bounds_text": [],
+    "pdffonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nBXGEVL+DejaVuSerif                   CID TrueType      Identity-H       yes yes yes     21  0\n",
+    "render_inspected": true
+  },
+  "mnar_score_qq.pdf": {
+    "pages": 1,
+    "size_points": [
+      0.0,
+      0.0,
+      432.0,
+      295.20001220703125
+    ],
+    "minimum_text_font_points": 9.300000190734863,
+    "out_of_bounds_text": [],
+    "pdffonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nBXGEVL+DejaVuSerif                   CID TrueType      Identity-H       yes yes yes     27  0\n",
+    "render_inspected": true
+  },
+  "pooled_recovery_comparison.pdf": {
+    "pages": 1,
+    "size_points": [
+      0.0,
+      0.0,
+      432.0,
+      338.3999938964844
+    ],
+    "minimum_text_font_points": 9.300000190734863,
+    "out_of_bounds_text": [],
+    "pdffonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nBMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     33  0\nBXGEVL+DejaVuSerif                   CID TrueType      Identity-H       yes yes yes     40  0\n",
+    "render_inspected": true
+  },
+  "projection_comparison.pdf": {
+    "pages": 1,
+    "size_points": [
+      0.0,
+      0.0,
+      432.0,
+      277.20001220703125
+    ],
+    "minimum_text_font_points": 9.300000190734863,
+    "out_of_bounds_text": [],
+    "pdffonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nBXGEVL+DejaVuSerif                   CID TrueType      Identity-H       yes yes yes     19  0\n",
+    "render_inspected": true
+  }
+}

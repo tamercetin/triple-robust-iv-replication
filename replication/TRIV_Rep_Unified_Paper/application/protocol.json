@@ -1,0 +1,119 @@
+{
+  "version": "0.5-design-stage",
+  "date_utc": "2026-10-05",
+  "status": "Frozen before method fitting or masking-study outcomes; documentation and published aggregate rates already inspected.",
+  "objective": "Validate outcome masking and recovery of fixed fitted moments on real released log covariates; do not claim an identified population causal effect from the anonymized release.",
+  "data": {
+    "repository": "criteo/criteo-uplift",
+    "revision": "2424920019e49d52d72c13ac1143ec5d53af276b",
+    "filename": "criteo-research-uplift-v2.1.csv.gz",
+    "sha256": "2716e1bf0fd157a93b5bf86924d9088419dfbac2022c6cd90030220634f616dc",
+    "expected_rows": 13979592,
+    "release_target": "The fixed public release, conditional on its observed records.",
+    "source_population_effect_status": "Not certified: nonuniform negative-label release sampling is documented; inclusion probabilities are not supplied."
+  },
+  "audit_only_this_stage": true,
+  "analysis_execution_authorized_after": "All protocol choices below are implemented and validated; no change after comparing outputs without a disclosed amendment.",
+  "split": {
+    "seed": 2026100551,
+    "method": "Uniform random permutation of the pinned release row indices; row indices are computational keys, not verified user identifiers.",
+    "feature_calibration_rows": 100000,
+    "instrument_training_rows_max": 2000000,
+    "outcome_training_rows": 500000,
+    "bridge_training_rows": 500000,
+    "evaluation_rows": 1000000,
+    "remaining_rows": "Unused; never fill a failed setting with favorable replacement records."
+  },
+  "variables": {
+    "A": "(treatment, f0,...,f11)",
+    "C": "(f0,...,f11)",
+    "D": "exposure",
+    "Y": [
+      "conversion",
+      "visit"
+    ],
+    "S": "New independent Bernoulli observation mask; it is not conversion/visit status and not the publisher release indicator.",
+    "causal_route_if_additional_evidence_arrives": "Conditional IV would need a release-preserving randomized encouragement, exposure exclusion, and an explicit compatible estimand; no latent-proxy partition is inferred from anonymized columns."
+  },
+  "features": {
+    "continuous": [
+      "f0",
+      "f2",
+      "f7",
+      "f10"
+    ],
+    "categorical": [
+      "f1",
+      "f3",
+      "f4",
+      "f5",
+      "f6",
+      "f8",
+      "f9",
+      "f11"
+    ],
+    "base": "Intercept and bounded calibration-scale continuous features; deterministic signed hashing of field-name/value categorical tokens to 64 coordinates, SHA256 seed 2026100552.",
+    "nested": "Add squares and all six pair products of the four bounded continuous features.",
+    "b": "Concatenate c(W) and treatment*c(W); drop redundant columns using feature-calibration records only.",
+    "tuning": "No outcome-based instrument/feature tuning. Standardization, clipping thresholds and retained columns frozen using calibration records.",
+    "continuous_transform": "tanh((f_j-calibration_mean_j)/calibration_sd_j); zero-sd coordinate is zero.",
+    "hash_definition": "For each categorical field/value, SHA256 of UTF-8 2026100552|field|value with float value formatted .17g; bin=int.from_bytes(digest[:8],big)%64; sign=+1 if digest[8]%2==0 else -1; add sign/sqrt(8) to bin.",
+    "redundancy": "Use pivoted QR on calibration feature rows; keep columns with abs(diag(R)) > 1e-10*abs(R[0,0]); retain selection for all blocks. Numerical Gram failure later is reported, never retuned."
+  },
+  "training": {
+    "M": [
+      200000,
+      2000000
+    ],
+    "lambda": "0.005*sqrt(200000/M)",
+    "independent_q_and_bridge_expected_labels": 10000,
+    "q": "Ridge least-squares on fixed (b,c,D) features, penalty 0.1 excluding intercept; clip to [0,1].",
+    "bridge": "Common regularized conditional-moment heads; ridge penalty 1e-6 and a declared 1e-8 Gram gate. Fits are fixed across evaluation remasks.",
+    "methods": [
+      "task_soft_linear",
+      "task_soft_nested",
+      "hard_smd_nested",
+      "prediction_nested"
+    ],
+    "augmentation_ablation": "For each fixed direction/bridge, compare clipped learned q with q=0 on identical evaluation masks and the same finite-release target.",
+    "outcome_and_bridge_mask": "Independent Bernoulli(0.02) masks in the 500000-row q and bridge blocks; seed 2026100554 with block-specific SeedSequence children; share masks across outcome definitions and methods.",
+    "shared_heads": "Use the full nested feature/critic dictionaries for the common bridge and q fits for all directions; q=0 ablation changes only evaluation augmentation, keeping heads fixed."
+  },
+  "evaluation_masks": {
+    "replications": 1000,
+    "seed": 2026100553,
+    "expected_labels": [
+      1000,
+      10000,
+      100000
+    ],
+    "eta": [
+      0.0,
+      0.8
+    ],
+    "relative_probability": "r_i=1+eta*tanh(x_i), x_i is f0 centered/scaled using calibration-only mean/sd; normalize over evaluation V so mean(p_i)=labels/n.",
+    "probability_validation": "Reject the setting if any p_i is outside (0,1]; do not silently clip.",
+    "matched_randomness": "Same underlying uniforms across methods, augmentation versions, and label budgets within each replication."
+  },
+  "reference": {
+    "definition": "m_star(t)=mean_i a_i[Y_i-hY_i-t(D_i-hD_i)], conditional on fixed records and independent training fits.",
+    "adjudication": "Full evaluation outcomes are accessible only to the reference evaluator after all fits/configurations are frozen.",
+    "different_directions": "Can have different finite-release moment roots. Never rank their causal-effect accuracy against one common invented truth.",
+    "zero_slope": "Report the compatibility set and geometry; do not divide by a zero slope."
+  },
+  "inference": {
+    "primary": "Finite-sample Bernstein mask confidence set using known outcome bounds [0,1].",
+    "secondary": "Gaussian mask-variance set, labeled asymptotic and accompanied by selected-positive counts and Lyapunov diagnostics; nonpositive estimated variance returns the whole real line and is counted.",
+    "population_inference": "Not asserted by remasking; training uncertainty and population sampling are conditioned on, not estimated away."
+  },
+  "outputs": [
+    "reference roots and slopes by fitted direction",
+    "coverage of each own fixed reference where identified",
+    "paired augmentation coverage/length contrasts",
+    "all confidence-set geometries and failures",
+    "label counts and observed positive outcomes",
+    "Lyapunov and variance-ratio diagnostics",
+    "runtime and peak memory"
+  ],
+  "unchanged_scientific_scope": "The main paper retains joint proxy/weak-IV/selective-label theory and frozen synthetic evidence. This public-release experiment is one empirical validation layer, not a replacement causal model."
+}

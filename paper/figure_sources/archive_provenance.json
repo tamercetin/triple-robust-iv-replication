@@ -1,0 +1,44 @@
+[
+  {
+    "local_file": "work_oa_revision/figure_work/data/fig05_normal_quantiles.csv",
+    "archive": "work_appendix_final/empirical_archive/additional_MNAR_figures.zip",
+    "member": "TRIV_Rep_Additional_MNAR_Figures/plot_data/fig05_normal_quantiles.csv",
+    "sha256": "841059382abd79401ef3e3e4b2b1403f598e16347c744547f465b48c134cdba8",
+    "byte_identical": true
+  },
+  {
+    "local_file": "work_oa_revision/figure_work/data/fig03_fig05_audit.json",
+    "archive": "work_appendix_final/empirical_archive/additional_MNAR_figures.zip",
+    "member": "TRIV_Rep_Additional_MNAR_Figures/plot_data/fig03_fig05_audit.json",
+    "sha256": "92a9613fafb1ea7a85ca7451eb2fa30798226807f36a6719df72ce03c5b68025",
+    "byte_identical": true
+  },
+  {
+    "local_file": "work_oa_revision/figure_work/data/paired_comparisons.csv",
+    "archive": "work_appendix_final/empirical_archive/additional_MNAR_figures.zip",
+    "member": "TRIV_Rep_Additional_MNAR_Figures/data/paired_comparisons.csv",
+    "sha256": "35d1f836bc0bc368e08fb017d031a4ff47e73aa968f08ca3f95ce10b4ebdc2ea",
+    "byte_identical": true
+  },
+  {
+    "local_file": "work_oa_revision/figure_work/data/mnar_summary.csv",
+    "archive": "work_appendix_final/empirical_archive/original_replication.zip",
+    "member": "TRIV_Rep_Unified_Paper/stage6/results/mnar_summary.csv",
+    "sha256": "0159aa775de9b99dca2bfb302d7dfb083858234ff43c968a760884a7614c9696",
+    "byte_identical": true
+  },
+  {
+    "local_file": "work_oa_revision/figure_work/data/rich_summary.csv",
+    "archive": "work_appendix_final/empirical_archive/original_replication.zip",
+    "member": "TRIV_Rep_Unified_Paper/stage8/results/rich_summary.csv",
+    "sha256": "726bba826a2db65e91edb131c6348fd9b47790150954be58250250ac4533760a",
+    "byte_identical": true
+  },
+  {
+    "local_file": "work_oa_revision/figure_work/data/projection_summary.csv",
+    "archive": "work_appendix_final/empirical_archive/original_replication.zip",
+    "member": "TRIV_Rep_Unified_Paper/stage8/results/projection_summary.csv",
+    "sha256": "f9fcbaff4438de5ec17c84e60db49bb8dfb8f138575d12ce81ba203aeb781060",
+    "byte_identical": true
+  }
+]

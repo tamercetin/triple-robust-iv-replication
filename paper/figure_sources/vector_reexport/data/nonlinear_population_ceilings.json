@@ -1,0 +1,14 @@
+{
+  "iv": {
+    "posterior_latent_variance": 1.0000000000000002,
+    "linear_ceiling": 0.07856145251396647,
+    "half_ceiling": 0.5392807262569833,
+    "full_ceiling": 1.0
+  },
+  "proxy": {
+    "posterior_latent_variance": 0.5351562499999999,
+    "linear_ceiling": 0.0707508194012174,
+    "half_ceiling": 0.5353754097006087,
+    "full_ceiling": 1.0
+  }
+}

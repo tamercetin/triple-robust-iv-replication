@@ -1,0 +1,397 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "affine_probability_normalization",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "name": "affine_observed_chart_full_rank",
+      "pass": true,
+      "value": 27.0
+    },
+    {
+      "name": "affine_gradient_centered",
+      "pass": true,
+      "value": 2.3684193495299155e-11
+    },
+    {
+      "name": "affine_all_tangent_derivatives",
+      "pass": true,
+      "value": 6.9305622292147165e-15
+    },
+    {
+      "name": "affine_bound_equals_gradient_norm",
+      "pass": true,
+      "value": 7.105427357601002e-15
+    },
+    {
+      "name": "affine_projection_idempotent",
+      "pass": true,
+      "value": 1.2001993053083374e-14
+    },
+    {
+      "name": "affine_projection_weighted_self_adjoint",
+      "pass": true,
+      "value": 2.2698495279690148e-17
+    },
+    {
+      "name": "two_missing_outcome_distributions_positive",
+      "pass": true,
+      "value": null
+    },
+    {
+      "name": "missing_distribution_null_direction_mean",
+      "pass": true,
+      "value": 5.551115123125783e-17
+    },
+    {
+      "name": "missing_distribution_null_direction_mass",
+      "pass": true,
+      "value": 5.551115123125783e-17
+    },
+    {
+      "name": "different_selection_laws_same_observed_distribution",
+      "pass": true,
+      "value": 3.400456267939448e-17
+    },
+    {
+      "name": "full_law_lift_matches_observed_chart",
+      "pass": true,
+      "value": 2.5962963631595152e-17
+    },
+    {
+      "name": "selection_laws_actually_different",
+      "pass": true,
+      "value": 0.09221981580210274
+    },
+    {
+      "name": "causal_target_identical_for_two_lifts",
+      "pass": true,
+      "value": 2.7755575615628914e-17
+    },
+    {
+      "name": "target_matches_observed_functional",
+      "pass": true,
+      "value": 2.7755575615628914e-17
+    },
+    {
+      "name": "first_lift_score_derivative",
+      "pass": true,
+      "value": 1.1120735981326593e-10
+    },
+    {
+      "name": "second_lift_score_derivative",
+      "pass": true,
+      "value": 1.0691210575837475e-10
+    },
+    {
+      "name": "first_lift_projection_is_canonical",
+      "pass": true,
+      "value": 1.3915417606837472e-09
+    },
+    {
+      "name": "second_lift_projection_is_canonical",
+      "pass": true,
+      "value": 1.3971316448049265e-09
+    },
+    {
+      "name": "affine_pythagorean_variance_gap",
+      "pass": true,
+      "value": 4.629361893826456e-10
+    },
+    {
+      "name": "unprojected_valid_score_is_not_affine_efficient",
+      "pass": true,
+      "value": 0.21876483689852222
+    },
+    {
+      "name": "actual_learner_calibration_equations_stratum_0",
+      "pass": true,
+      "value": 1.7554167342883506e-16
+    },
+    {
+      "name": "actual_learner_calibration_equations_stratum_1",
+      "pass": true,
+      "value": 3.925231146709438e-17
+    },
+    {
+      "name": "actual_learner_calibration_equations_stratum_2",
+      "pass": true,
+      "value": 6.206335383118183e-17
+    },
+    {
+      "name": "actual_learner_calibration_equations_stratum_3",
+      "pass": true,
+      "value": 3.925231146709438e-17
+    },
+    {
+      "name": "nonidentified_calibrator_is_valid_affine_gradient",
+      "pass": true,
+      "value": 1.5421794360313848e-10
+    },
+    {
+      "name": "actual_calibration_limit_projection_is_canonical",
+      "pass": true,
+      "value": 1.5183981017128314e-09
+    },
+    {
+      "name": "constrained_chart_causal_moments",
+      "pass": true,
+      "value": 6.938893903907228e-18
+    },
+    {
+      "name": "constrained_and_eliminated_target_gradients_agree",
+      "pass": true,
+      "value": 7.138233755687316e-10
+    },
+    {
+      "name": "constrained_and_eliminated_bounds_agree",
+      "pass": true,
+      "value": 6.894893544995284e-10
+    },
+    {
+      "name": "affine_one_step_quadratic_drift_first_halving",
+      "pass": true,
+      "value": 0.2726478723176274
+    },
+    {
+      "name": "affine_one_step_quadratic_drift_second_halving",
+      "pass": true,
+      "value": 0.26102590734956027
+    },
+    {
+      "name": "unrestricted_probability_normalization",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "name": "unrestricted_shadow_chart_full_rank",
+      "pass": true,
+      "value": 59.0
+    },
+    {
+      "name": "unrestricted_gradient_derivative",
+      "pass": true,
+      "value": 2.7780331298554807e-14
+    },
+    {
+      "name": "variance_optimal_joint_constraints",
+      "pass": true,
+      "value": 3.2510772883456877e-15
+    },
+    {
+      "name": "variance_optimal_slope_normalized",
+      "pass": true,
+      "value": 1.1102230246251565e-16
+    },
+    {
+      "name": "variance_optimal_joint_matches_observed_canonical_gradient",
+      "pass": true,
+      "value": 2.1278229772972066e-09
+    },
+    {
+      "name": "variance_optimal_bound_matches_observed_information",
+      "pass": true,
+      "value": 2.3579183050514985e-10
+    },
+    {
+      "name": "euclidean_joint_direction_has_positive_efficiency_gap",
+      "pass": true,
+      "value": 0.03864955082456056
+    },
+    {
+      "name": "unrestricted_variance_gap_identity",
+      "pass": true,
+      "value": 2.357961673138398e-10
+    },
+    {
+      "name": "efficiency_variance_conditional_decomposition",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "name": "rare_label_variance_identity_1.0",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "name": "rare_label_score_centered_1.0",
+      "pass": true,
+      "value": 2.0816681711721685e-17
+    },
+    {
+      "name": "rare_label_variance_identity_0.1",
+      "pass": true,
+      "value": 2.842170943040401e-14
+    },
+    {
+      "name": "rare_label_score_centered_0.1",
+      "pass": true,
+      "value": 2.7755575615628914e-17
+    },
+    {
+      "name": "rare_label_variance_identity_0.01",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "name": "rare_label_score_centered_0.01",
+      "pass": true,
+      "value": 1.5959455978986625e-16
+    },
+    {
+      "name": "rare_label_variance_identity_0.001",
+      "pass": true,
+      "value": 3.637978807091713e-12
+    },
+    {
+      "name": "rare_label_score_centered_0.001",
+      "pass": true,
+      "value": 6.938893903907228e-18
+    },
+    {
+      "name": "protected_population_drift_zero_with_wrong_recovery",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "name": "protected_limit_has_nonzero_selected_residual_mean",
+      "pass": true,
+      "value": -0.5362500000000003
+    },
+    {
+      "name": "random_label_count_influence_correction",
+      "pass": true,
+      "value": 6.399932602244513e-15
+    },
+    {
+      "name": "omitting_count_correction_changes_variance",
+      "pass": true,
+      "value": -0.33714270652173894
+    },
+    {
+      "name": "exact_normalized_empirical_expansion",
+      "pass": true,
+      "value": 2.949029909160572e-17
+    },
+    {
+      "name": "exact_variance_normalization_subtraction",
+      "pass": true,
+      "value": 6.711091627387517e-15
+    },
+    {
+      "name": "implemented_ratio_identity",
+      "pass": true,
+      "value": 8.673617379884035e-19
+    },
+    {
+      "name": "implemented_influence_centered",
+      "pass": true,
+      "value": 1.217203829995889e-16
+    },
+    {
+      "name": "implemented_variance_positive",
+      "pass": true,
+      "value": 11.180940571926813
+    },
+    {
+      "name": "unselected_outcome_values_never_needed",
+      "pass": true,
+      "value": null
+    },
+    {
+      "name": "exact_nuisance_drift_expansion_0.01",
+      "pass": true,
+      "value": 4.5102810375396984e-17
+    },
+    {
+      "name": "exact_nuisance_drift_expansion_0.1",
+      "pass": true,
+      "value": 4.163336342344337e-17
+    },
+    {
+      "name": "exact_nuisance_drift_expansion_1.0",
+      "pass": true,
+      "value": 1.3877787807814457e-17
+    },
+    {
+      "name": "protected_limit_nonorthogonal_training_derivative",
+      "pass": true,
+      "value": -0.4000000000000003
+    },
+    {
+      "name": "slow_correct_weight_drift_10000",
+      "pass": true,
+      "value": 2.0816681711721685e-17
+    },
+    {
+      "name": "slow_correct_weight_drift_100000000",
+      "pass": true,
+      "value": 3.469446951953614e-18
+    },
+    {
+      "name": "zero_label_gate",
+      "pass": true,
+      "value": null
+    },
+    {
+      "name": "nonidentified_target_tangent_gate",
+      "pass": true,
+      "value": null
+    }
+  ],
+  "number_of_checks": 68,
+  "empirical_performance_study": false,
+  "monte_carlo_replications": 0,
+  "affine_example": {
+    "tau": 0.2437028985507247,
+    "bound": 33.260533762151965,
+    "unprojected_score_variance": 33.47929859905049,
+    "rank": 27,
+    "observed_cells": 32
+  },
+  "unrestricted_example": {
+    "tau": 0.15999999999999992,
+    "bound": 11.214517946244953,
+    "euclidean_score_variance": 11.253167497069514,
+    "rank": 59,
+    "observed_cells": 64
+  },
+  "rare_label_identity_checks": [
+    {
+      "scale": 1.0,
+      "rho": 0.4600000000000001,
+      "variance": 11.214517946480745,
+      "rho_times_variance": 5.158678255381144,
+      "fourth_over_variance_squared": 4.4790438256439185
+    },
+    {
+      "scale": 0.1,
+      "rho": 0.04600000000000001,
+      "variance": 152.5078093483264,
+      "rho_times_variance": 7.015359230023016,
+      "fourth_over_variance_squared": 67.03634381358648
+    },
+    {
+      "scale": 0.01,
+      "rho": 0.004600000000000001,
+      "variance": 1565.440723366783,
+      "rho_times_variance": 7.201027327487203,
+      "fourth_over_variance_squared": 713.3716063953884
+    },
+    {
+      "scale": 0.001,
+      "rho": 0.00046000000000000007,
+      "variance": 15694.769863551353,
+      "rho_times_variance": 7.219594137233623,
+      "fourth_over_variance_squared": 7178.465913429437
+    }
+  ],
+  "normalization_example": {
+    "c": -0.5362500000000003,
+    "correct_variance": 11.172482703435413,
+    "uncorrected_variance": 11.509625409957152
+  }
+}

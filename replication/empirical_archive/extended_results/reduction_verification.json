@@ -1,0 +1,253 @@
+{
+  "archived_tables": [
+    {
+      "name": "gaussian_all",
+      "source_line": 3,
+      "rows": 34,
+      "columns": [
+        "cell",
+        "regime",
+        "labels",
+        "strength",
+        "evaluation_only_coverage",
+        "joint_coverage_mcse",
+        "population_coverage",
+        "bounded_percent"
+      ],
+      "source_table_sha256": "55940e1432086fa89d56ea6896f4b86f4ccff2828e07342a61288c5a772542de"
+    },
+    {
+      "name": "nonlinear_all",
+      "source_line": 81,
+      "rows": 32,
+      "columns": [
+        "cell",
+        "design",
+        "J",
+        "labels",
+        "strength",
+        "M_over_n",
+        "task_coverage_mcse",
+        "hard_coverage_mcse",
+        "linear_coverage",
+        "half_coverage"
+      ],
+      "source_table_sha256": "43d2211cbdb4b6f2ae1d240822d44eab4de540777967997ec5cf18fd8c1b853c"
+    },
+    {
+      "name": "nonlinear_ablations",
+      "source_line": 119,
+      "rows": 32,
+      "columns": [
+        "cell",
+        "evaluation_only_coverage",
+        "prediction_coverage",
+        "ipw_coverage",
+        "raw_cue_dml_coverage"
+      ],
+      "source_table_sha256": "f29d729f3353026e6c0cc32ce55d4d9f6077c2b1337129290ed0aaecbd395a39"
+    },
+    {
+      "name": "public_masks",
+      "source_line": 163,
+      "rows": 96,
+      "columns": [
+        "M_thousands",
+        "direction",
+        "outcome",
+        "eta",
+        "expected_labels",
+        "bernstein_coverage_q_and_zero_percent",
+        "gaussian_coverage_q_percent",
+        "gaussian_coverage_zero_percent",
+        "gaussian_q_median_width",
+        "zero_q_fallback_percent"
+      ],
+      "source_table_sha256": "5f21878161b187a5b1a585cf252994143fe3686098ef57becc0b648b2fe49aa7"
+    },
+    {
+      "name": "mar_design",
+      "source_line": 457,
+      "rows": 42,
+      "columns": [
+        "cell",
+        "regime",
+        "n",
+        "rho",
+        "M",
+        "K",
+        "strength"
+      ],
+      "source_table_sha256": "27e7e6bbb26b32859bfa5b51289f72dd8d34c7f808789387e6a4f7af6862512c"
+    },
+    {
+      "name": "mar_observed_labels",
+      "source_line": 504,
+      "rows": 42,
+      "columns": [
+        "cell",
+        "records",
+        "train1_labels",
+        "train2_labels",
+        "train3_labels",
+        "evaluation_labels",
+        "total_labels"
+      ],
+      "source_table_sha256": "ec437955fd888ef09ebc6d805f7946f1e361175d76ea48164d2a530ad44db21e"
+    },
+    {
+      "name": "mar_methods",
+      "source_line": 551,
+      "rows": 252,
+      "columns": [
+        "cell",
+        "method",
+        "coverage_percent",
+        "mcse_percentage_points",
+        "fallback_percent",
+        "unbounded_percent",
+        "conditional_finite_median_width",
+        "coverage_given_success_percent"
+      ],
+      "source_table_sha256": "76c344a277979ac5c1d6db3253badd55face9c2b858285349022baa10cb9ad2a"
+    },
+    {
+      "name": "joint_mnar_design",
+      "source_line": 809,
+      "rows": 24,
+      "columns": [
+        "cell",
+        "N",
+        "N_W",
+        "rho",
+        "kappa",
+        "gamma",
+        "strata",
+        "panel"
+      ],
+      "source_table_sha256": "b04fdef169556abe35e495f7bb89eaeec043369061c7d02c9bc90f7d7ea218f9"
+    },
+    {
+      "name": "joint_mnar_observed_labels",
+      "source_line": 838,
+      "rows": 24,
+      "columns": [
+        "cell",
+        "records",
+        "W_labels",
+        "J_labels",
+        "H_labels",
+        "E_labels",
+        "total_labels"
+      ],
+      "source_table_sha256": "b45b3363663adb0f8d438c20bc02c2ef0aad0d404b1437fe9579e847a26bac8d"
+    },
+    {
+      "name": "joint_mnar_methods",
+      "source_line": 867,
+      "rows": 122,
+      "columns": [
+        "cell",
+        "method",
+        "coverage_percent",
+        "mcse_percentage_points",
+        "fallback_percent",
+        "unbounded_percent",
+        "conditional_finite_median_width",
+        "coverage_given_success_percent"
+      ],
+      "source_table_sha256": "12fecaa41e16fa901983cc598a4e1c7a3a45d412d6101e2927ba0465dc1d5ae1"
+    },
+    {
+      "name": "projection_design",
+      "source_line": 995,
+      "rows": 15,
+      "columns": [
+        "cell",
+        "N",
+        "rho",
+        "kappa",
+        "gamma"
+      ],
+      "source_table_sha256": "63df6b4427c692a76d586b2a50c0ea4e169f2d5c8c39b0e1951cd720d656a5e0"
+    },
+    {
+      "name": "projection_observed_labels",
+      "source_line": 1015,
+      "rows": 15,
+      "columns": [
+        "cell",
+        "records",
+        "observed_labels"
+      ],
+      "source_table_sha256": "a7f63aabb2d39a4eef05ea7225ff10ff2640d86b687cd1a6e1088ed16cdd0689"
+    },
+    {
+      "name": "projection_methods",
+      "source_line": 1035,
+      "rows": 45,
+      "columns": [
+        "cell",
+        "method",
+        "coverage_percent",
+        "mcse_percentage_points",
+        "fallback_percent",
+        "set_coverage_percent",
+        "conditional_finite_median_width",
+        "full_space_percent"
+      ],
+      "source_table_sha256": "f85483ecc3b840d22c9368d79afe3dabddc43debe0dd313c4a7f656cafba38c0"
+    },
+    {
+      "name": "affine_methods",
+      "source_line": 1118,
+      "rows": 124,
+      "columns": [
+        "cell",
+        "method",
+        "coverage_percent",
+        "fallback_percent",
+        "coverage_given_success_percent",
+        "unbounded_percent",
+        "unconditional_median_width"
+      ],
+      "source_table_sha256": "5ac130e15bb2230d3d73e335a107613499b2f00ffb9e4c0f3a468e375ba63c99"
+    },
+    {
+      "name": "coherent_projection_methods",
+      "source_line": 1295,
+      "rows": 45,
+      "columns": [
+        "cell",
+        "method",
+        "set_coverage_percent",
+        "full_space_percent",
+        "mean_width",
+        "median_width",
+        "failures"
+      ],
+      "source_table_sha256": "73a481c23f12fcfcc4808770dab746082fcbfa101563697b3254635ac83b9daa"
+    }
+  ],
+  "archived_rows": 944,
+  "pivot_verified_method_rows": 498,
+  "coherent_projection_grouped_rows": 45,
+  "removed_figures": [
+    "fig:coverage",
+    "fig:nonlinear_coverage",
+    "fig:stage7_projection"
+  ],
+  "label_redirects": {
+    "fig:coverage": "tab:mc_all",
+    "fig:nonlinear_coverage": "tab:nonlinear_all",
+    "fig:stage7_projection": "tab:affine_projection_compact"
+  },
+  "source_sha256": {
+    "S10_original.tex": "a5f53a96457dd1c45a6313e7df6a4a0d4a1ea1d768d05bed89d7a6e669eff4a0",
+    "S11_original.tex": "8dcecdb038fa8537d24e90599624ab779ad5cce2a8ab2e98b8e73281af38e61c"
+  },
+  "standalone_regeneration_byte_identical": [
+    "S10.tex",
+    "S11.tex"
+  ]
+}

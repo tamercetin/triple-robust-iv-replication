@@ -1,0 +1,77 @@
+{
+  "scope": "Post-confirmatory population diagnosis, no new datasets or estimator changes",
+  "rows": [
+    {
+      "cell_id": "R03",
+      "model": "constant",
+      "L": 0.051370272342110196,
+      "J": 0.05558423546720863,
+      "population_drift": 0.029136578155226744,
+      "population_root": 0.9241878009173227
+    },
+    {
+      "cell_id": "R03",
+      "model": "interaction",
+      "L": 0.022233694186883323,
+      "J": 0.05558423546720863,
+      "population_drift": -1.2836953722228372e-16,
+      "population_root": 0.3999999999999977
+    },
+    {
+      "cell_id": "R03",
+      "model": "A",
+      "L": 0.02223369418688502,
+      "J": 0.05558423546720863,
+      "population_drift": 1.5681900222830336e-15,
+      "population_root": 0.4000000000000282
+    },
+    {
+      "cell_id": "R09",
+      "model": "constant",
+      "L": 0.051370272342110196,
+      "J": 0.05558423546720863,
+      "population_drift": 0.029136578155226744,
+      "population_root": 0.9241878009173227
+    },
+    {
+      "cell_id": "R09",
+      "model": "interaction",
+      "L": 0.022233694186883323,
+      "J": 0.05558423546720863,
+      "population_drift": -1.2836953722228372e-16,
+      "population_root": 0.3999999999999977
+    },
+    {
+      "cell_id": "R09",
+      "model": "A",
+      "L": 0.02223369418688502,
+      "J": 0.05558423546720863,
+      "population_drift": 1.5681900222830336e-15,
+      "population_root": 0.4000000000000282
+    },
+    {
+      "cell_id": "R11",
+      "model": "constant",
+      "L": 0.10712314221831816,
+      "J": 0.20844088300203253,
+      "population_drift": 0.02374678901750514,
+      "population_root": 0.5139257744234061
+    },
+    {
+      "cell_id": "R11",
+      "model": "interaction",
+      "L": 0.08337635320081258,
+      "J": 0.20844088300203253,
+      "population_drift": -4.440892098500626e-16,
+      "population_root": 0.3999999999999979
+    },
+    {
+      "cell_id": "R11",
+      "model": "A",
+      "L": 0.08337635320081296,
+      "J": 0.20844088300203253,
+      "population_drift": -5.551115123125783e-17,
+      "population_root": 0.39999999999999974
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "stochastic_draws": 0,
+  "checks": [
+    "population probability normalization and structural support",
+    "conditional structural bridge given instrument variables",
+    "attainable calibration within the declared box",
+    "method-specific limiting conditional centering and exact recovery",
+    "count-based matrices equal explicitly expanded deterministic-row matrices",
+    "numerical certificates at every declared regularization value",
+    "two exact signed bias decompositions and Cauchy-Schwarz bounds"
+  ],
+  "structural_bridge_residual_max": 3.513364001978343e-17,
+  "bias_identity_error_max": 2.527292204722656e-17,
+  "alternative_identity_error_max": 1.951563910473908e-18,
+  "certificate_to_tolerance_max": 3.6462562588274937e-06,
+  "distinct_cells": 11,
+  "deterministic_sanity_counts": 1278
+}

@@ -1,0 +1,1568 @@
+\section{Complete Experimental Results}\label{app:O1}
+\small
+\begin{longtable}{@{}llrrrrrr@{}}
+\caption{All prespecified diagnostic cells. Coverage and bounded-set frequency are percentages. Parentheses give the joint-coverage Monte Carlo standard error in percentage points.}\label{tab:mc_all}\\
+\toprule Cell & Regime & Labels & Strength & Eval. only & Joint (MCSE) & Pop. nuis. & Bounded\\\midrule\endfirsthead
+\toprule Cell & Regime & Labels & Strength & Eval. only & Joint (MCSE) & Pop. nuis. & Bounded\\\midrule\endhead
+\bottomrule\endfoot
+C00 & $\mathcal{M}_Q$ & 100 & 0 & 91.1 & 95.9 (0.63) & 95.8 & 5.6\\
+C01 & $\mathcal{M}_Q$ & 100 & 3 & 88.8 & 94.5 (0.72) & 93.9 & 100.0\\
+C02 & $\mathcal{M}_Q$ & 100 & 10 & 89.6 & 95.4 (0.66) & 95.0 & 100.0\\
+C03 & $\mathcal{M}_Q$ & 500 & 0 & 87.5 & 94.9 (0.70) & 94.2 & 4.7\\
+C04 & $\mathcal{M}_Q$ & 500 & 3 & 88.8 & 96.4 (0.59) & 95.8 & 99.9\\
+C05 & $\mathcal{M}_Q$ & 500 & 10 & 87.2 & 95.3 (0.67) & 95.4 & 100.0\\
+C06 & $\mathcal{M}_H$ & 100 & 0 & 90.6 & 96.8 (0.56) & 93.5 & 5.5\\
+C07 & $\mathcal{M}_H$ & 100 & 3 & 86.6 & 94.9 (0.70) & 91.7 & 100.0\\
+C08 & $\mathcal{M}_H$ & 100 & 10 & 85.8 & 94.6 (0.71) & 91.5 & 100.0\\
+C09 & $\mathcal{M}_H$ & 500 & 0 & 88.4 & 94.8 (0.70) & 94.5 & 4.2\\
+C10 & $\mathcal{M}_H$ & 500 & 3 & 87.9 & 94.9 (0.70) & 94.5 & 100.0\\
+C11 & $\mathcal{M}_H$ & 500 & 10 & 87.8 & 94.5 (0.72) & 92.8 & 100.0\\
+C12 & $\mathcal{M}_A$ & 100 & 0 & 96.5 & 97.8 (0.46) & 96.5 & 4.5\\
+C13 & $\mathcal{M}_A$ & 100 & 3 & 94.1 & 95.4 (0.66) & 94.1 & 100.0\\
+C14 & $\mathcal{M}_A$ & 100 & 10 & 92.2 & 94.0 (0.75) & 91.7 & 100.0\\
+C15 & $\mathcal{M}_A$ & 500 & 0 & 94.9 & 95.3 (0.67) & 94.5 & 4.4\\
+C16 & $\mathcal{M}_A$ & 500 & 3 & 94.9 & 95.0 (0.69) & 95.0 & 100.0\\
+C17 & $\mathcal{M}_A$ & 500 & 10 & 91.8 & 92.3 (0.84) & 92.6 & 100.0\\
+C18 & All & 100 & 0 & 95.0 & 97.2 (0.52) & 96.2 & 4.7\\
+C19 & All & 100 & 3 & 95.9 & 97.6 (0.48) & 96.0 & 100.0\\
+C20 & All & 100 & 10 & 95.1 & 97.0 (0.54) & 95.5 & 100.0\\
+C21 & All & 500 & 0 & 95.2 & 95.8 (0.63) & 95.1 & 5.8\\
+C22 & All & 500 & 3 & 94.4 & 94.8 (0.70) & 94.3 & 100.0\\
+C23 & All & 500 & 10 & 95.3 & 96.1 (0.61) & 95.3 & 100.0\\
+C24 & Outside & 100 & 0 & 91.8 & 94.4 (0.73) & 92.2 & 100.0\\
+C25 & Outside & 100 & 3 & 91.2 & 94.9 (0.70) & 93.7 & 100.0\\
+C26 & Outside & 100 & 10 & 91.5 & 95.4 (0.66) & 95.0 & 100.0\\
+C27 & Outside & 500 & 0 & 60.4 & 63.1 (1.53) & 59.2 & 100.0\\
+C28 & Outside & 500 & 3 & 63.2 & 67.6 (1.48) & 64.2 & 100.0\\
+C29 & Outside & 500 & 10 & 72.6 & 79.9 (1.27) & 74.9 & 100.0\\
+C30 & $\mathcal{M}_A$ & 500 & 3 & 96.4 & 96.7 (0.56) & 96.1 & 100.0\\
+C31 & $\mathcal{M}_A$ & 500 & 3 & 95.1 & 95.4 (0.66) & 95.1 & 100.0\\
+C32 & $\mathcal{M}_A$ & 500 & 3 & 95.6 & 96.0 (0.62) & 95.9 & 100.0\\
+C33 & $\mathcal{M}_A$ & 500 & 3 & 94.8 & 95.0 (0.69) & 95.1 & 100.0\\
+\end{longtable}
+
+\normalsize
+For C00--C29, $M/n=10$, $\sigma_C=1$, $\eta=0.6$. C30 and C31 change $M/n$ to 1 and 100; C32 changes $\sigma_C$ to 2; C33 changes $\eta$ to 0. The last column is the bounded-set frequency of the joint-variance method. ``All'' means the intersection of protected nuisance regimes, not a confidence-set geometry. The archive supplies all other metrics and paired uncertainties.
+\begin{figure}[!ht]
+\centering\includegraphics[width=\linewidth]{nonlinear/coverage.pdf}
+\caption{All nonlinear baseline coverage cells. Bars are pointwise 95\% Wilson intervals for the task learner with training variance; each point uses 1,000 replications. The two $M/n$ groups hold the label budget and causal law fixed within each strength. Hard SMD coincides with the matched rich-DML instrument in the ordinary-IV design.}
+\label{fig:nonlinear_coverage}
+\end{figure}
+
+Figure~\ref{m-fig:nonlinear_alignment} in the main paper displays dictionary alignment and its exact ceiling.
+
+Table~\ref{tab:nonlinear_rejection} gives the prespecified moderate-strength rejection comparison.
+
+\emph{Completed results and calibration.}
+All 32,000 generated datasets and 236,000 method evaluations were retained, with no numerical failures. Across the 30 cells satisfying the stated causal model, task-learner coverage with all training variance ranges from 95.1\% to 99.8\%; hard-SMD coverage ranges from 95.1\% to 99.9\%. These ranges show conservative inference in some cells, not exact 95\% calibration. Evaluation-only task coverage ranges from 87.7\% to 96.2\%, so simply deleting every training term is not a uniform finite-sample remedy.
+
+The eight baseline zero-strength cells have 99.4\%--99.8\% task coverage; only 0.2\%--1.5\% of their sets are bounded. The regular-direction qualification and Lemma~\ref{lem:singular_score} explain why a plug-in training derivative can inflate acceptance near a zero learned direction. Theorem~\ref{thm:conditional_log} supplies a separate rare-label regime in which the set retaining outcome-training variance is conditionally calibrated and the larger full-variance set is conservative. That theorem does not turn the finite-grid coverage range into an exact-calibration claim.
+
+\emph{What abundant outcome-free records buy.}
+At 500 expected labels and $\delta=3$, increasing $M$ from 5,000 to 50,000 raises mean squared direction alignment from 0.579 to 0.934 in the ordinary-IV design and from 0.346 to 0.845 in the proxy design. Task rejection at $\tau_0+1$ rises from 23.8\% to 52.0\% and from 4.2\% to 30.1\%, respectively. The independent-cell Monte Carlo standard errors of these increases are 2.08 and 1.58 percentage points. Coverage changes from 98.3\% to 96.1\% and from 99.4\% to 97.1\%. These contrasts hold the outcome-label budgets and causal law fixed; their benefit comes from additional outcome-free training.
+
+The nested dictionaries connect the empirical gains to the exact information ceilings. At $M=50{,}000$ in the same ordinary-IV setting, the linear, half and full dictionaries give squared alignment 0.063, 0.496 and 0.934, with rejection 5.6\%, 31.1\% and 52.0\%. The full-versus-linear rejection gain is 46.4 points, with paired MCSE 1.69 points. In the proxy setting, rejection is 2.9\%, 17.1\% and 30.1\%; the full-versus-linear gain is 27.2 points with paired MCSE 1.52 points. These comparisons concern the declared nonlinear series classes. They do not establish dominance over all learned encoders or hyperparameter searches.
+
+\emph{Matched competitors and augmentation.}
+In the ordinary-IV moderate-strength, 500-label, large-$M$ cell, hard SMD has 51.8\% rejection versus 52.0\% for the soft task learner. Their paired difference is 0.2 points (MCSE 0.14 points). The raw-cue DML score has 9.1\% rejection, but its restricted instrument omits most of the nonlinear identifying norm; the matched rich-DML instrument already coincides with hard SMD. In the corresponding proxy cell, hard SMD has 31.4\% rejection versus 30.1\% for the task learner, a task-minus-hard difference of $-1.3$ points (MCSE 0.52 points), with equal 97.1\% coverage. The study therefore supports the role of learning and information matching, not uniform superiority to the nearest conditional-moment construction.
+
+At these same two cells, the IPW ablation has 12.0\% and 8.1\% rejection, compared with 52.0\% and 30.1\% after augmentation. The paired gains are 40.0 and 22.0 points (MCSE 1.64 and 1.52 points). This is consistent with the weighted prediction-error identity in Proposition~\ref{prop:known_logging}; its general statement does not promise that every fitted $q$ improves efficiency. The archive reports all IPW coverage values, including its 91.5\% minimum in the 100-label, $\delta=10$ ordinary-IV cell, rather than reporting only its precision comparison.
+
+\emph{Dimension, proxy quality and selective observation.}
+For the widened proxy design with 193 instrument features, raising $M$ from 5,000 to 50,000 raises alignment from 0.204 to 0.732 and rejection from 0.2\% to 14.3\%; coverage is 99.3\% and 98.7\%. This is a wider data-generating signal and a finite-dictionary comparison, not proof that every growing-dimension sequence satisfies the theorem's rates. At 97 features and $M=50{,}000$, proxy reliabilities 0.4, 0.6 and 0.8 give rejection 6.7\%, 30.1\% and 40.6\%. Selection severities $\eta=0,0.6,0.9$ give rejection 44.4\%, 30.1\% and 11.2\%, even though mean alignment remains approximately 0.845. The latter contrast isolates the cost of selective observation after the identifying direction has been learned to comparable accuracy.
+
+\emph{Near-nominal coverage cannot certify the causal model.}
+The two direct-exclusion violations yield task coverage 95.5\% and 95.0\%, despite nonzero population drift. With $v_1$ and $\nu_v$ from Section~\ref{sec:binary_benchmark}, the population root shift of the full task and hard directions with coherent projected heads is
+$\tau_*-\tau_0= \frac{0.5(0.3)v_1\sqrt{n\rho}}{\sqrt J\,\delta\,\nu_v}.$
+Indeed, the direct effect contributes $0.5\kappa_D(0.3)v_1/\sqrt J$ to the score drift, while its slope is $\kappa_D^2\nu_v^2$; the range component is removed by the projected heads. The resulting roots are 1.7075 and 1.5622 rather than 1.5. The finite-sample uncertainty and conservative variance can conceal this violation. These cases demonstrate why coverage and diagnostics do not replace the causal measurement assumptions.
+
+
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llrrrrrrrr}
+\caption{All nonlinear-study cells: coverage percentages. Parentheses contain Monte Carlo standard errors in percentage points for the task and hard-SMD procedures.}\label{tab:nonlinear_all}\\
+\toprule Cell & Design & $J$ & Labels & $\delta$ & $M/n$ & Task (MCSE) & Hard (MCSE) & Linear & Half\\\midrule\endfirsthead
+\toprule Cell & Design & $J$ & Labels & $\delta$ & $M/n$ & Task (MCSE) & Hard (MCSE) & Linear & Half\\\midrule\endhead
+N00 & IV & 16 & 100 & 0 & 1 & 99.8 (0.14) & 99.8 (0.14) & 100.0 & 99.8\\
+N01 & IV & 16 & 100 & 0 & 10 & 99.7 (0.17) & 99.8 (0.14) & 100.0 & 100.0\\
+N02 & IV & 16 & 100 & 3 & 1 & 97.2 (0.52) & 97.2 (0.52) & 98.9 & 97.3\\
+N03 & IV & 16 & 100 & 3 & 10 & 96.5 (0.58) & 96.4 (0.59) & 97.1 & 95.4\\
+N04 & IV & 16 & 100 & 10 & 1 & 95.8 (0.63) & 95.8 (0.63) & 97.1 & 95.6\\
+N05 & IV & 16 & 100 & 10 & 10 & 96.3 (0.60) & 96.3 (0.60) & 95.8 & 95.1\\
+N06 & IV & 16 & 500 & 0 & 1 & 99.4 (0.24) & 99.4 (0.24) & 99.8 & 99.4\\
+N07 & IV & 16 & 500 & 0 & 10 & 99.8 (0.14) & 99.8 (0.14) & 99.8 & 99.6\\
+N08 & IV & 16 & 500 & 3 & 1 & 98.3 (0.41) & 98.4 (0.40) & 99.1 & 99.0\\
+N09 & IV & 16 & 500 & 3 & 10 & 96.1 (0.61) & 96.0 (0.62) & 97.9 & 96.1\\
+N10 & IV & 16 & 500 & 10 & 1 & 95.8 (0.63) & 95.8 (0.63) & 97.8 & 95.9\\
+N11 & IV & 16 & 500 & 10 & 10 & 95.1 (0.68) & 95.1 (0.68) & 95.2 & 94.7\\
+N12 & Proxy & 16 & 100 & 0 & 1 & 99.6 (0.20) & 99.6 (0.20) & 99.7 & 99.8\\
+N13 & Proxy & 16 & 100 & 0 & 10 & 99.8 (0.14) & 99.9 (0.10) & 99.9 & 99.9\\
+N14 & Proxy & 16 & 100 & 3 & 1 & 99.1 (0.30) & 99.4 (0.24) & 99.1 & 98.1\\
+N15 & Proxy & 16 & 100 & 3 & 10 & 97.1 (0.53) & 97.2 (0.52) & 97.5 & 96.8\\
+N16 & Proxy & 16 & 100 & 10 & 1 & 98.1 (0.43) & 98.4 (0.40) & 97.5 & 98.4\\
+N17 & Proxy & 16 & 100 & 10 & 10 & 96.5 (0.58) & 96.4 (0.59) & 96.0 & 97.3\\
+N18 & Proxy & 16 & 500 & 0 & 1 & 99.6 (0.20) & 99.8 (0.14) & 100.0 & 99.9\\
+N19 & Proxy & 16 & 500 & 0 & 10 & 99.8 (0.14) & 99.8 (0.14) & 99.9 & 99.7\\
+N20 & Proxy & 16 & 500 & 3 & 1 & 99.4 (0.24) & 99.6 (0.20) & 99.9 & 99.5\\
+N21 & Proxy & 16 & 500 & 3 & 10 & 97.1 (0.53) & 97.1 (0.53) & 98.3 & 97.0\\
+N22 & Proxy & 16 & 500 & 10 & 1 & 97.9 (0.45) & 98.5 (0.38) & 98.1 & 98.3\\
+N23 & Proxy & 16 & 500 & 10 & 10 & 96.1 (0.61) & 96.3 (0.60) & 96.8 & 96.5\\
+N24 & Failure & 16 & 500 & 3 & 10 & 95.5 (0.66) & 96.0 (0.62) & 89.5 & 95.3\\
+N25 & Failure & 16 & 500 & 10 & 10 & 95.0 (0.69) & 95.4 (0.66) & 76.7 & 94.9\\
+N26 & Proxy & 32 & 500 & 3 & 1 & 99.3 (0.26) & 99.6 (0.20) & 99.7 & 99.5\\
+N27 & Proxy & 32 & 500 & 3 & 10 & 98.7 (0.36) & 98.7 (0.36) & 98.8 & 98.5\\
+N28 & Proxy & 16 & 500 & 3 & 10 & 98.5 (0.38) & 99.4 (0.24) & 99.3 & 98.6\\
+N29 & Proxy & 16 & 500 & 3 & 10 & 96.4 (0.59) & 96.3 (0.60) & 98.2 & 97.4\\
+N30 & Proxy & 16 & 500 & 3 & 10 & 96.7 (0.56) & 96.6 (0.57) & 98.5 & 96.8\\
+N31 & Proxy & 16 & 500 & 3 & 10 & 98.0 (0.44) & 97.7 (0.47) & 98.9 & 98.5\\
+\bottomrule\end{longtable}
+
+\begin{longtable}{lrrrr}
+\caption{Remaining coverage comparisons for every nonlinear cell (percent). Evaluation-only variance uses the same fitted task score; Prediction removes the instrument leakage penalty; IPW sets $q=0$. The raw-cue DML comparison is restricted to its conditional-IV design.}\label{tab:nonlinear_ablations}\\
+\toprule Cell & Evaluation only & Prediction & IPW & DML cue\\\midrule\endfirsthead
+\toprule Cell & Evaluation only & Prediction & IPW & DML cue\\\midrule\endhead
+N00 & 95.7 & 96.3 & 99.8 & 95.9\\
+N01 & 96.0 & 94.8 & 99.7 & 95.5\\
+N02 & 95.5 & 94.7 & 95.9 & 95.6\\
+N03 & 96.2 & 95.7 & 94.7 & 96.3\\
+N04 & 95.2 & 94.2 & 91.5 & 95.6\\
+N05 & 96.1 & 96.0 & 92.2 & 95.2\\
+N06 & 94.3 & 94.5 & 99.8 & 96.0\\
+N07 & 95.1 & 95.7 & 99.4 & 96.1\\
+N08 & 94.8 & 95.0 & 98.5 & 95.1\\
+N09 & 94.7 & 94.3 & 95.8 & 94.6\\
+N10 & 94.2 & 95.6 & 95.5 & 95.6\\
+N11 & 94.9 & 94.6 & 94.6 & 95.0\\
+N12 & 91.2 & 97.1 & 99.9 & --\\
+N13 & 93.7 & 96.2 & 99.7 & --\\
+N14 & 94.3 & 96.2 & 98.7 & --\\
+N15 & 95.7 & 96.6 & 96.3 & --\\
+N16 & 95.1 & 96.8 & 95.5 & --\\
+N17 & 95.2 & 97.6 & 92.8 & --\\
+N18 & 90.7 & 93.1 & 99.7 & --\\
+N19 & 94.2 & 95.2 & 99.7 & --\\
+N20 & 92.0 & 92.9 & 99.5 & --\\
+N21 & 93.9 & 95.9 & 97.4 & --\\
+N22 & 93.2 & 94.2 & 98.1 & --\\
+N23 & 94.2 & 96.3 & 96.5 & --\\
+N24 & 91.2 & 94.9 & 98.1 & --\\
+N25 & 93.0 & 95.0 & 97.1 & --\\
+N26 & 87.7 & 88.7 & 99.4 & --\\
+N27 & 95.9 & 96.7 & 97.6 & --\\
+N28 & 93.1 & 97.6 & 99.1 & --\\
+N29 & 95.0 & 95.1 & 96.3 & --\\
+N30 & 94.5 & 96.1 & 96.4 & --\\
+N31 & 95.3 & 96.0 & 98.3 & --\\
+\bottomrule\end{longtable}
+
+\endgroup
+
+N00--N23 are the full baseline factorial. N24--N25 add the direct exclusion violation; N26--N27 use $J=32$; N28--N29 change $r_C$ to 0.4 and 0.8; N30--N31 change $\eta$ to 0 and 0.9. ``Linear'' and ``Half'' are the declared smaller task dictionaries. Every coverage estimate, its Monte Carlo uncertainty, rejection rate, geometry and replication record is included in the companion archive.
+
+\paragraph{Complete Results and Reproduction}
+{\scriptsize
+\begin{longtable}{@{}rllrrrrrrr@{}}
+\caption{Complete masking results. Coverage percentages; $B$ denotes Bernstein and $G$ Gaussian. Gaussian width is the median for learned $q$.}\label{tab:allcriteo}\\
+\toprule $M$/1000 & Direction & Outcome & $\eta$ & Labels & $B_q/B_0$ & $G_q$ & $G_0$ & $G_q$ width & $0$ fallback\\\midrule\endfirsthead
+\toprule $M$/1000 & Direction & Outcome & $\eta$ & Labels & $B_q/B_0$ & $G_q$ & $G_0$ & $G_q$ width & $0$ fallback\\\midrule\endhead
+\bottomrule\endfoot
+200 & Hard SMD & Conv. & 0.0 & 1,000 & 100/100 & 94.5 & 96.0 & 0.3403 & 6.1 \\
+200 & Hard SMD & Conv. & 0.0 & 10,000 & 100/100 & 84.3 & 84.0 & 0.2231 & 0.0 \\
+200 & Hard SMD & Conv. & 0.0 & 100,000 & 100/100 & 94.2 & 94.4 & 0.0728 & 0.0 \\
+200 & Hard SMD & Conv. & 0.8 & 1,000 & 100/100 & 89.3 & 91.6 & 0.3245 & 17.9 \\
+200 & Hard SMD & Conv. & 0.8 & 10,000 & 100/100 & 86.0 & 86.2 & 0.2400 & 0.0 \\
+200 & Hard SMD & Conv. & 0.8 & 100,000 & 100/100 & 92.2 & 92.3 & 0.1173 & 0.0 \\
+200 & Hard SMD & Visit & 0.0 & 1,000 & 100/100 & 89.6 & 87.8 & 1.5505 & 0.0 \\
+200 & Hard SMD & Visit & 0.0 & 10,000 & 100/100 & 94.4 & 95.5 & 0.5230 & 0.0 \\
+200 & Hard SMD & Visit & 0.0 & 100,000 & 100/100 & 95.3 & 94.7 & 0.1586 & 0.0 \\
+200 & Hard SMD & Visit & 0.8 & 1,000 & 100/100 & 92.2 & 87.7 & 1.9324 & 0.0 \\
+200 & Hard SMD & Visit & 0.8 & 10,000 & 100/100 & 93.3 & 92.6 & 0.8024 & 0.0 \\
+200 & Hard SMD & Visit & 0.8 & 100,000 & 100/100 & 95.2 & 95.0 & 0.2543 & 0.0 \\
+200 & Prediction & Conv. & 0.0 & 1,000 & 100/100 & 77.6 & 82.5 & 2.5538 & 6.1 \\
+200 & Prediction & Conv. & 0.0 & 10,000 & 100/100 & 93.4 & 93.4 & 0.9226 & 0.0 \\
+200 & Prediction & Conv. & 0.0 & 100,000 & 100/100 & 94.4 & 94.7 & 0.2804 & 0.0 \\
+200 & Prediction & Conv. & 0.8 & 1,000 & 100/100 & 55.5 & 71.3 & 1.7439 & 17.9 \\
+200 & Prediction & Conv. & 0.8 & 10,000 & 100/100 & 91.1 & 90.3 & 1.4668 & 0.0 \\
+200 & Prediction & Conv. & 0.8 & 100,000 & 100/100 & 94.6 & 94.2 & 0.4726 & 0.0 \\
+200 & Prediction & Visit & 0.0 & 1,000 & 100/100 & 95.6 & 93.5 & 6.0854 & 0.0 \\
+200 & Prediction & Visit & 0.0 & 10,000 & 100/100 & 94.0 & 94.7 & 1.9459 & 0.0 \\
+200 & Prediction & Visit & 0.0 & 100,000 & 100/100 & 94.2 & 95.4 & 0.5868 & 0.0 \\
+200 & Prediction & Visit & 0.8 & 1,000 & 100/100 & 93.2 & 89.0 & 9.4544 & 0.0 \\
+200 & Prediction & Visit & 0.8 & 10,000 & 100/100 & 94.4 & 94.3 & 3.0729 & 0.0 \\
+200 & Prediction & Visit & 0.8 & 100,000 & 100/100 & 95.6 & 95.4 & 0.9601 & 0.0 \\
+200 & Soft base & Conv. & 0.0 & 1,000 & 100/100 & 94.8 & 96.4 & 0.3401 & 6.1 \\
+200 & Soft base & Conv. & 0.0 & 10,000 & 100/100 & 86.0 & 85.5 & 0.2226 & 0.0 \\
+200 & Soft base & Conv. & 0.0 & 100,000 & 100/100 & 94.0 & 94.3 & 0.0712 & 0.0 \\
+200 & Soft base & Conv. & 0.8 & 1,000 & 100/100 & 89.8 & 94.2 & 0.3422 & 17.9 \\
+200 & Soft base & Conv. & 0.8 & 10,000 & 100/100 & 84.8 & 85.3 & 0.2429 & 0.0 \\
+200 & Soft base & Conv. & 0.8 & 100,000 & 100/100 & 92.3 & 92.2 & 0.1122 & 0.0 \\
+200 & Soft base & Visit & 0.0 & 1,000 & 100/100 & 89.4 & 88.5 & 1.6019 & 0.0 \\
+200 & Soft base & Visit & 0.0 & 10,000 & 100/100 & 95.3 & 95.6 & 0.5289 & 0.0 \\
+200 & Soft base & Visit & 0.0 & 100,000 & 100/100 & 95.1 & 94.5 & 0.1603 & 0.0 \\
+200 & Soft base & Visit & 0.8 & 1,000 & 100/100 & 91.2 & 87.8 & 2.0275 & 0.0 \\
+200 & Soft base & Visit & 0.8 & 10,000 & 100/100 & 93.4 & 93.5 & 0.7877 & 0.0 \\
+200 & Soft base & Visit & 0.8 & 100,000 & 100/100 & 95.2 & 95.0 & 0.2485 & 0.0 \\
+200 & Soft nested & Conv. & 0.0 & 1,000 & 100/100 & 94.3 & 95.7 & 0.3510 & 6.1 \\
+200 & Soft nested & Conv. & 0.0 & 10,000 & 100/100 & 84.8 & 84.4 & 0.2241 & 0.0 \\
+200 & Soft nested & Conv. & 0.0 & 100,000 & 100/100 & 94.3 & 94.5 & 0.0729 & 0.0 \\
+200 & Soft nested & Conv. & 0.8 & 1,000 & 100/100 & 88.9 & 90.9 & 0.3303 & 17.9 \\
+200 & Soft nested & Conv. & 0.8 & 10,000 & 100/100 & 87.3 & 87.4 & 0.2459 & 0.0 \\
+200 & Soft nested & Conv. & 0.8 & 100,000 & 100/100 & 92.2 & 92.4 & 0.1177 & 0.0 \\
+200 & Soft nested & Visit & 0.0 & 1,000 & 100/100 & 89.9 & 87.9 & 1.5551 & 0.0 \\
+200 & Soft nested & Visit & 0.0 & 10,000 & 100/100 & 94.5 & 95.3 & 0.5239 & 0.0 \\
+200 & Soft nested & Visit & 0.0 & 100,000 & 100/100 & 95.1 & 94.7 & 0.1589 & 0.0 \\
+200 & Soft nested & Visit & 0.8 & 1,000 & 100/100 & 92.4 & 88.8 & 1.9448 & 0.0 \\
+200 & Soft nested & Visit & 0.8 & 10,000 & 100/100 & 93.4 & 93.0 & 0.8044 & 0.0 \\
+200 & Soft nested & Visit & 0.8 & 100,000 & 100/100 & 95.4 & 94.9 & 0.2549 & 0.0 \\
+2000 & Hard SMD & Conv. & 0.0 & 1,000 & 100/100 & 94.7 & 96.0 & 0.3399 & 6.1 \\
+2000 & Hard SMD & Conv. & 0.0 & 10,000 & 100/100 & 84.0 & 83.3 & 0.2262 & 0.0 \\
+2000 & Hard SMD & Conv. & 0.0 & 100,000 & 100/100 & 94.4 & 94.0 & 0.0737 & 0.0 \\
+2000 & Hard SMD & Conv. & 0.8 & 1,000 & 100/100 & 90.4 & 92.4 & 0.3282 & 17.9 \\
+2000 & Hard SMD & Conv. & 0.8 & 10,000 & 100/100 & 83.5 & 84.0 & 0.2378 & 0.0 \\
+2000 & Hard SMD & Conv. & 0.8 & 100,000 & 100/100 & 91.9 & 91.6 & 0.1188 & 0.0 \\
+2000 & Hard SMD & Visit & 0.0 & 1,000 & 100/100 & 89.4 & 87.2 & 1.5717 & 0.0 \\
+2000 & Hard SMD & Visit & 0.0 & 10,000 & 100/100 & 94.5 & 95.5 & 0.5262 & 0.0 \\
+2000 & Hard SMD & Visit & 0.0 & 100,000 & 100/100 & 95.2 & 94.5 & 0.1597 & 0.0 \\
+2000 & Hard SMD & Visit & 0.8 & 1,000 & 100/100 & 91.4 & 86.8 & 1.9208 & 0.0 \\
+2000 & Hard SMD & Visit & 0.8 & 10,000 & 100/100 & 92.7 & 92.1 & 0.8038 & 0.0 \\
+2000 & Hard SMD & Visit & 0.8 & 100,000 & 100/100 & 95.0 & 94.6 & 0.2553 & 0.0 \\
+2000 & Prediction & Conv. & 0.0 & 1,000 & 100/100 & 78.0 & 82.8 & 2.2457 & 6.1 \\
+2000 & Prediction & Conv. & 0.0 & 10,000 & 100/100 & 93.2 & 93.3 & 0.8011 & 0.0 \\
+2000 & Prediction & Conv. & 0.0 & 100,000 & 100/100 & 94.3 & 94.6 & 0.2438 & 0.0 \\
+2000 & Prediction & Conv. & 0.8 & 1,000 & 100/100 & 56.2 & 72.9 & 1.5473 & 17.9 \\
+2000 & Prediction & Conv. & 0.8 & 10,000 & 100/100 & 91.1 & 90.1 & 1.2829 & 0.0 \\
+2000 & Prediction & Conv. & 0.8 & 100,000 & 100/100 & 94.6 & 94.0 & 0.4103 & 0.0 \\
+2000 & Prediction & Visit & 0.0 & 1,000 & 100/100 & 95.6 & 93.3 & 5.2757 & 0.0 \\
+2000 & Prediction & Visit & 0.0 & 10,000 & 100/100 & 94.0 & 94.8 & 1.6826 & 0.0 \\
+2000 & Prediction & Visit & 0.0 & 100,000 & 100/100 & 94.0 & 95.5 & 0.5072 & 0.0 \\
+2000 & Prediction & Visit & 0.8 & 1,000 & 100/100 & 93.1 & 89.6 & 8.1474 & 0.0 \\
+2000 & Prediction & Visit & 0.8 & 10,000 & 100/100 & 94.6 & 94.3 & 2.6533 & 0.0 \\
+2000 & Prediction & Visit & 0.8 & 100,000 & 100/100 & 95.3 & 95.2 & 0.8282 & 0.0 \\
+2000 & Soft base & Conv. & 0.0 & 1,000 & 100/100 & 94.5 & 96.4 & 0.3280 & 6.1 \\
+2000 & Soft base & Conv. & 0.0 & 10,000 & 100/100 & 85.7 & 84.7 & 0.2227 & 0.0 \\
+2000 & Soft base & Conv. & 0.0 & 100,000 & 100/100 & 93.9 & 94.1 & 0.0712 & 0.0 \\
+2000 & Soft base & Conv. & 0.8 & 1,000 & 100/100 & 91.1 & 94.6 & 0.3384 & 17.9 \\
+2000 & Soft base & Conv. & 0.8 & 10,000 & 100/100 & 83.0 & 83.4 & 0.2405 & 0.0 \\
+2000 & Soft base & Conv. & 0.8 & 100,000 & 100/100 & 92.3 & 92.1 & 0.1120 & 0.0 \\
+2000 & Soft base & Visit & 0.0 & 1,000 & 100/100 & 89.4 & 87.8 & 1.6087 & 0.0 \\
+2000 & Soft base & Visit & 0.0 & 10,000 & 100/100 & 95.1 & 95.5 & 0.5298 & 0.0 \\
+2000 & Soft base & Visit & 0.0 & 100,000 & 100/100 & 95.3 & 94.1 & 0.1606 & 0.0 \\
+2000 & Soft base & Visit & 0.8 & 1,000 & 100/100 & 90.8 & 86.4 & 2.0366 & 0.0 \\
+2000 & Soft base & Visit & 0.8 & 10,000 & 100/100 & 93.7 & 93.4 & 0.7906 & 0.0 \\
+2000 & Soft base & Visit & 0.8 & 100,000 & 100/100 & 95.2 & 94.8 & 0.2491 & 0.0 \\
+2000 & Soft nested & Conv. & 0.0 & 1,000 & 100/100 & 94.7 & 96.0 & 0.3430 & 6.1 \\
+2000 & Soft nested & Conv. & 0.0 & 10,000 & 100/100 & 84.2 & 83.7 & 0.2264 & 0.0 \\
+2000 & Soft nested & Conv. & 0.0 & 100,000 & 100/100 & 94.4 & 94.0 & 0.0738 & 0.0 \\
+2000 & Soft nested & Conv. & 0.8 & 1,000 & 100/100 & 90.1 & 92.1 & 0.3316 & 17.9 \\
+2000 & Soft nested & Conv. & 0.8 & 10,000 & 100/100 & 84.0 & 84.6 & 0.2390 & 0.0 \\
+2000 & Soft nested & Conv. & 0.8 & 100,000 & 100/100 & 91.8 & 91.6 & 0.1188 & 0.0 \\
+2000 & Soft nested & Visit & 0.0 & 1,000 & 100/100 & 89.4 & 87.3 & 1.5722 & 0.0 \\
+2000 & Soft nested & Visit & 0.0 & 10,000 & 100/100 & 94.5 & 95.5 & 0.5263 & 0.0 \\
+2000 & Soft nested & Visit & 0.0 & 100,000 & 100/100 & 95.2 & 94.6 & 0.1597 & 0.0 \\
+2000 & Soft nested & Visit & 0.8 & 1,000 & 100/100 & 91.7 & 87.0 & 1.9262 & 0.0 \\
+2000 & Soft nested & Visit & 0.8 & 10,000 & 100/100 & 92.9 & 92.4 & 0.8043 & 0.0 \\
+2000 & Soft nested & Visit & 0.8 & 100,000 & 100/100 & 95.0 & 94.6 & 0.2554 & 0.0 \\
+\end{longtable}}
+
+The paired file supplies coverage differences and their standard errors for every setting. The reference file supplies exact mask variances, Lyapunov ratios and relative variance-estimator variances. The fit ledger supplies every numerical gate, training count and solver residual. No failed fit, zero-positive replication or nonpositive variance is dropped.
+
+Download the pinned publisher file identified in \path{application/download_metadata.json}; verify its SHA256. From the source-package root, run
+\begin{verbatim}
+python application/validate_pipeline.py
+python application/validate_application.py
+python application/run_criteo.py prepare --data /path/to/file.csv.gz \
+  --cache /path/to/private_cache
+python application/run_criteo.py fit --cache /path/to/private_cache
+python application/run_criteo.py evaluate --cache /path/to/private_cache
+python application/analyze_results.py
+python application/figures_tables.py
+python build.py
+\end{verbatim}
+The data publisher is Criteo; the documented source license is CC BY-NC-SA 4.0. Raw third-party records, cached held-out outcomes and record-level predictions are not redistributed. The package includes fitted coefficients, calibration, code, protocols, hashes, complete replication summaries and the synchronized mathematical and application proofs.
+
+\paragraph{Detailed Interpretation of the Complete Results}
+\emph{Completed run.}
+All eight direction fits passed the frozen Gram gates; the smallest recorded instrument-Gram eigenvalue was $7.91\times10^{-6}$, above the $10^{-8}$ threshold. I completed 192 cells with 1,000 matched remasks each, totaling 192,000 method evaluations. No fit was replaced, retuned or omitted. Outcome and bridge training used 10,008 and 9,936 observed labels, respectively. These contained only 24 and 25 conversions, compared with 448 and 461 visits.
+
+\emph{Finite-sample protection and its precision cost.}
+The nominal 95\% Bernstein sets covered their own fixed references in all 1,000 repetitions in every cell. Each cell's pointwise 95\% Wilson interval is approximately $[99.62,100]\%$; this observation does not establish population coverage equal to one. The finite-sample theorem gives coverage at least 95\% under the declared masking design. All 192,000 Bernstein sets were bounded intervals because every fixed-reference slope was nonzero. They were often wide: for the nested soft direction at $M=2,000,000$, the conversion width was 8.035 with 1,000 uniform labels and 16.735 with selective labels. At 100,000 labels these widths fell to .576 and .945. These are widths for finite-release moment roots, not probability-effect intervals; they are not truncated to $[-1,1]$.
+
+\emph{Gaussian calibration can fail despite many logged records.}
+Gaussian coverage ranged from 55.5\% to 96.4\% across the complete grid. The lowest value was the prediction direction with $M=200,000$, learned $q$, conversion, $\eta=.8$ and 1,000 expected labels; its pointwise Wilson interval was $[52.4,58.6]\%$. This is a substantial calibration failure. It is consistent with non-negligible relative-moment diagnostics, not evidence against the conditional Bernstein guarantee.
+
+\begin{center}\small\begin{tabular}{@{}llrrrr@{}}\toprule
+Outcome & Labels & $G_q$ range & $G_0$ range & Mean positives & Zero-pos. (\%)\\\midrule
+Conversion & 1,000 & 55.5--94.8 & 71.3--96.4 & 1.7--2.7 & 6.1--17.9 \\
+Conversion & 10,000 & 83.0--93.4 & 83.3--93.4 & 17.0--28.0 & 0.0--0.0 \\
+Conversion & 100,000 & 91.8--94.6 & 91.6--94.7 & 168.9--280.5 & 0.0--0.0 \\
+Visit & 1,000 & 89.4--95.6 & 86.4--93.5 & 30.8--47.4 & 0.0--0.0 \\
+Visit & 10,000 & 92.7--95.3 & 92.1--95.6 & 308.3--472.7 & 0.0--0.0 \\
+Visit & 100,000 & 94.0--95.6 & 94.1--95.5 & 3073.3--4720.7 & 0.0--0.0 \\
+\bottomrule\end{tabular}
+\end{center}
+\noindent In the table, coverage ranges run over both training budgets, all directions and both selection settings. $G_q$ uses learned augmentation; $G_0$ sets $q=0$. Positive counts and zero-positive rates vary only with outcome and masking setting.
+
+At 1,000 expected labels, conversions averaged 2.740 positives under uniform masking and 1.654 under selective masking. No conversion was observed in 6.1\% and 17.9\% of those replications. The zero-$q$ variance estimate then vanished, producing the prescribed whole-line fallback. There were 1,920 such method evaluations, all retained: eight fitted directions multiply the same 61 and 179 zero-positive masks. These are 240 distinct masks, not 1,920 independent events. The remaining 190,080 Gaussian sets were intervals; no other geometries occurred. Learned $q$ produced no zero-variance fallback, but a positive variance estimate alone did not ensure reliable Gaussian calibration.
+
+The nested soft direction illustrates why nominal label counts are insufficient. For conversion with 10,000 uniform labels and $M=2,000,000$, learned-$q$ Gaussian coverage was 84.2\%; at 100,000 labels it was 94.4\%. Under selective masking the corresponding values were 84.0\% and 91.8\%. Its conversion Lyapunov ratios at 1,000 labels were 2.12 and 3.71, and the relative variances of the variance estimator were 5.64 and 18.18. At 100,000 labels the respective pairs fell to .184/.353 and .051/.177. These are finite-array diagnostics, not universal thresholds guaranteeing a particular approximation error. Coverage need not improve monotonically at the smallest budgets.
+
+\emph{Paired augmentation comparisons.}
+Holding the learned direction and bridge heads fixed makes the $q$ versus zero-$q$ comparison target-preserving. For visits with the nested soft direction and $M=2,000,000$, learned augmentation reduced mean Gaussian width by 13.6--17.9\% across the six masking settings, with all pairs finite. Its exact conditional variance at 100,000 uniform labels was $1.137\times10^{-9}$ versus $1.667\times10^{-9}$ for zero augmentation, a 31.8\% reduction. This improvement does not establish universally reliable coverage: at 1,000 uniform labels, coverage rose from 87.3\% to 89.4\%, a paired difference of 2.1 percentage points with Monte Carlo standard error .67 points. At 100,000 uniform labels it was 95.2\% versus 94.6\%, a difference of .6 points with standard error .55 points.
+
+Conversion gains were much smaller. At 100,000 uniform labels, mean Gaussian width decreased by 2.8\% and the exact variance by 5.6\%. At 1,000 selective labels, zero augmentation has whole-line fallbacks, so its unconditional mean width is infinite; a finite-pair width comparison is explicitly conditional and cannot be advertised as an unconditional efficiency gain. The complete paired file reports the finite-pair counts, width contrasts and coverage standard errors for every setting.
+
+\begin{center}\small\begin{tabular}{@{}llrrrrr@{}}\toprule
+Outcome & $\eta$ & Labels & Gauss. $q$ & Gauss. $0$ & $B$ width $q$ & $G$ width $q$\\\midrule
+Conversion & 0.0 & 1,000 & 94.7 & 96.0 & 8.035 & 0.343 \\
+Conversion & 0.0 & 10,000 & 84.2 & 83.7 & 2.047 & 0.226 \\
+Conversion & 0.0 & 100,000 & 94.4 & 94.0 & 0.576 & 0.074 \\
+Conversion & 0.8 & 1,000 & 90.1 & 92.1 & 16.735 & 0.332 \\
+Conversion & 0.8 & 10,000 & 84.0 & 84.6 & 3.508 & 0.239 \\
+Conversion & 0.8 & 100,000 & 91.8 & 91.6 & 0.945 & 0.119 \\
+Visit & 0.0 & 1,000 & 89.4 & 87.3 & 6.665 & 1.572 \\
+Visit & 0.0 & 10,000 & 94.5 & 95.5 & 1.747 & 0.526 \\
+Visit & 0.0 & 100,000 & 95.2 & 94.6 & 0.496 & 0.160 \\
+Visit & 0.8 & 1,000 & 91.7 & 87.0 & 13.519 & 1.926 \\
+Visit & 0.8 & 10,000 & 92.9 & 92.4 & 2.946 & 0.804 \\
+Visit & 0.8 & 100,000 & 95.0 & 94.6 & 0.806 & 0.255 \\
+\bottomrule\end{tabular}
+\end{center}
+\noindent Compact display of the nested soft direction at $M=2,000,000$. Coverage is in percent. $B$ and $G$ denote Bernstein and Gaussian interval widths; the latter are medians. Bernstein coverage is 100\% in all displayed cells. This display choice does not replace the complete all-method tables or imply that directions share a causal target.
+
+Figure~\ref{m-fig:application_coverage} in the main paper shows the selected coverage curves.
+
+\emph{Computation and interpretation.}
+On the recorded single-threaded environment, verified data preparation took 25.25 seconds, calibration/fitting/evaluation-prediction generation 19.74 seconds, and the complete remasking/reference-diagnostic run 143.62 seconds. Peak resident memory across these separate processes was 1,995.86 MiB. These are one-run, machine-specific measurements, including actual rows and file access; they are not a production throughput guarantee. Selected-label sparse accumulation agreed with full-array inference checks to at most $2.0\times10^{-16}$ in the real-data checks.
+
+The experiment demonstrates executable log-scale learning and the distinction between valid finite-sample protection and useful interval width. It also exposes a concrete failure of unqualified Gaussian inference for rare, unevenly weighted positive outcomes. The public-release evidence complements the earlier controlled proxy/weak-instrument experiments. It does not turn the released advertising records into a certified population causal design or support a universal ordering of the learned directions.
+
+\subsection{Complete Joint-Estimator Results}\label{sec:stage6_results}
+\emph{Complete accounting.}
+The frozen MAR, rich-MNAR, and projection families retain, respectively,
+252,000, 122,000, and 22,500 method evaluations. No replication is omitted.
+The corresponding failure counts are 26,233, 4,583, and zero. Failures are
+method evaluations, not independent datasets: methods can share a failed
+required component. The full-cell tables below show percentages; finite
+width is its median conditional on a bounded nonempty set, while
+Cov.$\mid$OK conditions on successful computation. All other components,
+Wilson limits, paired MCSEs, actual-count means, moment variance diagnostics,
+root errors, and failure reasons are in the machine-readable summaries.
+
+\emph{MAR evidence.}
+Full-system coverage is 93.4--96.5\% over the primary grid and
+93.4--98.3\% over the complete grid. Every recorded failure is a global
+relative-propensity-domain failure. There are 5,169 for each of the five
+shared-pipeline methods and 388 for the full-covariate comparator. In G28,
+the full-system method fails in 650 of 1,000 repetitions; the apparent
+98.3\% coverage therefore cannot be presented as an accuracy gain.
+The same-fit correction ablations differ little in the primary grid.
+For G08, full versus direct-anchor coverage differs by 0.0 percentage
+points (paired MCSE .14), and full versus dual-only by .2 points
+(MCSE .20). Full versus full-covariate differs by $-.1$ points (MCSE .46).
+All 1,000 G08 pairs are bounded; full-system mean width exceeds the
+comparator by .0106. In G04, the full-system minus full-covariate rejection
+difference at 2.5 is $-18.3$ points; whole-line fallbacks are a material
+part of this power cost. Conditional finite-pair width differences do not
+remove that cost.
+
+\emph{MNAR identification and learning.}
+The population model checks verify the bridge and causal centering at every
+declared cell, shadow exclusion at every nonviolating cell, the nonunique
+calibration kernel, and invariance of the recovered outcome functionals.
+They establish that the empirical difficulty is not caused by silently
+assuming unique selection identification. Distance to the physical weight
+can persist even for another valid calibration solution; it is not itself
+a measure of target-identification failure.
+
+Joint primary-grid coverage ranges from 57.6\% (R08; Wilson interval
+$[54.51,60.63]\%$) to 88.3\% (R07). R12 gives 82.0\%
+($[79.50,84.26]\%$), against 93.9\% for sequential fitting. The coupled
+objective decreases recovery residuals in this comparison but does not
+make the normalized population drift negligible. At R12 its RMS is 1.04,
+and the evaluated studentized moment has empirical standard deviation
+1.44. The estimated/exact conditional variance ratio averages 1.0007.
+An oracle removal of exact fitted drift yields 94.6\% coverage in R12 and
+93.2--95.8\% over the primary grid. These post-confirmatory calculations
+use the same complete replication records, without new sampling or
+changes to the feasible estimator.
+
+The two methods reverse their coverage ordering at weaker recovery: R11
+has 78.5\% joint and 59.1\% sequential coverage, a paired difference of
+19.4 points (MCSE 1.63). At strong recovery in R12 the joint-minus-sequential
+difference is $-11.9$ points (MCSE 1.15). A favorable paired contrast is not
+sufficient when both methods undercover. The MAR control R18 gives
+95.1\% for the MAR diagnostic, 90.2\% for sequential MNAR fitting, and
+70.1\% for the joint fit. This control does not validate using MAR under
+the other outcome-dependent observation laws.
+
+All rich-law failures arise at the recovery-critic Gram gate. Each of
+joint, sequential, oracle-weight, and uncentered-variance methods has
+1,139 failures; the compressed-channel method has 27 across its two cells.
+At eight strata (R21), 872 failures explain most of the joint method's
+96.9\% unconditional coverage. Its 128 successful fits cover only 75.8\%.
+The same data contain approximately 32,002 total labels on average;
+local support occupancy, not merely the global count, controls this gate.
+
+Keeping roughly 8,000 total expected labels while changing record count
+gives joint coverage 79.8\%, 75.4\%, and 80.0\% in R06, R13, and R14.
+Increasing only the weight-training budget from 5,000 to 80,000 records
+gives 63.7\% and 81.1\% in R23 and R24; this improvement remains below
+nominal. Raw-channel retention is not a universal finite-sample ranking:
+in R15, raw joint coverage 76.2\% is below compressed joint coverage
+84.7\%, but neither is calibrated. At completely uninformative compression
+(R16), the corresponding values are 77.6\% and 76.2\%. These are stress
+tests, not evidence that a discarded identification channel can be
+recovered by an encoder. The zero-recovery and shadow-violation cells
+are outside the corresponding regular-score identifying conditions.
+
+Response-count centering is retained in the primary estimator. Its
+same-fit variance ablation has nearly identical coverage in this grid;
+for example R12 is 82.0\% for both. The empirical results do not establish
+a sizeable practical benefit from that component. They do establish that
+count-corrected evaluation variance alone is insufficient.
+
+\emph{Set-valued inference.}
+Both confidence projections contain the whole identified set in every
+replication. Hoeffding sets are always $\Theta$; exact-binomial sets are
+$\Theta$ in 7,498/7,500. The two narrower exact-binomial results occur in
+the largest-sample cell P15, where the full-space frequency is still
+99.6\%. Median width is three throughout. No solver failure is omitted;
+endpoint dual certificates and certified-empty branches are counted.
+Zero-radius plug-in projection is not a confidence procedure: its
+parameter coverage spans 10.6--72.4\%, and its whole-set containment can
+be still lower in unidentified cells. These results require sharper
+confidence regions before a practical precision claim.
+
+\emph{Computational evidence and interpretation.}
+Fresh single-threaded processes with separate diagnostic seeds generate
+actual MAR records and fit all six pipelines. At 240,000 total records,
+median time is .629 seconds and maximum peak resident memory 342.98 MiB
+across three runs. At 60,000 records, median time is .171 seconds and
+maximum memory 135.89 MiB; one run has five prescribed domain failures,
+which are retained rather than replaced for timing. Interpreter startup
+is excluded. These are environment-specific measurements, not production
+throughput guarantees. The finite-alphabet MNAR engine operates on exact
+sufficient counts and is not evidence of raw high-dimensional log-scale
+processing speed.
+
+The new evidence supports executable implementation and transparent
+failure diagnosis. It does not establish uniform empirical superiority,
+reliable plug-in MNAR inference, a practically sharp confidence projection,
+or attainment of a semiparametric efficiency bound. The subsequent frozen
+affine-recovery results (p.~\pageref{sec:complete_rich_law}) and pooled-channel
+results (Table~\ref{tab:stage8_full}) evaluate the separate revised procedures;
+these original joint-learner results remain part of the evidence.
+
+\paragraph{All MAR Cells and Methods}
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{lrrrrrr}
+\toprule Cell & Regime & $n$ & $\rho$ & $M$ & $K$ & Strength\\\midrule\endhead
+G01 & Q & 10000 & 0.100 & 20000 & 10 & zero\\
+G02 & Q & 10000 & 0.100 & 20000 & 10 & local1\\
+G03 & Q & 10000 & 0.100 & 20000 & 10 & local4\\
+G04 & Q & 10000 & 0.100 & 20000 & 10 & fixed\\
+G05 & Q & 40000 & 0.100 & 80000 & 12 & zero\\
+G06 & Q & 40000 & 0.100 & 80000 & 12 & local1\\
+G07 & Q & 40000 & 0.100 & 80000 & 12 & local4\\
+G08 & Q & 40000 & 0.100 & 80000 & 12 & fixed\\
+G09 & L & 10000 & 0.100 & 20000 & 10 & zero\\
+G10 & L & 10000 & 0.100 & 20000 & 10 & local1\\
+G11 & L & 10000 & 0.100 & 20000 & 10 & local4\\
+G12 & L & 10000 & 0.100 & 20000 & 10 & fixed\\
+G13 & L & 40000 & 0.100 & 80000 & 12 & zero\\
+G14 & L & 40000 & 0.100 & 80000 & 12 & local1\\
+G15 & L & 40000 & 0.100 & 80000 & 12 & local4\\
+G16 & L & 40000 & 0.100 & 80000 & 12 & fixed\\
+G17 & P & 10000 & 0.100 & 20000 & 10 & zero\\
+G18 & P & 10000 & 0.100 & 20000 & 10 & local1\\
+G19 & P & 10000 & 0.100 & 20000 & 10 & local4\\
+G20 & P & 10000 & 0.100 & 20000 & 10 & fixed\\
+G21 & P & 40000 & 0.100 & 80000 & 12 & zero\\
+G22 & P & 40000 & 0.100 & 80000 & 12 & local1\\
+G23 & P & 40000 & 0.100 & 80000 & 12 & local4\\
+G24 & P & 40000 & 0.100 & 80000 & 12 & fixed\\
+G25 & Q & 10000 & 0.100 & 5000 & 10 & local4\\
+G26 & Q & 10000 & 0.100 & 80000 & 10 & local4\\
+G27 & Q & 10000 & 0.100 & 20000 & 6 & local4\\
+G28 & Q & 10000 & 0.100 & 20000 & 14 & local4\\
+G29 & Q & 2500 & 0.400 & 5000 & 10 & local4\\
+G30 & Q & 40000 & 0.025 & 80000 & 10 & local4\\
+G31 & L & 10000 & 0.100 & 5000 & 10 & local4\\
+G32 & L & 10000 & 0.100 & 80000 & 10 & local4\\
+G33 & L & 10000 & 0.100 & 20000 & 6 & local4\\
+G34 & L & 10000 & 0.100 & 20000 & 14 & local4\\
+G35 & L & 2500 & 0.400 & 5000 & 10 & local4\\
+G36 & L & 40000 & 0.025 & 80000 & 10 & local4\\
+G37 & P & 10000 & 0.100 & 5000 & 10 & local4\\
+G38 & P & 10000 & 0.100 & 80000 & 10 & local4\\
+G39 & P & 10000 & 0.100 & 20000 & 6 & local4\\
+G40 & P & 10000 & 0.100 & 20000 & 14 & local4\\
+G41 & P & 2500 & 0.400 & 5000 & 10 & local4\\
+G42 & P & 40000 & 0.025 & 80000 & 10 & local4\\
+\bottomrule\end{longtable}\endgroup
+
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{lrrrrrr}
+\toprule Cell & Records & Train 1 & Train 2 & Train 3 & Eval. & Total labels\\\midrule\endhead
+G01 & 60000 & 674.3 & 673.9 & 673.6 & 673.3 & 2695.1\\
+G02 & 60000 & 673.3 & 673.6 & 672.9 & 673.9 & 2693.7\\
+G03 & 60000 & 673.5 & 673.8 & 673.4 & 673.1 & 2693.8\\
+G04 & 60000 & 673.2 & 673.1 & 672.2 & 673.0 & 2691.6\\
+G05 & 240000 & 2695.8 & 2692.9 & 2692.9 & 2692.6 & 10774.2\\
+G06 & 240000 & 2690.4 & 2691.8 & 2693.7 & 2693.5 & 10769.4\\
+G07 & 240000 & 2691.8 & 2693.9 & 2693.4 & 2693.7 & 10772.8\\
+G08 & 240000 & 2693.0 & 2696.9 & 2692.5 & 2694.1 & 10776.6\\
+G09 & 60000 & 640.2 & 640.5 & 639.7 & 638.6 & 2559.0\\
+G10 & 60000 & 639.7 & 640.2 & 640.5 & 639.7 & 2560.0\\
+G11 & 60000 & 639.3 & 639.6 & 640.9 & 640.8 & 2560.6\\
+G12 & 60000 & 641.1 & 639.0 & 639.5 & 639.0 & 2558.6\\
+G13 & 240000 & 2558.7 & 2560.5 & 2564.0 & 2559.9 & 10243.0\\
+G14 & 240000 & 2559.4 & 2559.2 & 2558.7 & 2560.1 & 10237.4\\
+G15 & 240000 & 2561.1 & 2560.0 & 2561.9 & 2559.5 & 10242.5\\
+G16 & 240000 & 2561.0 & 2558.3 & 2561.6 & 2560.6 & 10241.5\\
+G17 & 60000 & 639.9 & 639.4 & 640.1 & 639.7 & 2559.1\\
+G18 & 60000 & 640.8 & 639.8 & 640.4 & 639.8 & 2560.8\\
+G19 & 60000 & 639.8 & 640.5 & 640.1 & 640.3 & 2560.7\\
+G20 & 60000 & 639.3 & 640.6 & 639.6 & 639.6 & 2559.1\\
+G21 & 240000 & 2560.8 & 2555.7 & 2561.1 & 2560.2 & 10237.9\\
+G22 & 240000 & 2560.9 & 2558.5 & 2555.8 & 2561.2 & 10236.4\\
+G23 & 240000 & 2559.2 & 2560.4 & 2563.1 & 2560.5 & 10243.2\\
+G24 & 240000 & 2559.6 & 2560.0 & 2563.0 & 2558.2 & 10240.9\\
+G25 & 45000 & 671.7 & 674.0 & 672.6 & 673.9 & 2692.3\\
+G26 & 120000 & 673.2 & 672.4 & 674.3 & 674.3 & 2694.1\\
+G27 & 60000 & 673.0 & 673.3 & 672.9 & 674.3 & 2693.5\\
+G28 & 60000 & 674.8 & 672.9 & 673.4 & 674.2 & 2695.4\\
+G29 & 15000 & 674.0 & 674.0 & 673.6 & 672.6 & 2694.2\\
+G30 & 240000 & 672.7 & 673.7 & 672.6 & 673.3 & 2692.3\\
+G31 & 45000 & 640.7 & 639.1 & 640.2 & 640.4 & 2560.4\\
+G32 & 120000 & 639.9 & 640.7 & 639.4 & 639.8 & 2559.9\\
+G33 & 60000 & 639.7 & 639.6 & 640.0 & 640.1 & 2559.4\\
+G34 & 60000 & 639.4 & 640.1 & 640.3 & 640.3 & 2560.2\\
+G35 & 15000 & 640.3 & 639.7 & 640.0 & 639.8 & 2559.8\\
+G36 & 240000 & 637.9 & 639.7 & 641.2 & 638.8 & 2557.6\\
+G37 & 45000 & 639.8 & 640.9 & 642.0 & 639.0 & 2561.7\\
+G38 & 120000 & 639.5 & 639.7 & 639.5 & 640.5 & 2559.1\\
+G39 & 60000 & 639.4 & 639.8 & 640.5 & 640.5 & 2560.1\\
+G40 & 60000 & 640.1 & 640.8 & 639.8 & 640.4 & 2561.1\\
+G41 & 15000 & 640.4 & 639.6 & 640.3 & 640.4 & 2560.6\\
+G42 & 240000 & 640.0 & 640.3 & 641.4 & 639.8 & 2561.5\\
+\bottomrule\end{longtable}\endgroup
+
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llrrrrrr}
+\toprule Cell & Method & Cov. & MCSE & Fail. & Unbound. & Finite width & Cov.$\mid$OK\\\midrule\endhead
+G01 & Direct & 95.5 & 0.66 & 20.5 & 94.6 & 15.849 & 94.3\\
+G01 & Dual & 95.4 & 0.66 & 20.5 & 94.8 & 15.954 & 94.2\\
+G01 & Full X & 95.7 & 0.64 & 2.5 & 93.8 & 15.728 & 95.6\\
+G01 & Full & 95.5 & 0.66 & 20.5 & 94.8 & 15.374 & 94.3\\
+G01 & Oracle A & 95.4 & 0.66 & 20.5 & 94.9 & 14.531 & 94.2\\
+G01 & Raw & 95.6 & 0.65 & 20.5 & 94.6 & 15.352 & 94.5\\
+G02 & Direct & 96.2 & 0.60 & 20.7 & 74.4 & 10.452 & 95.2\\
+G02 & Dual & 96.2 & 0.60 & 20.7 & 73.9 & 10.746 & 95.2\\
+G02 & Full X & 95.7 & 0.64 & 2.5 & 67.2 & 10.256 & 95.6\\
+G02 & Full & 96.1 & 0.61 & 20.7 & 74.1 & 10.538 & 95.1\\
+G02 & Oracle A & 96.2 & 0.60 & 20.7 & 73.6 & 10.865 & 95.2\\
+G02 & Raw & 96.4 & 0.59 & 20.7 & 73.1 & 11.011 & 95.5\\
+G03 & Direct & 95.8 & 0.63 & 20.4 & 20.4 & 2.873 & 94.7\\
+G03 & Dual & 95.7 & 0.64 & 20.4 & 20.4 & 2.881 & 94.6\\
+G03 & Full X & 96.2 & 0.60 & 1.5 & 1.5 & 2.765 & 96.1\\
+G03 & Full & 95.8 & 0.63 & 20.4 & 20.4 & 2.879 & 94.7\\
+G03 & Oracle A & 95.8 & 0.63 & 20.4 & 20.4 & 2.879 & 94.7\\
+G03 & Raw & 96.9 & 0.55 & 20.4 & 20.4 & 2.854 & 96.1\\
+G04 & Direct & 96.1 & 0.61 & 20.8 & 20.8 & 1.373 & 95.1\\
+G04 & Dual & 95.8 & 0.63 & 20.8 & 20.8 & 1.374 & 94.7\\
+G04 & Full X & 95.3 & 0.67 & 2.1 & 2.1 & 1.315 & 95.2\\
+G04 & Full & 96.0 & 0.62 & 20.8 & 20.8 & 1.374 & 94.9\\
+G04 & Oracle A & 95.8 & 0.63 & 20.8 & 20.8 & 1.375 & 94.7\\
+G04 & Raw & 96.6 & 0.57 & 20.8 & 20.8 & 1.357 & 95.7\\
+G05 & Direct & 93.4 & 0.79 & 0.0 & 94.4 & 18.838 & 93.4\\
+G05 & Dual & 93.5 & 0.78 & 0.0 & 94.5 & 19.466 & 93.5\\
+G05 & Full X & 94.3 & 0.73 & 0.0 & 95.0 & 14.021 & 94.3\\
+G05 & Full & 93.4 & 0.79 & 0.0 & 94.4 & 19.140 & 93.4\\
+G05 & Oracle A & 93.5 & 0.78 & 0.0 & 94.8 & 17.199 & 93.5\\
+G05 & Raw & 94.8 & 0.70 & 0.0 & 94.6 & 19.206 & 94.8\\
+G06 & Direct & 95.3 & 0.67 & 0.0 & 67.1 & 11.806 & 95.3\\
+G06 & Dual & 95.5 & 0.66 & 0.0 & 66.9 & 11.923 & 95.5\\
+G06 & Full X & 95.1 & 0.68 & 0.0 & 65.9 & 11.135 & 95.1\\
+G06 & Full & 95.5 & 0.66 & 0.0 & 66.9 & 11.772 & 95.5\\
+G06 & Oracle A & 95.4 & 0.66 & 0.0 & 67.4 & 11.720 & 95.4\\
+G06 & Raw & 95.1 & 0.68 & 0.0 & 66.8 & 11.749 & 95.1\\
+G07 & Direct & 94.9 & 0.70 & 0.0 & 0.0 & 2.770 & 94.9\\
+G07 & Dual & 95.0 & 0.69 & 0.0 & 0.0 & 2.772 & 95.0\\
+G07 & Full X & 95.0 & 0.69 & 0.0 & 0.0 & 2.708 & 95.0\\
+G07 & Full & 94.8 & 0.70 & 0.0 & 0.0 & 2.769 & 94.8\\
+G07 & Oracle A & 95.1 & 0.68 & 0.0 & 0.0 & 2.757 & 95.1\\
+G07 & Raw & 94.9 & 0.70 & 0.0 & 0.0 & 2.758 & 94.9\\
+G08 & Direct & 94.7 & 0.71 & 0.0 & 0.0 & 0.655 & 94.7\\
+G08 & Dual & 94.5 & 0.72 & 0.0 & 0.0 & 0.655 & 94.5\\
+G08 & Full X & 94.8 & 0.70 & 0.0 & 0.0 & 0.643 & 94.8\\
+G08 & Full & 94.7 & 0.71 & 0.0 & 0.0 & 0.655 & 94.7\\
+G08 & Oracle A & 94.5 & 0.72 & 0.0 & 0.0 & 0.655 & 94.5\\
+G08 & Raw & 95.1 & 0.68 & 0.0 & 0.0 & 0.653 & 95.1\\
+G09 & Direct & 95.9 & 0.63 & 11.4 & 94.9 & 15.425 & 95.4\\
+G09 & Dual & 96.1 & 0.61 & 11.4 & 94.9 & 15.429 & 95.6\\
+G09 & Full X & 95.6 & 0.65 & 0.0 & 94.6 & 16.475 & 95.6\\
+G09 & Full & 96.0 & 0.62 & 11.4 & 94.9 & 14.611 & 95.5\\
+G09 & Oracle A & 96.1 & 0.61 & 11.4 & 94.7 & 15.566 & 95.6\\
+G09 & Raw & 96.6 & 0.57 & 11.4 & 94.8 & 16.005 & 96.2\\
+G10 & Direct & 94.6 & 0.71 & 11.3 & 68.9 & 11.205 & 93.9\\
+G10 & Dual & 94.5 & 0.72 & 11.3 & 69.0 & 11.179 & 93.8\\
+G10 & Full X & 93.8 & 0.76 & 0.0 & 64.9 & 10.586 & 93.8\\
+G10 & Full & 94.6 & 0.71 & 11.3 & 68.9 & 11.113 & 93.9\\
+G10 & Oracle A & 94.7 & 0.71 & 11.3 & 69.5 & 11.035 & 94.0\\
+G10 & Raw & 95.0 & 0.69 & 11.3 & 69.9 & 10.613 & 94.4\\
+G11 & Direct & 94.6 & 0.71 & 11.8 & 11.8 & 2.953 & 93.9\\
+G11 & Dual & 94.6 & 0.71 & 11.8 & 11.8 & 2.955 & 93.9\\
+G11 & Full X & 94.3 & 0.73 & 0.1 & 0.1 & 2.781 & 94.3\\
+G11 & Full & 94.5 & 0.72 & 11.8 & 11.8 & 2.958 & 93.8\\
+G11 & Oracle A & 94.6 & 0.71 & 11.8 & 11.8 & 2.951 & 93.9\\
+G11 & Raw & 95.1 & 0.68 & 11.8 & 11.8 & 2.902 & 94.4\\
+G12 & Direct & 95.4 & 0.66 & 14.2 & 14.2 & 1.416 & 94.6\\
+G12 & Dual & 95.4 & 0.66 & 14.2 & 14.2 & 1.417 & 94.6\\
+G12 & Full X & 95.3 & 0.67 & 0.0 & 0.0 & 1.341 & 95.3\\
+G12 & Full & 95.3 & 0.67 & 14.2 & 14.2 & 1.416 & 94.5\\
+G12 & Oracle A & 95.5 & 0.66 & 14.2 & 14.2 & 1.418 & 94.8\\
+G12 & Raw & 96.0 & 0.62 & 14.2 & 14.2 & 1.397 & 95.3\\
+G13 & Direct & 94.2 & 0.74 & 0.0 & 94.8 & 19.251 & 94.2\\
+G13 & Dual & 94.4 & 0.73 & 0.0 & 94.9 & 18.040 & 94.4\\
+G13 & Full X & 94.9 & 0.70 & 0.0 & 94.8 & 19.960 & 94.9\\
+G13 & Full & 94.3 & 0.73 & 0.0 & 94.8 & 19.161 & 94.3\\
+G13 & Oracle A & 94.3 & 0.73 & 0.0 & 95.2 & 18.788 & 94.3\\
+G13 & Raw & 94.7 & 0.71 & 0.0 & 94.9 & 20.344 & 94.7\\
+G14 & Direct & 95.7 & 0.64 & 0.0 & 65.2 & 11.970 & 95.7\\
+G14 & Dual & 95.9 & 0.63 & 0.0 & 64.9 & 11.999 & 95.9\\
+G14 & Full X & 95.6 & 0.65 & 0.0 & 65.2 & 11.815 & 95.6\\
+G14 & Full & 95.6 & 0.65 & 0.0 & 65.4 & 12.006 & 95.6\\
+G14 & Oracle A & 96.1 & 0.61 & 0.0 & 64.7 & 12.045 & 96.1\\
+G14 & Raw & 96.2 & 0.60 & 0.0 & 64.8 & 12.154 & 96.2\\
+G15 & Direct & 94.5 & 0.72 & 0.0 & 0.0 & 2.839 & 94.5\\
+G15 & Dual & 94.7 & 0.71 & 0.0 & 0.0 & 2.833 & 94.7\\
+G15 & Full X & 94.7 & 0.71 & 0.0 & 0.0 & 2.756 & 94.7\\
+G15 & Full & 94.5 & 0.72 & 0.0 & 0.0 & 2.849 & 94.5\\
+G15 & Oracle A & 94.6 & 0.71 & 0.0 & 0.0 & 2.833 & 94.6\\
+G15 & Raw & 94.8 & 0.70 & 0.0 & 0.0 & 2.819 & 94.8\\
+G16 & Direct & 94.3 & 0.73 & 0.0 & 0.0 & 0.673 & 94.3\\
+G16 & Dual & 94.1 & 0.75 & 0.0 & 0.0 & 0.674 & 94.1\\
+G16 & Full X & 94.8 & 0.70 & 0.0 & 0.0 & 0.656 & 94.8\\
+G16 & Full & 94.2 & 0.74 & 0.0 & 0.0 & 0.673 & 94.2\\
+G16 & Oracle A & 94.2 & 0.74 & 0.0 & 0.0 & 0.674 & 94.2\\
+G16 & Raw & 94.5 & 0.72 & 0.0 & 0.0 & 0.670 & 94.5\\
+G17 & Direct & 94.6 & 0.71 & 11.9 & 95.5 & 21.245 & 93.9\\
+G17 & Dual & 94.6 & 0.71 & 11.9 & 95.5 & 20.832 & 93.9\\
+G17 & Full X & 93.5 & 0.78 & 0.1 & 95.1 & 20.619 & 93.5\\
+G17 & Full & 94.7 & 0.71 & 11.9 & 95.5 & 21.238 & 94.0\\
+G17 & Oracle A & 94.6 & 0.71 & 11.9 & 95.4 & 20.876 & 93.9\\
+G17 & Raw & 95.2 & 0.68 & 11.9 & 95.7 & 19.422 & 94.6\\
+G18 & Direct & 94.8 & 0.70 & 10.7 & 70.6 & 11.621 & 94.2\\
+G18 & Dual & 94.8 & 0.70 & 10.7 & 70.3 & 12.010 & 94.2\\
+G18 & Full X & 96.0 & 0.62 & 0.0 & 67.7 & 10.812 & 96.0\\
+G18 & Full & 94.9 & 0.70 & 10.7 & 70.6 & 11.608 & 94.3\\
+G18 & Oracle A & 94.7 & 0.71 & 10.7 & 70.4 & 11.962 & 94.1\\
+G18 & Raw & 96.0 & 0.62 & 10.7 & 70.6 & 11.236 & 95.5\\
+G19 & Direct & 95.3 & 0.67 & 12.1 & 12.1 & 2.922 & 94.7\\
+G19 & Dual & 95.5 & 0.66 & 12.1 & 12.1 & 2.920 & 94.9\\
+G19 & Full X & 95.0 & 0.69 & 0.0 & 0.0 & 2.794 & 95.0\\
+G19 & Full & 95.7 & 0.64 & 12.1 & 12.1 & 2.910 & 95.1\\
+G19 & Oracle A & 95.5 & 0.66 & 12.1 & 12.1 & 2.921 & 94.9\\
+G19 & Raw & 95.3 & 0.67 & 12.1 & 12.1 & 2.855 & 94.7\\
+G20 & Direct & 95.8 & 0.63 & 14.4 & 14.4 & 1.404 & 95.1\\
+G20 & Dual & 95.4 & 0.66 & 14.4 & 14.4 & 1.404 & 94.6\\
+G20 & Full X & 95.6 & 0.65 & 0.1 & 0.1 & 1.343 & 95.6\\
+G20 & Full & 95.8 & 0.63 & 14.4 & 14.4 & 1.404 & 95.1\\
+G20 & Oracle A & 95.4 & 0.66 & 14.4 & 14.4 & 1.404 & 94.6\\
+G20 & Raw & 95.4 & 0.66 & 14.4 & 14.4 & 1.382 & 94.6\\
+G21 & Direct & 95.5 & 0.66 & 0.0 & 95.4 & 15.719 & 95.5\\
+G21 & Dual & 95.5 & 0.66 & 0.0 & 95.6 & 15.846 & 95.5\\
+G21 & Full X & 95.9 & 0.63 & 0.0 & 95.5 & 15.761 & 95.9\\
+G21 & Full & 95.4 & 0.66 & 0.0 & 95.6 & 15.866 & 95.4\\
+G21 & Oracle A & 95.5 & 0.66 & 0.0 & 95.6 & 15.843 & 95.5\\
+G21 & Raw & 95.8 & 0.63 & 0.0 & 95.4 & 15.615 & 95.8\\
+G22 & Direct & 94.2 & 0.74 & 0.0 & 63.4 & 11.457 & 94.2\\
+G22 & Dual & 94.1 & 0.75 & 0.0 & 63.3 & 11.569 & 94.1\\
+G22 & Full X & 95.1 & 0.68 & 0.0 & 63.0 & 11.363 & 95.1\\
+G22 & Full & 94.2 & 0.74 & 0.0 & 63.5 & 11.475 & 94.2\\
+G22 & Oracle A & 94.1 & 0.75 & 0.0 & 63.3 & 11.574 & 94.1\\
+G22 & Raw & 94.4 & 0.73 & 0.0 & 62.9 & 11.457 & 94.4\\
+G23 & Direct & 93.7 & 0.77 & 0.0 & 0.0 & 2.776 & 93.7\\
+G23 & Dual & 93.5 & 0.78 & 0.0 & 0.0 & 2.776 & 93.5\\
+G23 & Full X & 93.8 & 0.76 & 0.0 & 0.0 & 2.739 & 93.8\\
+G23 & Full & 93.6 & 0.77 & 0.0 & 0.0 & 2.776 & 93.6\\
+G23 & Oracle A & 93.5 & 0.78 & 0.0 & 0.0 & 2.776 & 93.5\\
+G23 & Raw & 94.0 & 0.75 & 0.0 & 0.0 & 2.766 & 94.0\\
+G24 & Direct & 96.5 & 0.58 & 0.0 & 0.0 & 0.663 & 96.5\\
+G24 & Dual & 96.2 & 0.60 & 0.0 & 0.0 & 0.663 & 96.2\\
+G24 & Full X & 96.4 & 0.59 & 0.0 & 0.0 & 0.655 & 96.4\\
+G24 & Full & 96.5 & 0.58 & 0.0 & 0.0 & 0.663 & 96.5\\
+G24 & Oracle A & 96.2 & 0.60 & 0.0 & 0.0 & 0.663 & 96.2\\
+G24 & Raw & 96.6 & 0.57 & 0.0 & 0.0 & 0.659 & 96.6\\
+G25 & Direct & 93.9 & 0.76 & 17.8 & 17.8 & 2.855 & 92.6\\
+G25 & Dual & 94.1 & 0.75 & 17.8 & 17.8 & 2.837 & 92.8\\
+G25 & Full X & 94.5 & 0.72 & 1.7 & 1.7 & 2.724 & 94.4\\
+G25 & Full & 93.8 & 0.76 & 17.8 & 17.8 & 2.855 & 92.5\\
+G25 & Oracle A & 93.8 & 0.76 & 17.8 & 17.8 & 2.849 & 92.5\\
+G25 & Raw & 94.6 & 0.71 & 17.8 & 17.8 & 2.813 & 93.4\\
+G26 & Direct & 95.9 & 0.63 & 21.2 & 21.2 & 2.856 & 94.8\\
+G26 & Dual & 95.7 & 0.64 & 21.2 & 21.2 & 2.844 & 94.5\\
+G26 & Full X & 94.7 & 0.71 & 2.1 & 2.1 & 2.739 & 94.6\\
+G26 & Full & 95.8 & 0.63 & 21.2 & 21.2 & 2.852 & 94.7\\
+G26 & Oracle A & 95.7 & 0.64 & 21.2 & 21.2 & 2.853 & 94.5\\
+G26 & Raw & 96.3 & 0.60 & 21.2 & 21.2 & 2.842 & 95.3\\
+G27 & Direct & 94.9 & 0.70 & 1.5 & 1.5 & 2.822 & 94.8\\
+G27 & Dual & 94.9 & 0.70 & 1.5 & 1.5 & 2.819 & 94.8\\
+G27 & Full X & 94.4 & 0.73 & 0.1 & 0.1 & 2.726 & 94.4\\
+G27 & Full & 94.9 & 0.70 & 1.5 & 1.5 & 2.819 & 94.8\\
+G27 & Oracle A & 94.6 & 0.71 & 1.5 & 1.5 & 2.818 & 94.5\\
+G27 & Raw & 94.7 & 0.71 & 1.5 & 1.5 & 2.784 & 94.6\\
+G28 & Direct & 98.4 & 0.40 & 65.0 & 65.0 & 2.938 & 95.4\\
+G28 & Dual & 98.4 & 0.40 & 65.0 & 65.0 & 2.928 & 95.4\\
+G28 & Full X & 96.8 & 0.56 & 19.2 & 19.2 & 2.821 & 96.0\\
+G28 & Full & 98.3 & 0.41 & 65.0 & 65.0 & 2.934 & 95.1\\
+G28 & Oracle A & 98.4 & 0.40 & 65.0 & 65.0 & 2.933 & 95.4\\
+G28 & Raw & 98.5 & 0.38 & 65.0 & 65.0 & 2.914 & 95.7\\
+G29 & Direct & 94.4 & 0.73 & 10.3 & 23.2 & 3.666 & 93.8\\
+G29 & Dual & 94.5 & 0.72 & 10.3 & 23.2 & 3.709 & 93.9\\
+G29 & Full X & 95.0 & 0.69 & 0.6 & 14.8 & 3.587 & 95.0\\
+G29 & Full & 94.4 & 0.73 & 10.3 & 23.1 & 3.693 & 93.8\\
+G29 & Oracle A & 94.5 & 0.72 & 10.3 & 22.8 & 3.687 & 93.9\\
+G29 & Raw & 94.9 & 0.70 & 10.3 & 23.7 & 3.601 & 94.3\\
+G30 & Direct & 94.9 & 0.70 & 20.4 & 20.4 & 2.638 & 93.6\\
+G30 & Dual & 94.9 & 0.70 & 20.4 & 20.4 & 2.636 & 93.6\\
+G30 & Full X & 94.4 & 0.73 & 3.1 & 3.1 & 2.527 & 94.2\\
+G30 & Full & 94.9 & 0.70 & 20.4 & 20.4 & 2.638 & 93.6\\
+G30 & Oracle A & 94.9 & 0.70 & 20.4 & 20.4 & 2.634 & 93.6\\
+G30 & Raw & 95.4 & 0.66 & 20.4 & 20.4 & 2.621 & 94.2\\
+G31 & Direct & 94.8 & 0.70 & 12.8 & 12.8 & 2.980 & 94.0\\
+G31 & Dual & 94.9 & 0.70 & 12.8 & 12.8 & 2.973 & 94.2\\
+G31 & Full X & 93.8 & 0.76 & 0.1 & 0.1 & 2.825 & 93.8\\
+G31 & Full & 94.8 & 0.70 & 12.8 & 12.8 & 2.977 & 94.0\\
+G31 & Oracle A & 94.9 & 0.70 & 12.8 & 12.8 & 2.978 & 94.2\\
+G31 & Raw & 95.2 & 0.68 & 12.8 & 12.8 & 2.925 & 94.5\\
+G32 & Direct & 96.2 & 0.60 & 13.0 & 13.0 & 2.941 & 95.6\\
+G32 & Dual & 96.1 & 0.61 & 13.0 & 13.0 & 2.938 & 95.5\\
+G32 & Full X & 96.7 & 0.56 & 0.0 & 0.0 & 2.788 & 96.7\\
+G32 & Full & 96.2 & 0.60 & 13.0 & 13.0 & 2.944 & 95.6\\
+G32 & Oracle A & 96.0 & 0.62 & 13.0 & 13.0 & 2.937 & 95.4\\
+G32 & Raw & 96.8 & 0.56 & 13.0 & 13.0 & 2.881 & 96.3\\
+G33 & Direct & 94.2 & 0.74 & 0.5 & 0.5 & 2.929 & 94.2\\
+G33 & Dual & 94.4 & 0.73 & 0.5 & 0.5 & 2.916 & 94.4\\
+G33 & Full X & 94.2 & 0.74 & 0.0 & 0.0 & 2.793 & 94.2\\
+G33 & Full & 94.3 & 0.73 & 0.5 & 0.5 & 2.930 & 94.3\\
+G33 & Oracle A & 94.1 & 0.75 & 0.5 & 0.5 & 2.919 & 94.1\\
+G33 & Raw & 94.6 & 0.71 & 0.5 & 0.5 & 2.864 & 94.6\\
+G34 & Direct & 97.4 & 0.50 & 55.9 & 55.9 & 3.048 & 94.1\\
+G34 & Dual & 97.5 & 0.49 & 55.9 & 55.9 & 3.023 & 94.3\\
+G34 & Full X & 94.7 & 0.71 & 1.3 & 1.3 & 2.847 & 94.6\\
+G34 & Full & 97.3 & 0.51 & 55.9 & 55.9 & 3.042 & 93.9\\
+G34 & Oracle A & 97.5 & 0.49 & 55.9 & 55.9 & 3.025 & 94.3\\
+G34 & Raw & 97.7 & 0.47 & 55.9 & 55.9 & 2.914 & 94.8\\
+G35 & Direct & 93.9 & 0.76 & 4.5 & 18.0 & 3.869 & 93.6\\
+G35 & Dual & 94.0 & 0.75 & 4.5 & 17.5 & 3.839 & 93.7\\
+G35 & Full X & 95.0 & 0.69 & 0.0 & 13.0 & 3.683 & 95.0\\
+G35 & Full & 94.1 & 0.75 & 4.5 & 17.5 & 3.891 & 93.8\\
+G35 & Oracle A & 94.2 & 0.74 & 4.5 & 17.8 & 3.832 & 93.9\\
+G35 & Raw & 94.2 & 0.74 & 4.5 & 17.4 & 3.824 & 93.9\\
+G36 & Direct & 95.7 & 0.64 & 16.4 & 16.4 & 2.760 & 94.9\\
+G36 & Dual & 95.7 & 0.64 & 16.4 & 16.4 & 2.758 & 94.9\\
+G36 & Full X & 94.8 & 0.70 & 0.0 & 0.0 & 2.591 & 94.8\\
+G36 & Full & 95.7 & 0.64 & 16.4 & 16.4 & 2.759 & 94.9\\
+G36 & Oracle A & 95.7 & 0.64 & 16.4 & 16.4 & 2.757 & 94.9\\
+G36 & Raw & 95.4 & 0.66 & 16.4 & 16.4 & 2.710 & 94.5\\
+G37 & Direct & 94.5 & 0.72 & 12.1 & 12.1 & 2.956 & 93.7\\
+G37 & Dual & 94.5 & 0.72 & 12.1 & 12.1 & 2.949 & 93.7\\
+G37 & Full X & 94.3 & 0.73 & 0.0 & 0.0 & 2.834 & 94.3\\
+G37 & Full & 94.3 & 0.73 & 12.1 & 12.1 & 2.955 & 93.5\\
+G37 & Oracle A & 94.6 & 0.71 & 12.1 & 12.1 & 2.949 & 93.9\\
+G37 & Raw & 95.2 & 0.68 & 12.1 & 12.1 & 2.894 & 94.5\\
+G38 & Direct & 95.8 & 0.63 & 12.9 & 12.9 & 2.945 & 95.2\\
+G38 & Dual & 95.6 & 0.65 & 12.9 & 12.9 & 2.943 & 94.9\\
+G38 & Full X & 95.3 & 0.67 & 0.0 & 0.0 & 2.823 & 95.3\\
+G38 & Full & 95.8 & 0.63 & 12.9 & 12.9 & 2.948 & 95.2\\
+G38 & Oracle A & 95.6 & 0.65 & 12.9 & 12.9 & 2.944 & 94.9\\
+G38 & Raw & 96.4 & 0.59 & 12.9 & 12.9 & 2.922 & 95.9\\
+G39 & Direct & 94.4 & 0.73 & 0.3 & 0.3 & 2.861 & 94.4\\
+G39 & Dual & 94.2 & 0.74 & 0.3 & 0.3 & 2.867 & 94.2\\
+G39 & Full X & 94.9 & 0.70 & 0.0 & 0.0 & 2.771 & 94.9\\
+G39 & Full & 94.3 & 0.73 & 0.3 & 0.3 & 2.863 & 94.3\\
+G39 & Oracle A & 94.2 & 0.74 & 0.3 & 0.3 & 2.868 & 94.2\\
+G39 & Raw & 95.2 & 0.68 & 0.3 & 0.3 & 2.837 & 95.2\\
+G40 & Direct & 97.7 & 0.47 & 54.1 & 54.1 & 2.991 & 95.0\\
+G40 & Dual & 98.1 & 0.43 & 54.1 & 54.1 & 2.978 & 95.9\\
+G40 & Full X & 95.3 & 0.67 & 1.7 & 1.7 & 2.809 & 95.2\\
+G40 & Full & 98.0 & 0.44 & 54.1 & 54.1 & 3.004 & 95.6\\
+G40 & Oracle A & 98.1 & 0.43 & 54.1 & 54.1 & 2.977 & 95.9\\
+G40 & Raw & 98.1 & 0.43 & 54.1 & 54.1 & 2.908 & 95.9\\
+G41 & Direct & 95.0 & 0.69 & 4.6 & 21.2 & 3.756 & 94.8\\
+G41 & Dual & 95.0 & 0.69 & 4.6 & 20.6 & 3.778 & 94.8\\
+G41 & Full X & 95.2 & 0.68 & 0.0 & 15.2 & 3.664 & 95.2\\
+G41 & Full & 94.9 & 0.70 & 4.6 & 21.0 & 3.776 & 94.7\\
+G41 & Oracle A & 95.0 & 0.69 & 4.6 & 20.4 & 3.775 & 94.8\\
+G41 & Raw & 94.9 & 0.70 & 4.6 & 20.2 & 3.682 & 94.7\\
+G42 & Direct & 96.0 & 0.62 & 13.4 & 13.4 & 2.696 & 95.4\\
+G42 & Dual & 96.0 & 0.62 & 13.4 & 13.4 & 2.696 & 95.4\\
+G42 & Full X & 95.9 & 0.63 & 0.0 & 0.0 & 2.579 & 95.9\\
+G42 & Full & 96.0 & 0.62 & 13.4 & 13.4 & 2.694 & 95.4\\
+G42 & Oracle A & 95.9 & 0.63 & 13.4 & 13.4 & 2.696 & 95.3\\
+G42 & Raw & 97.1 & 0.53 & 13.4 & 13.4 & 2.657 & 96.7\\
+\bottomrule\end{longtable}\endgroup
+
+\paragraph{All MNAR Cells and Methods}
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{lrrrrrrr}
+\toprule Cell & $N$ & $N_W$ & $\rho$ & $\kappa$ & $\gamma$ & Strata & Panel\\\midrule\endhead
+R01 & 20000 & 20000 & 0.100 & 0.00 & 0.100 & 1 & primary\\
+R02 & 20000 & 20000 & 0.100 & 0.00 & 0.400 & 1 & primary\\
+R03 & 20000 & 20000 & 0.100 & 0.08 & 0.100 & 1 & primary\\
+R04 & 20000 & 20000 & 0.100 & 0.08 & 0.400 & 1 & primary\\
+R05 & 20000 & 20000 & 0.100 & 0.30 & 0.100 & 1 & primary\\
+R06 & 20000 & 20000 & 0.100 & 0.30 & 0.400 & 1 & primary\\
+R07 & 80000 & 80000 & 0.100 & 0.00 & 0.100 & 1 & primary\\
+R08 & 80000 & 80000 & 0.100 & 0.00 & 0.400 & 1 & primary\\
+R09 & 80000 & 80000 & 0.100 & 0.08 & 0.100 & 1 & primary\\
+R10 & 80000 & 80000 & 0.100 & 0.08 & 0.400 & 1 & primary\\
+R11 & 80000 & 80000 & 0.100 & 0.30 & 0.100 & 1 & primary\\
+R12 & 80000 & 80000 & 0.100 & 0.30 & 0.400 & 1 & primary\\
+R13 & 80000 & 80000 & 0.025 & 0.30 & 0.400 & 1 & fixed\_expected\_labels\\
+R14 & 10000 & 10000 & 0.200 & 0.30 & 0.400 & 1 & fixed\_expected\_labels\\
+R15 & 20000 & 20000 & 0.100 & 0.30 & 0.400 & 1 & channel\_compression\\
+R16 & 20000 & 20000 & 0.100 & 0.30 & 0.400 & 1 & channel\_compression\\
+R17 & 20000 & 20000 & 0.100 & 0.30 & 0.025 & 1 & near\_weak\_recovery\\
+R18 & 20000 & 20000 & 0.100 & 0.30 & 0.400 & 1 & MAR\_control\\
+R19 & 20000 & 20000 & 0.100 & 0.30 & 0.400 & 1 & shadow\_violation\\
+R20 & 80000 & 80000 & 0.100 & 0.30 & 0.400 & 4 & dictionary\_growth\\
+R21 & 80000 & 80000 & 0.100 & 0.30 & 0.400 & 8 & dictionary\_growth\\
+R22 & 20000 & 20000 & 0.100 & 0.30 & 0.000 & 1 & unrecoverable\\
+R23 & 20000 & 5000 & 0.100 & 0.30 & 0.400 & 1 & calibration\_budget\\
+R24 & 20000 & 80000 & 0.100 & 0.30 & 0.400 & 1 & calibration\_budget\\
+\bottomrule\end{longtable}\endgroup
+
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{lrrrrrr}
+\toprule Cell & Records & Train 1 & Train 2 & Train 3 & Eval. & Total labels\\\midrule\endhead
+R01 & 80000 & 1997.7 & 1999.3 & 1998.8 & 1999.5 & 7995.3\\
+R02 & 80000 & 2002.1 & 1998.8 & 1998.6 & 2001.7 & 8001.2\\
+R03 & 80000 & 2001.3 & 1999.5 & 1998.8 & 2000.9 & 8000.5\\
+R04 & 80000 & 1999.7 & 1999.9 & 1999.4 & 2000.1 & 7999.1\\
+R05 & 80000 & 1999.4 & 2001.7 & 1997.3 & 2000.0 & 7998.4\\
+R06 & 80000 & 1999.7 & 1998.4 & 2002.4 & 1997.9 & 7998.5\\
+R07 & 320000 & 7999.4 & 8003.1 & 8006.4 & 7996.5 & 32005.4\\
+R08 & 320000 & 7996.5 & 7995.8 & 7998.7 & 7998.6 & 31989.6\\
+R09 & 320000 & 7997.5 & 7996.8 & 7997.7 & 7997.6 & 31989.5\\
+R10 & 320000 & 8000.8 & 7998.1 & 7999.9 & 7997.2 & 31996.0\\
+R11 & 320000 & 8001.2 & 8005.5 & 8001.2 & 8002.5 & 32010.5\\
+R12 & 320000 & 8005.1 & 7996.9 & 8000.3 & 7995.0 & 31997.3\\
+R13 & 320000 & 2000.5 & 2000.0 & 2000.8 & 1998.3 & 7999.5\\
+R14 & 40000 & 1998.6 & 1999.8 & 1999.3 & 2000.0 & 7997.6\\
+R15 & 80000 & 2002.1 & 1999.2 & 2002.1 & 1999.2 & 8002.5\\
+R16 & 80000 & 1998.3 & 2000.8 & 1998.5 & 2001.3 & 7998.9\\
+R17 & 80000 & 1999.2 & 2002.1 & 2001.0 & 1999.6 & 8002.0\\
+R18 & 80000 & 1999.6 & 1999.3 & 2001.4 & 2001.6 & 8001.9\\
+R19 & 80000 & 2000.4 & 1998.9 & 1999.6 & 1999.7 & 7998.7\\
+R20 & 320000 & 7994.1 & 8002.5 & 8002.2 & 7995.6 & 31994.4\\
+R21 & 320000 & 7998.1 & 7999.7 & 8001.3 & 8002.5 & 32001.7\\
+R22 & 80000 & 1998.9 & 1998.8 & 1999.9 & 2001.1 & 7998.8\\
+R23 & 65000 & 500.6 & 2001.7 & 2000.5 & 1999.8 & 6502.6\\
+R24 & 140000 & 8000.0 & 1999.7 & 1998.0 & 1999.7 & 13997.4\\
+\bottomrule\end{longtable}\endgroup
+
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llrrrrrr}
+\toprule Cell & Method & Cov. & MCSE & Fail. & Unbound. & Finite width & Cov.$\mid$OK\\\midrule\endhead
+R01 & MAR & 81.8 & 1.22 & 0.0 & 38.6 & 4.808 & 81.8\\
+R01 & Joint & 85.7 & 1.11 & 0.1 & 33.9 & 6.993 & 85.7\\
+R01 & Oracle W & 88.3 & 1.02 & 0.1 & 33.9 & 8.202 & 88.3\\
+R01 & Sequential & 80.4 & 1.26 & 0.1 & 38.6 & 7.490 & 80.4\\
+R01 & Uncentered & 85.8 & 1.10 & 0.1 & 33.9 & 6.994 & 85.8\\
+R02 & MAR & 67.6 & 1.48 & 0.0 & 37.8 & 4.021 & 67.6\\
+R02 & Joint & 61.8 & 1.54 & 0.5 & 33.6 & 3.907 & 61.6\\
+R02 & Oracle W & 64.1 & 1.52 & 0.5 & 33.6 & 3.655 & 63.9\\
+R02 & Sequential & 66.0 & 1.50 & 0.5 & 38.0 & 4.388 & 65.8\\
+R02 & Uncentered & 61.8 & 1.54 & 0.5 & 33.6 & 3.908 & 61.6\\
+R03 & MAR & 92.9 & 0.81 & 0.0 & 0.0 & 1.213 & 92.9\\
+R03 & Joint & 85.8 & 1.10 & 0.7 & 2.5 & 3.787 & 85.7\\
+R03 & Oracle W & 89.3 & 0.98 & 0.7 & 2.5 & 4.370 & 89.2\\
+R03 & Sequential & 78.5 & 1.30 & 0.7 & 0.7 & 1.807 & 78.3\\
+R03 & Uncentered & 86.0 & 1.10 & 0.7 & 2.5 & 3.795 & 85.9\\
+R04 & MAR & 85.7 & 1.11 & 0.0 & 0.0 & 0.985 & 85.7\\
+R04 & Joint & 64.5 & 1.51 & 0.3 & 0.3 & 1.405 & 64.4\\
+R04 & Oracle W & 67.7 & 1.48 & 0.3 & 0.3 & 1.297 & 67.6\\
+R04 & Sequential & 85.9 & 1.10 & 0.3 & 0.3 & 1.171 & 85.9\\
+R04 & Uncentered & 64.5 & 1.51 & 0.3 & 0.3 & 1.405 & 64.4\\
+R05 & MAR & 71.4 & 1.43 & 0.0 & 0.0 & 0.321 & 71.4\\
+R05 & Joint & 84.4 & 1.15 & 1.5 & 1.5 & 0.705 & 84.2\\
+R05 & Oracle W & 89.2 & 0.98 & 1.5 & 1.5 & 0.843 & 89.0\\
+R05 & Sequential & 69.7 & 1.45 & 1.5 & 1.5 & 0.441 & 69.2\\
+R05 & Uncentered & 84.4 & 1.15 & 1.5 & 1.5 & 0.706 & 84.2\\
+R06 & MAR & 67.1 & 1.49 & 0.0 & 0.0 & 0.279 & 67.1\\
+R06 & Joint & 79.8 & 1.27 & 1.6 & 1.6 & 0.355 & 79.5\\
+R06 & Oracle W & 82.7 & 1.20 & 1.6 & 1.6 & 0.342 & 82.4\\
+R06 & Sequential & 91.7 & 0.87 & 1.6 & 1.6 & 0.348 & 91.6\\
+R06 & Uncentered & 79.9 & 1.27 & 1.6 & 1.6 & 0.355 & 79.6\\
+R07 & MAR & 81.8 & 1.22 & 0.0 & 34.4 & 4.587 & 81.8\\
+R07 & Joint & 88.3 & 1.02 & 0.0 & 31.6 & 9.919 & 88.3\\
+R07 & Oracle W & 91.2 & 0.90 & 0.0 & 31.6 & 10.786 & 91.2\\
+R07 & Sequential & 79.0 & 1.29 & 0.0 & 34.4 & 10.724 & 79.0\\
+R07 & Uncentered & 88.3 & 1.02 & 0.0 & 31.6 & 9.925 & 88.3\\
+R08 & MAR & 50.3 & 1.58 & 0.0 & 31.7 & 4.042 & 50.3\\
+R08 & Joint & 57.6 & 1.56 & 0.0 & 26.9 & 4.255 & 57.6\\
+R08 & Oracle W & 62.8 & 1.53 & 0.0 & 26.9 & 3.719 & 62.8\\
+R08 & Sequential & 63.6 & 1.52 & 0.0 & 31.7 & 4.594 & 63.6\\
+R08 & Uncentered & 57.6 & 1.56 & 0.0 & 26.9 & 4.255 & 57.6\\
+R09 & MAR & 87.9 & 1.03 & 0.0 & 0.0 & 0.582 & 87.9\\
+R09 & Joint & 86.9 & 1.07 & 0.0 & 0.0 & 3.334 & 86.9\\
+R09 & Oracle W & 92.2 & 0.85 & 0.0 & 0.0 & 3.580 & 92.2\\
+R09 & Sequential & 60.6 & 1.55 & 0.0 & 0.0 & 1.201 & 60.6\\
+R09 & Uncentered & 86.9 & 1.07 & 0.0 & 0.0 & 3.337 & 86.9\\
+R10 & MAR & 52.9 & 1.58 & 0.0 & 0.0 & 0.507 & 52.9\\
+R10 & Joint & 67.8 & 1.48 & 0.0 & 0.0 & 0.780 & 67.8\\
+R10 & Oracle W & 70.5 & 1.44 & 0.0 & 0.0 & 0.701 & 70.5\\
+R10 & Sequential & 93.0 & 0.81 & 0.0 & 0.0 & 0.720 & 93.0\\
+R10 & Uncentered & 67.9 & 1.48 & 0.0 & 0.0 & 0.780 & 67.9\\
+R11 & MAR & 14.7 & 1.12 & 0.0 & 0.0 & 0.156 & 14.7\\
+R11 & Joint & 78.5 & 1.30 & 0.0 & 0.0 & 0.556 & 78.5\\
+R11 & Oracle W & 91.7 & 0.87 & 0.0 & 0.0 & 0.603 & 91.7\\
+R11 & Sequential & 59.1 & 1.55 & 0.0 & 0.0 & 0.302 & 59.1\\
+R11 & Uncentered & 78.6 & 1.30 & 0.0 & 0.0 & 0.556 & 78.6\\
+R12 & MAR & 11.9 & 1.02 & 0.0 & 0.0 & 0.140 & 11.9\\
+R12 & Joint & 82.0 & 1.21 & 0.0 & 0.0 & 0.197 & 82.0\\
+R12 & Oracle W & 85.2 & 1.12 & 0.0 & 0.0 & 0.187 & 85.2\\
+R12 & Sequential & 93.9 & 0.76 & 0.0 & 0.0 & 0.204 & 93.9\\
+R12 & Uncentered & 82.0 & 1.21 & 0.0 & 0.0 & 0.197 & 82.0\\
+R13 & MAR & 67.1 & 1.49 & 0.0 & 0.0 & 0.276 & 67.1\\
+R13 & Joint & 75.4 & 1.36 & 1.5 & 1.5 & 0.349 & 75.0\\
+R13 & Oracle W & 79.8 & 1.27 & 1.5 & 1.5 & 0.332 & 79.5\\
+R13 & Sequential & 89.5 & 0.97 & 1.5 & 1.5 & 0.348 & 89.3\\
+R13 & Uncentered & 75.4 & 1.36 & 1.5 & 1.5 & 0.349 & 75.0\\
+R14 & MAR & 69.0 & 1.46 & 0.0 & 0.0 & 0.291 & 69.0\\
+R14 & Joint & 80.0 & 1.26 & 1.2 & 1.2 & 0.367 & 79.8\\
+R14 & Oracle W & 79.8 & 1.27 & 1.2 & 1.2 & 0.357 & 79.6\\
+R14 & Sequential & 91.9 & 0.86 & 1.2 & 1.2 & 0.350 & 91.8\\
+R14 & Uncentered & 80.0 & 1.26 & 1.2 & 1.2 & 0.368 & 79.8\\
+R15 & MAR & 73.5 & 1.40 & 0.0 & 0.0 & 0.295 & 73.5\\
+R15 & Joint & 76.2 & 1.35 & 1.8 & 1.8 & 0.357 & 75.8\\
+R15 & Compressed & 84.7 & 1.14 & 1.8 & 1.8 & 0.708 & 84.4\\
+R15 & Oracle W & 80.7 & 1.25 & 1.8 & 1.8 & 0.343 & 80.3\\
+R15 & Sequential & 91.2 & 0.90 & 1.8 & 1.8 & 0.349 & 91.0\\
+R15 & Uncentered & 76.2 & 1.35 & 1.8 & 1.8 & 0.357 & 75.8\\
+R16 & MAR & 70.0 & 1.45 & 0.0 & 0.0 & 0.295 & 70.0\\
+R16 & Joint & 77.6 & 1.32 & 0.9 & 0.9 & 0.357 & 77.4\\
+R16 & Compressed & 76.2 & 1.35 & 0.9 & 0.9 & 0.493 & 76.0\\
+R16 & Oracle W & 80.4 & 1.26 & 0.9 & 0.9 & 0.343 & 80.2\\
+R16 & Sequential & 91.6 & 0.88 & 0.9 & 0.9 & 0.350 & 91.5\\
+R16 & Uncentered & 77.7 & 1.32 & 0.9 & 0.9 & 0.357 & 77.5\\
+R17 & MAR & 70.5 & 1.44 & 0.0 & 0.0 & 0.322 & 70.5\\
+R17 & Joint & 78.5 & 1.30 & 1.4 & 1.4 & 0.522 & 78.2\\
+R17 & Oracle W & 90.0 & 0.95 & 1.4 & 1.4 & 0.764 & 89.9\\
+R17 & Sequential & 69.1 & 1.46 & 1.4 & 1.4 & 0.364 & 68.7\\
+R17 & Uncentered & 78.8 & 1.29 & 1.4 & 1.4 & 0.525 & 78.5\\
+R18 & MAR & 95.1 & 0.68 & 0.0 & 0.0 & 0.250 & 95.1\\
+R18 & Joint & 70.1 & 1.45 & 0.0 & 0.0 & 0.309 & 70.1\\
+R18 & Oracle W & 79.9 & 1.27 & 0.0 & 0.0 & 0.315 & 79.9\\
+R18 & Sequential & 90.2 & 0.94 & 0.0 & 0.0 & 0.315 & 90.2\\
+R18 & Uncentered & 70.1 & 1.45 & 0.0 & 0.0 & 0.309 & 70.1\\
+R19 & MAR & 62.3 & 1.53 & 0.0 & 0.0 & 0.324 & 62.3\\
+R19 & Joint & 74.6 & 1.38 & 4.6 & 4.6 & 0.460 & 73.4\\
+R19 & Oracle W & 69.3 & 1.46 & 4.6 & 4.6 & 0.428 & 67.8\\
+R19 & Sequential & 89.4 & 0.97 & 4.6 & 4.6 & 0.447 & 88.9\\
+R19 & Uncentered & 74.6 & 1.38 & 4.6 & 4.6 & 0.460 & 73.4\\
+R20 & MAR & 19.8 & 1.26 & 0.0 & 0.0 & 0.141 & 19.8\\
+R20 & Joint & 77.0 & 1.33 & 6.0 & 6.0 & 0.178 & 75.5\\
+R20 & Oracle W & 71.9 & 1.42 & 6.0 & 6.0 & 0.171 & 70.1\\
+R20 & Sequential & 90.6 & 0.92 & 6.0 & 6.0 & 0.176 & 90.0\\
+R20 & Uncentered & 77.0 & 1.33 & 6.0 & 6.0 & 0.178 & 75.5\\
+R21 & MAR & 29.0 & 1.43 & 0.0 & 0.0 & 0.146 & 29.0\\
+R21 & Joint & 96.9 & 0.55 & 87.2 & 87.2 & 0.168 & 75.8\\
+R21 & Oracle W & 94.2 & 0.74 & 87.2 & 87.2 & 0.166 & 54.7\\
+R21 & Sequential & 98.1 & 0.43 & 87.2 & 87.2 & 0.161 & 85.2\\
+R21 & Uncentered & 96.9 & 0.55 & 87.2 & 87.2 & 0.168 & 75.8\\
+R22 & MAR & 69.8 & 1.45 & 0.0 & 0.0 & 0.323 & 69.8\\
+R22 & Joint & 76.4 & 1.34 & 1.3 & 1.3 & 0.490 & 76.1\\
+R22 & Oracle W & 89.2 & 0.98 & 1.3 & 1.3 & 0.748 & 89.1\\
+R22 & Sequential & 67.2 & 1.48 & 1.3 & 1.3 & 0.348 & 66.8\\
+R22 & Uncentered & 76.6 & 1.34 & 1.3 & 1.3 & 0.493 & 76.3\\
+R23 & MAR & 67.1 & 1.49 & 0.0 & 0.0 & 0.320 & 67.1\\
+R23 & Joint & 63.7 & 1.52 & 1.8 & 1.8 & 0.369 & 63.0\\
+R23 & Oracle W & 81.2 & 1.24 & 1.8 & 1.8 & 0.343 & 80.9\\
+R23 & Sequential & 81.6 & 1.23 & 1.8 & 1.8 & 0.359 & 81.3\\
+R23 & Uncentered & 63.7 & 1.52 & 1.8 & 1.8 & 0.369 & 63.0\\
+R24 & MAR & 68.8 & 1.47 & 0.0 & 0.0 & 0.275 & 68.8\\
+R24 & Joint & 81.1 & 1.24 & 1.5 & 1.5 & 0.354 & 80.8\\
+R24 & Oracle W & 77.8 & 1.31 & 1.5 & 1.5 & 0.343 & 77.5\\
+R24 & Sequential & 90.9 & 0.91 & 1.5 & 1.5 & 0.346 & 90.8\\
+R24 & Uncentered & 81.1 & 1.24 & 1.5 & 1.5 & 0.354 & 80.8\\
+\bottomrule\end{longtable}\endgroup
+
+\paragraph{All Confidence-Projection Cells and Methods}
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{lrrrr}
+\toprule Cell & $N$ & $\rho$ & $\kappa$ & $\gamma$\\\midrule\endhead
+P01 & 20000 & 0.100 & 0.04 & 0.000\\
+P02 & 20000 & 0.100 & 0.04 & 0.040\\
+P03 & 20000 & 0.100 & 0.04 & 0.125\\
+P04 & 20000 & 0.100 & 0.20 & 0.000\\
+P05 & 20000 & 0.100 & 0.20 & 0.040\\
+P06 & 20000 & 0.100 & 0.20 & 0.125\\
+P07 & 80000 & 0.100 & 0.04 & 0.000\\
+P08 & 80000 & 0.100 & 0.04 & 0.040\\
+P09 & 80000 & 0.100 & 0.04 & 0.125\\
+P10 & 80000 & 0.100 & 0.20 & 0.000\\
+P11 & 80000 & 0.100 & 0.20 & 0.040\\
+P12 & 80000 & 0.100 & 0.20 & 0.125\\
+P13 & 80000 & 0.100 & 0.00 & 0.125\\
+P14 & 80000 & 0.025 & 0.20 & 0.125\\
+P15 & 320000 & 0.100 & 0.20 & 0.125\\
+\bottomrule\end{longtable}\endgroup
+
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{lrr}
+\toprule Cell & Records & Labels\\\midrule\endhead
+P01 & 20000 & 1999.0\\
+P02 & 20000 & 1999.7\\
+P03 & 20000 & 2001.6\\
+P04 & 20000 & 2002.2\\
+P05 & 20000 & 1999.8\\
+P06 & 20000 & 2000.7\\
+P07 & 80000 & 7997.5\\
+P08 & 80000 & 7997.7\\
+P09 & 80000 & 8002.2\\
+P10 & 80000 & 7999.5\\
+P11 & 80000 & 7999.3\\
+P12 & 80000 & 7998.3\\
+P13 & 80000 & 7996.7\\
+P14 & 80000 & 1998.4\\
+P15 & 320000 & 32009.5\\
+\bottomrule\end{longtable}\endgroup
+
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llrrrrrr}
+\toprule Cell & Method & Cov. & MCSE & Fail. & Set cov. & Width & Full $\Theta$\\\midrule\endhead
+P01 & Plug-in & 12.2 & 1.46 & 0.0 & 11.0 & 0.000 & 11.0\\
+P01 & CP & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P01 & Hoeffding & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P02 & Plug-in & 29.6 & 2.04 & 0.0 & 29.6 & 0.000 & 24.0\\
+P02 & CP & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P02 & Hoeffding & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P03 & Plug-in & 64.0 & 2.15 & 0.0 & 64.0 & 2.138 & 28.2\\
+P03 & CP & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P03 & Hoeffding & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P04 & Plug-in & 11.2 & 1.41 & 0.0 & 3.0 & 0.000 & 3.0\\
+P04 & CP & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P04 & Hoeffding & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P05 & Plug-in & 23.4 & 1.89 & 0.0 & 23.4 & 0.000 & 0.6\\
+P05 & CP & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P05 & Hoeffding & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P06 & Plug-in & 61.8 & 2.17 & 0.0 & 61.8 & 0.780 & 0.0\\
+P06 & CP & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P06 & Hoeffding & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P07 & Plug-in & 13.8 & 1.54 & 0.0 & 12.8 & 0.000 & 12.8\\
+P07 & CP & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P07 & Hoeffding & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P08 & Plug-in & 53.8 & 2.23 & 0.0 & 53.8 & 1.868 & 36.4\\
+P08 & CP & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P08 & Hoeffding & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P09 & Plug-in & 72.4 & 2.00 & 0.0 & 72.4 & 1.556 & 3.6\\
+P09 & CP & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P09 & Hoeffding & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P10 & Plug-in & 10.6 & 1.38 & 0.0 & 3.6 & 0.000 & 3.6\\
+P10 & CP & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P10 & Hoeffding & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P11 & Plug-in & 49.0 & 2.24 & 0.0 & 49.0 & 0.887 & 0.0\\
+P11 & CP & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P11 & Hoeffding & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P12 & Plug-in & 68.6 & 2.08 & 0.0 & 68.6 & 0.481 & 0.0\\
+P12 & CP & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P12 & Hoeffding & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P13 & Plug-in & 68.4 & 2.08 & 0.0 & 63.8 & 3.000 & 63.8\\
+P13 & CP & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P13 & Hoeffding & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P14 & Plug-in & 62.0 & 2.17 & 0.0 & 62.0 & 0.784 & 0.0\\
+P14 & CP & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P14 & Hoeffding & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+P15 & Plug-in & 70.0 & 2.05 & 0.0 & 70.0 & 0.227 & 0.0\\
+P15 & CP & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 99.6\\
+P15 & Hoeffding & 100.0 & 0.00 & 0.0 & 100.0 & 3.000 & 100.0\\
+\bottomrule\end{longtable}\endgroup
+
+\paragraph{Reproduction and Provenance}
+The new studies contain 73,500 independent simulated datasets and 396,500 method evaluations. Consolidated replication files, complete summaries, Wilson intervals, paired contrasts, actual-count ledgers, failure reasons, set components, protocols, code hashes, and separate diagnostic logs are distributed under \path{stage6/}. The same generated observations are shared by feasible comparators within a replication. Oracle columns and the post-confirmatory drift-removal calculation are explicitly marked and excluded from feasible-method claims.
+
+From the package root, the principal commands are
+\begin{verbatim}
+python stage6/code/verify_mar.py
+python stage6/code/verify_mnar.py
+python stage6/code/verify_projection.py
+python stage6/code/mar_study.py --workers 7
+python stage6/code/mnar_study.py --workers 1
+python stage6/code/projection_study.py --workers 1
+python stage6/code/analyze_stage6.py
+python stage6/code/diagnose_mnar_drift.py
+python stage6/code/figures_tables.py
+python build.py
+python stage6/code/verify_preservation.py
+\end{verbatim}
+BLAS and OpenMP use one thread per process. The package records Python, NumPy, SciPy, pandas, Matplotlib, hardware limits, and the exact code hashes. Large simulations create restartable batches. The distribution retains consolidated results; a replay can regenerate the batches without replacing the frozen protocols. The inference runs overlapped with other computation; their wall times are not isolated throughput benchmarks. Separate fresh-process row-generation and estimation timings are reported in the execution audit.
+
+\emph{Recovery of the preceding archive.}
+The received Stage-5 ZIP ended before its central directory, inside the nonlinear replication file. Its 514 complete entries were decompressed and CRC-verified. All mathematical statements and proofs were recovered from intact sources and redundant pre-MNAR source copies; that recovered historical edition contained 125 numbered statements and 119 full proofs. The main and supplement PDFs were independently complete. Bibliography and supplement assembly were restored using those PDFs and intact development sources.
+
+Of the earlier nonlinear experiment's 236,000 rows, 227,500 were recovered directly. The remaining 8,500 numerical records were regenerated from the unchanged experiment and seed map. An overlapping replication verifies agreement in all scientific fields; complete recomputed summaries are checked against retained outputs. Original execution times for the missing tail are unavailable and remain missing; replay times are separate. The unavailable legacy metadata and utility files are listed in the recovery ledger. No reconstructed file is described as byte-identical. Of the 337 previously frozen empirical files, the audit distinguishes preserved bytes, deterministic reconstructions, and unavailable legacy items. All new Stage-6 replication records are complete.
+
+This provenance repair does not add evidence for a theorem. The deterministic reference checks establish implementation identities and counterexample behavior; they are not formal proofs or Monte Carlo coverage guarantees. All theorem assumptions, including drift, moment, rank, and variance conditions, remain explicit. The present results do not validate arbitrary self-supervised encoders, dependence across event rows, unrestricted MNAR, a population advertising effect, or empirical attainment of either canonical-gradient efficiency bound.
+
+
+\paragraph{Complete Rich-Law Table}\phantomsection\label{sec:complete_rich_law}
+J denotes original joint; S, sequential; M, MAR under the generated
+observation law; R, repaired full variance; E, repaired evaluation-only
+variance. Rc/Ec use the compressed channel. Percentages use all 1,000
+replications except the explicitly conditional success column. Width is
+the unconditional median; unbounded sets have infinite width. Zero
+successful fits give ``--'', not a coverage estimate.
+\begingroup\small\begin{longtable}{llrrrrr}
+\toprule
+Cell & Method & Cover & Fail & Cover$\mid$success & Unbounded & Median width\\\midrule
+\endfirsthead
+\toprule
+Cell & Method & Cover & Fail & Cover$\mid$success & Unbounded & Median width\\\midrule
+\endhead
+R01 & M & 81.9 & 0.0 & 81.9 & 35.1 & 8.208\\
+R01 & J & 86.5 & 0.3 & 86.5 & 30.8 & 10.290\\
+R01 & R & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R01 & E & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R01 & S & 82.6 & 0.3 & 82.5 & 35.4 & 12.897\\
+R02 & M & 70.1 & 0.0 & 70.1 & 36.6 & 7.504\\
+R02 & J & 61.3 & 0.0 & 61.3 & 34.1 & 7.441\\
+R02 & R & 99.5 & 85.9 & 96.5 & 99.3 & $\infty$\\
+R02 & E & 92.8 & 85.9 & 48.9 & 98.9 & $\infty$\\
+R02 & S & 66.1 & 0.0 & 66.1 & 36.6 & 8.879\\
+R03 & M & 92.4 & 0.0 & 92.4 & 0.0 & 1.222\\
+R03 & J & 88.3 & 0.0 & 88.3 & 2.0 & 3.801\\
+R03 & R & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R03 & E & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R03 & S & 78.9 & 0.0 & 78.9 & 0.0 & 1.813\\
+R04 & M & 85.6 & 0.0 & 85.6 & 0.0 & 0.998\\
+R04 & J & 67.2 & 0.1 & 67.2 & 0.3 & 1.428\\
+R04 & R & 98.6 & 86.3 & 89.8 & 86.3 & $\infty$\\
+R04 & E & 92.7 & 86.3 & 46.7 & 86.3 & $\infty$\\
+R04 & S & 87.0 & 0.1 & 87.0 & 0.1 & 1.193\\
+R05 & M & 71.0 & 0.0 & 71.0 & 0.0 & 0.320\\
+R05 & J & 82.2 & 1.2 & 82.0 & 1.2 & 0.711\\
+R05 & R & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R05 & E & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R05 & S & 69.4 & 1.2 & 69.0 & 1.2 & 0.442\\
+R06 & M & 70.0 & 0.0 & 70.0 & 0.0 & 0.282\\
+R06 & J & 77.6 & 0.9 & 77.4 & 0.9 & 0.358\\
+R06 & R & 99.4 & 91.0 & 93.3 & 91.0 & $\infty$\\
+R06 & E & 94.5 & 91.0 & 38.9 & 91.0 & $\infty$\\
+R06 & S & 91.6 & 0.9 & 91.5 & 0.9 & 0.348\\
+R07 & M & 81.6 & 0.0 & 81.6 & 35.4 & 8.667\\
+R07 & J & 87.9 & 0.0 & 87.9 & 31.6 & 15.733\\
+R07 & R & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R07 & E & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R07 & S & 76.3 & 0.0 & 76.3 & 35.4 & 21.201\\
+R08 & M & 47.9 & 0.0 & 47.9 & 34.2 & 8.906\\
+R08 & J & 60.6 & 0.0 & 60.6 & 32.6 & 7.168\\
+R08 & R & 95.6 & 0.0 & 95.6 & 96.2 & $\infty$\\
+R08 & E & 43.9 & 0.0 & 43.9 & 92.3 & $\infty$\\
+R08 & S & 65.4 & 0.0 & 65.4 & 34.2 & 8.798\\
+R09 & M & 87.1 & 0.0 & 87.1 & 0.0 & 0.586\\
+R09 & J & 88.6 & 0.0 & 88.6 & 0.0 & 3.353\\
+R09 & R & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R09 & E & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R09 & S & 61.1 & 0.0 & 61.1 & 0.0 & 1.204\\
+R10 & M & 53.3 & 0.0 & 53.3 & 0.0 & 0.505\\
+R10 & J & 65.4 & 0.0 & 65.4 & 0.0 & 0.775\\
+R10 & R & 96.1 & 0.1 & 96.1 & 0.1 & 1.087\\
+R10 & E & 47.7 & 0.1 & 47.6 & 0.1 & 0.334\\
+R10 & S & 92.2 & 0.0 & 92.2 & 0.0 & 0.719\\
+R11 & M & 15.5 & 0.0 & 15.5 & 0.0 & 0.156\\
+R11 & J & 78.5 & 0.0 & 78.5 & 0.0 & 0.557\\
+R11 & R & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R11 & E & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R11 & S & 56.8 & 0.0 & 56.8 & 0.0 & 0.302\\
+R12 & M & 11.6 & 0.0 & 11.6 & 0.0 & 0.139\\
+R12 & J & 81.8 & 0.0 & 81.8 & 0.0 & 0.197\\
+R12 & R & 95.5 & 2.0 & 95.4 & 2.0 & 0.291\\
+R12 & E & 45.1 & 2.0 & 44.0 & 2.0 & 0.087\\
+R12 & S & 93.7 & 0.0 & 93.7 & 0.0 & 0.205\\
+R13 & M & 70.7 & 0.0 & 70.7 & 0.0 & 0.275\\
+R13 & J & 75.8 & 2.1 & 75.3 & 2.1 & 0.350\\
+R13 & R & 99.5 & 88.9 & 95.5 & 88.9 & $\infty$\\
+R13 & E & 91.5 & 88.9 & 23.4 & 88.9 & $\infty$\\
+R13 & S & 90.6 & 2.1 & 90.4 & 2.1 & 0.348\\
+R14 & M & 69.4 & 0.0 & 69.4 & 0.0 & 0.291\\
+R14 & J & 78.1 & 1.3 & 77.8 & 1.3 & 0.370\\
+R14 & R & 99.4 & 89.4 & 94.3 & 89.4 & $\infty$\\
+R14 & E & 95.9 & 89.4 & 61.3 & 89.4 & $\infty$\\
+R14 & S & 90.2 & 1.3 & 90.1 & 1.3 & 0.354\\
+R15 & M & 69.5 & 0.0 & 69.5 & 0.0 & 0.294\\
+R15 & J & 76.6 & 1.6 & 76.2 & 1.6 & 0.357\\
+R15 & R & 99.6 & 90.5 & 95.8 & 90.5 & $\infty$\\
+R15 & Rc & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R15 & E & 95.0 & 90.5 & 47.4 & 90.5 & $\infty$\\
+R15 & Ec & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R15 & S & 89.1 & 1.6 & 88.9 & 1.6 & 0.349\\
+R16 & M & 72.0 & 0.0 & 72.0 & 0.0 & 0.294\\
+R16 & J & 75.4 & 1.5 & 75.0 & 1.5 & 0.356\\
+R16 & R & 99.4 & 89.1 & 94.5 & 89.1 & $\infty$\\
+R16 & Rc & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R16 & E & 94.1 & 89.1 & 45.9 & 89.1 & $\infty$\\
+R16 & Ec & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R16 & S & 90.7 & 1.5 & 90.6 & 1.5 & 0.349\\
+R17 & M & 72.3 & 0.0 & 72.3 & 0.0 & 0.323\\
+R17 & J & 79.5 & 1.3 & 79.2 & 1.3 & 0.524\\
+R17 & R & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R17 & E & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R17 & S & 69.3 & 1.3 & 68.9 & 1.3 & 0.362\\
+R18 & M & 95.0 & 0.0 & 95.0 & 0.0 & 0.250\\
+R18 & J & 72.5 & 0.3 & 72.4 & 0.3 & 0.308\\
+R18 & R & 99.3 & 77.6 & 96.9 & 77.6 & $\infty$\\
+R18 & E & 88.9 & 77.6 & 50.4 & 77.6 & $\infty$\\
+R18 & S & 91.5 & 0.3 & 91.5 & 0.3 & 0.313\\
+R19 & M & 65.3 & 0.0 & 65.3 & 0.0 & 0.324\\
+R19 & J & 73.6 & 4.0 & 72.5 & 4.0 & 0.465\\
+R19 & R & 100.0 & 99.6 & 100.0 & 99.6 & $\infty$\\
+R19 & E & 99.9 & 99.6 & 75.0 & 99.6 & $\infty$\\
+R19 & S & 89.2 & 4.0 & 88.8 & 4.0 & 0.452\\
+R20 & M & 19.6 & 0.0 & 19.6 & 0.0 & 0.141\\
+R20 & J & 74.9 & 4.6 & 73.7 & 4.6 & 0.178\\
+R20 & R & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R20 & E & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R20 & S & 89.4 & 4.6 & 88.9 & 4.6 & 0.176\\
+R21 & M & 29.1 & 0.0 & 29.1 & 0.0 & 0.145\\
+R21 & J & 96.3 & 86.3 & 73.0 & 86.3 & $\infty$\\
+R21 & R & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R21 & E & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R21 & S & 97.9 & 86.3 & 84.7 & 86.3 & $\infty$\\
+R22 & M & 72.9 & 0.0 & 72.9 & 0.0 & 0.321\\
+R22 & J & 77.0 & 1.2 & 76.7 & 1.2 & 0.493\\
+R22 & R & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R22 & E & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R22 & S & 69.9 & 1.2 & 69.5 & 1.2 & 0.350\\
+R23 & M & 69.1 & 0.0 & 69.1 & 0.0 & 0.320\\
+R23 & J & 63.2 & 1.8 & 62.5 & 1.8 & 0.369\\
+R23 & R & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R23 & E & 100.0 & 100.0 & -- & 100.0 & $\infty$\\
+R23 & S & 82.3 & 1.8 & 82.0 & 1.8 & 0.358\\
+R24 & M & 67.9 & 0.0 & 67.9 & 0.0 & 0.274\\
+R24 & J & 81.7 & 0.8 & 81.6 & 0.8 & 0.352\\
+R24 & R & 95.2 & 1.7 & 95.1 & 1.7 & 0.331\\
+R24 & E & 72.6 & 1.7 & 72.1 & 1.7 & 0.174\\
+R24 & S & 93.4 & 0.8 & 93.3 & 0.8 & 0.347\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+There are 44,228 failed rich-law method evaluations. Original joint and
+sequential each have 1,093 recovery-critic Gram failures. Each raw repaired
+variant has 1,093 inherited direction-Gram failures, 62 singular recovery
+systems, and 17,866 recovery-strength failures. Each compressed variant
+has 31 direction-Gram and 1,969 strength failures. The MAR diagnostic has
+no numerical failure. These counts describe different methods evaluated
+on shared datasets and must not be summed as independent experiments.
+
+Unconditional repaired coverage in small-budget cells largely reflects
+these conservative fallbacks. For example, R04 has 137 successful repaired
+fits, with conditional-success coverage 89.8\%; its unconditional coverage
+is 98.6\%. Conditioning on passing a data-dependent gate is a different
+inferential event from the unconditional theorem. The table reports it
+to expose performance rather than to assert conditional validity.
+
+\paragraph{Projection Implementation and Complete Table}
+The coherent methods use error budgets .025 for the observed law, .020
+for 12 channel probabilities, and .005 for four $V$ margins plus $\rho$.
+The CP version assigns the observed-law budget across its 32 observed
+cells. The split-likelihood version halves the sample independently,
+uses $(C_o^{\rm tr}+1/2)/(n_{\rm tr}+16)$ as numerator probabilities,
+and applies the single likelihood region to the other half. Aggregate
+and channel bands use all observations; their dependence is handled by
+the union bound. There is no selected-label-only replacement of the joint
+observed law.
+
+For the likelihood relaxation, tangent anchors are the smoothed evaluation
+frequency times $\{1/4,1/2,3/4,1,3/2,2,4\}$, capped at one, together with
+one. Logarithm enclosures use 24 atanh terms after binary range reduction.
+Proposition~\ref{mn7-prop:mesh} shows why a fixed relative tangent grid
+need not yield a contracting observed-law likelihood region. This computational
+limitation is distinct from the validity of split likelihood; the frozen
+implementation and its adverse results are retained. The physical bound is $\omega\le2$, bridge bound
+$|h|\le1$, and scientific target range $[-1.5,1.5]$, exactly as in Stage 6.
+This experiment does not supply an unbounded-bridge confidence theorem.
+
+B denotes the previous coefficientwise CP projection, C the coherent CP
+projection, and U the split-likelihood outer projection. ``Set cover''
+means containment of the independently calculated entire population
+identified set. Each row uses 200 replications. The independent population
+reference is the Stage-6 missing-mass LP, cross-checked against its weight
+parameterization. Each empirical endpoint has a dual certificate.
+\begingroup\small\begin{longtable}{llrrrrr}
+\toprule
+Cell & Method & Set cover & Full space & Mean width & Median width & Failures\\\midrule
+\endfirsthead
+\toprule
+Cell & Method & Set cover & Full space & Mean width & Median width & Failures\\\midrule
+\endhead
+P01 & C & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P01 & U & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P01 & B & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P02 & C & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P02 & U & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P02 & B & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P03 & C & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P03 & U & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P03 & B & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P04 & C & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P04 & U & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P04 & B & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P05 & C & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P05 & U & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P05 & B & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P06 & C & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P06 & U & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P06 & B & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P07 & C & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P07 & U & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P07 & B & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P08 & C & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P08 & U & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P08 & B & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P09 & C & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P09 & U & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P09 & B & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P10 & C & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P10 & U & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P10 & B & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P11 & C & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P11 & U & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P11 & B & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P12 & C & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P12 & U & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P12 & B & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P13 & C & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P13 & U & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P13 & B & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P14 & C & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P14 & U & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P14 & B & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P15 & C & 100.0 & 0.0 & 2.334 & 2.327 & 0\\
+P15 & U & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+P15 & B & 100.0 & 100.0 & 3.000 & 3.000 & 0\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\begin{figure}[!ht]\centering
+\includegraphics[width=.95\linewidth]{stage7/figures/projection_widths.pdf}
+\caption{Median widths for all projection cells. The dashed line is the
+full scientific range, of width three. Coherent CP improves only P15;
+the split-likelihood outer version remains at the full range.}
+\label{fig:stage7_projection}
+\end{figure}
+
+\paragraph{Reproduction and Interpretation}
+The complete distributions of set geometries, widths, failures, coverage,
+Wilson intervals and paired Monte Carlo standard errors are retained in
+\path{stage7/results/}. Analytic derivatives were checked against
+independent complex-step perturbations on all three input laws. Further
+checks cover zero population drift, count centering, singular-system
+rejection, true-law embeddings, rational logarithm enclosures, and dual
+residual penalties. These are implementation checks, not formal proof
+verification. All frozen code hashes match after execution.
+
+A post-confirmatory feasibility audit found a reference-effect variance
+positivity diagnostic before set construction in the frozen code. The
+deployable implementation, \texttt{repaired\_mnar\_feasible.py}, replaces
+that guard by a data-only covariance-trace check and computes reference-effect
+assessment only after constructing the set. A complete matched replay of
+all 24,000 original rich-law datasets verifies identical confidence sets
+in all 124,000 method evaluations and identical values in 3,670,210
+scientific fields. No outcome, gate failure, or coverage result changed.
+The original frozen source and all original records remain intact. This
+replay is an implementation audit, not an additional independent experiment.
+
+From the package root:
+\begin{verbatim}
+python stage7/code/verify_stage7.py
+python stage7/code/run_stage7.py rich --workers 6
+python stage7/code/run_stage7.py projection --workers 2
+python stage7/code/analyze_stage7.py
+python stage7/code/figures_tables.py
+python stage7/code/audit_feasibility.py
+python build.py
+python stage7/code/verify_integration.py
+\end{verbatim}
+The studies operate on exact multinomial sufficient counts. They are
+finite-support statistical experiments, not new raw-log throughput
+benchmarks or real-data causal validation. The original large-log and
+public-release evidence remains separately documented.
+
+The pooled construction and its approximation-bias analysis are evaluated next, with the preceding frozen results retained.
+\begin{table}[!ht]\centering\small
+\caption{Frozen Stage-8 recovery comparison, 500 independent datasets per cell. Entries are coverage / fit-fallback percentages. C denotes the compressed view. All finite-bound sets equal $[-1.5,1.5]$. R19 violates shadow exclusion and carries no coverage guarantee.}
+\label{tab:stage8_full}
+\begin{tabular}{lrrr}\toprule
+Cell & Saturated & Pooled A & Selected\\\midrule
+R01 & 100.0 / 100.0 & 99.8 / 99.6 & 92.0 / 1.2\\
+R02 & 99.8 / 85.2 & 94.8 / 0.0 & 95.0 / 0.0\\
+R03 & 100.0 / 100.0 & 100.0 / 100.0 & 90.2 / 2.0\\
+R04 & 99.2 / 84.8 & 93.4 / 0.0 & 95.4 / 0.0\\
+R05 & 100.0 / 100.0 & 100.0 / 100.0 & 93.6 / 2.0\\
+R06 & 99.6 / 89.4 & 95.2 / 0.0 & 96.2 / 0.0\\
+R07 & 100.0 / 100.0 & 97.4 / 33.6 & 76.2 / 0.0\\
+R08 & 95.6 / 0.0 & 97.2 / 0.0 & 95.0 / 0.0\\
+R09 & 100.0 / 100.0 & 98.2 / 36.0 & 61.6 / 0.0\\
+R10 & 94.2 / 0.0 & 94.0 / 0.0 & 94.0 / 0.0\\
+R11 & 100.0 / 100.0 & 98.2 / 34.8 & 77.6 / 0.0\\
+R12 & 93.4 / 1.2 & 94.0 / 0.0 & 95.4 / 0.0\\
+R13 & 99.4 / 89.8 & 96.4 / 0.0 & 96.6 / 0.0\\
+R14 & 99.8 / 88.4 & 95.6 / 0.0 & 95.8 / 0.0\\
+R15 & 99.2 / 87.4 & 96.0 / 0.0 & 95.8 / 0.0\\
+R15C & 100.0 / 100.0 & 100.0 / 100.0 & 93.4 / 1.2\\
+R16 & 99.6 / 86.4 & 96.4 / 0.0 & 96.0 / 0.0\\
+R16C & 100.0 / 100.0 & 100.0 / 100.0 & 100.0 / 100.0\\
+R17 & 100.0 / 100.0 & 100.0 / 100.0 & 100.0 / 98.8\\
+R18 & 99.4 / 77.0 & 94.4 / 0.0 & 94.4 / 0.0\\
+R19 & 100.0 / 99.8 & 95.8 / 0.2 & 56.8 / 0.0\\
+R20 & 100.0 / 100.0 & 96.0 / 0.0 & 96.0 / 0.0\\
+R21 & 100.0 / 100.0 & 95.6 / 0.0 & 95.8 / 0.0\\
+R22 & 100.0 / 100.0 & 100.0 / 100.0 & 100.0 / 100.0\\
+R23 & 100.0 / 100.0 & 96.6 / 13.8 & 95.0 / 0.0\\
+R24 & 95.6 / 2.8 & 96.0 / 0.0 & 95.8 / 0.0\\
+R25 & 100.0 / 98.2 & 93.8 / 0.0 & 100.0 / 98.2\\
+R26 & 100.0 / 99.8 & 90.0 / 0.0 & 93.8 / 0.0\\
+R27 & 100.0 / 100.0 & 95.0 / 0.0 & 87.0 / 0.0\\
+R28 & 100.0 / 100.0 & 100.0 / 100.0 & 86.0 / 24.6\\
+\bottomrule\end{tabular}
+\end{table}
+\begin{table}[!ht]\centering\small
+\caption{Independent-J dictionary selection frequencies (\%). An absent model has zero selections. One R22 singular fit is not assigned a selected model.}
+\label{tab:stage8_selection}
+\begin{tabular}{lrrrr}\toprule Cell & Constant & $(1,ZQ)$ & A & V\\\midrule
+R01 & 98.6 & 1.4 & 0.0 & 0.0\\
+R02 & 0.0 & 100.0 & 0.0 & 0.0\\
+R03 & 97.6 & 2.4 & 0.0 & 0.0\\
+R04 & 0.0 & 100.0 & 0.0 & 0.0\\
+R05 & 97.6 & 2.4 & 0.0 & 0.0\\
+R06 & 0.0 & 99.6 & 0.4 & 0.0\\
+R07 & 80.2 & 19.8 & 0.0 & 0.0\\
+R08 & 0.0 & 100.0 & 0.0 & 0.0\\
+R09 & 82.6 & 17.4 & 0.0 & 0.0\\
+R10 & 0.0 & 100.0 & 0.0 & 0.0\\
+R11 & 84.2 & 15.8 & 0.0 & 0.0\\
+R12 & 0.0 & 100.0 & 0.0 & 0.0\\
+R13 & 0.0 & 99.8 & 0.2 & 0.0\\
+R14 & 0.0 & 100.0 & 0.0 & 0.0\\
+R15 & 0.0 & 100.0 & 0.0 & 0.0\\
+R16 & 0.0 & 100.0 & 0.0 & 0.0\\
+R17 & 100.0 & 0.0 & 0.0 & 0.0\\
+R18 & 0.0 & 100.0 & 0.0 & 0.0\\
+R19 & 0.0 & 100.0 & 0.0 & 0.0\\
+R20 & 0.0 & 100.0 & 0.0 & 0.0\\
+R21 & 0.0 & 100.0 & 0.0 & 0.0\\
+R22 & 99.8 & 0.0 & 0.0 & 0.0\\
+R23 & 0.0 & 100.0 & 0.0 & 0.0\\
+R24 & 0.0 & 100.0 & 0.0 & 0.0\\
+R25 & 0.0 & 0.0 & 0.0 & 100.0\\
+R26 & 0.0 & 99.6 & 0.4 & 0.0\\
+R27 & 0.6 & 99.4 & 0.0 & 0.0\\
+R28 & 88.4 & 11.4 & 0.2 & 0.0\\
+\bottomrule\end{tabular}\end{table}
+
+\paragraph{Calibration, Precision and Selection Cost}
+The raw 28-cell comparison contains 14,000 fits of each method.
+Saturated, fixed-A and selected regular recovery have respectively
+11,451, 3,590 and 1,634 fit fallbacks. Their raw aggregate coverage is
+99.10\%, 96.42\% and 90.96\%; these aggregate values mix laws and include
+whole-line sets, so they are not universal calibration claims.
+For the original 24 cells, fallback counts are 9,461, 3,090 and 1,020
+among 12,000 fits. The finite-bound route has one undefined-fit fallback
+at R22; even on every successful fit its interval is the full range.
+Both compressed views add 1,000 matched datasets already counted in
+their corresponding raw cells, and 4,000 additional evaluations.
+
+R06/R10/R12/R24 selected coverage is 96.2/94.0/95.4/95.8\%, all without
+regular fit fallback. Their median widths are
+$.2127/.4003/.1060/.1868$. R10 has all 500 finite matched pairs with
+saturated recovery; its mean width reduction is $.7026$ (MCSE $.00390$).
+R06 has only 53 such pairs because the saturated procedure mostly returns
+the whole line; its finite-pair mean reduction $.3621$ (MCSE $.00920$)
+is conditional on that intersection. Full paired comparisons, Monte Carlo
+standard errors and Wilson coverage intervals are retained in the CSVs.
+
+Selected-model coverage in weak-recovery R07/R09/R11 is
+76.2/61.6/77.6\%. The constant dictionary is selected
+80.2/82.6/84.2\% of the time. It misses the $ZQ$ modulation of recovery;
+an apparently small prediction discrepancy is magnified by inversion.
+The R09 population drift is $.0291366$ and causal slope $.0555842$,
+giving root $.924188$. Under the correct interaction dictionary the
+drift is zero and root $.4$. These post-confirmatory population
+calculations use no new datasets, do not enter fitting, and do not
+retune the reported methods. R25 selects the correct V-saturated channel
+on every replication but reintroduces 98.2\% stability fallback. R27
+selects the shared interaction dictionary in 99.4\% of fits and fails
+to accommodate stratum heterogeneity. This is the empirical
+approximation--complexity tradeoff, rather than a resolved automatic
+adaptation guarantee.
+
+\paragraph{Adaptive Projection}
+The observed-law likelihood split, confidence budgets and scientific
+bounds are unchanged. The fixed and adaptive likelihood methods receive
+identical counts and initial constraints. Each adaptive cut is a valid
+outer log tangent; every endpoint uses exact rational dual residual
+correction. Stopping deficits use floating-point logarithms and are
+diagnostic only. The 30-round cap preserves the last certified outer bound.
+It is not counted as a failed solver or as certified convergence.
+Adaptive projection contains the whole population compatible set in all
+1,500 fresh datasets, with no solver failures and two certified endpoints
+per fit. In P15 its mean width is $2.3735$, compared with $3$ for the fixed
+tangent grid: a $20.88\%$ reduction, or $0.6265$ (paired MCSE $0.01142$).
+Coherent CP is still narrower, with mean width $2.3239$; the adaptive-minus-CP
+width difference is $0.04963$ (MCSE $0.00527$). Both procedures return the
+full scientific range in every dataset outside P15. Adaptive refinement
+reaches its cap in 1,060 of 1,500 fits ($70.67\%$); 1,711 of 3,000 endpoint
+solutions attain the numerical likelihood tolerance. These caps preserve
+outer coverage but prevent a blanket computational-convergence claim.
+The adaptive method therefore repairs the fixed-grid precision failure in
+one cell without establishing dominance or generally informative projection.
+
+\begin{table}[!ht]\centering\small
+\caption{Projection comparison, 100 independent datasets per cell. All three methods contain the whole population compatible set in every replicate. Width is the unconditional mean; cap is the adaptive refinement-cap frequency.}
+\label{tab:stage8_projection}
+\begin{tabular}{lrrrr}\toprule Cell & CP width & Fixed UL width & Adaptive width & Cap (\%)\\\midrule
+P01 & 3.0000 & 3.0000 & 3.0000 & 82\\
+P02 & 3.0000 & 3.0000 & 3.0000 & 83\\
+P03 & 3.0000 & 3.0000 & 3.0000 & 77\\
+P04 & 3.0000 & 3.0000 & 3.0000 & 45\\
+P05 & 3.0000 & 3.0000 & 3.0000 & 50\\
+P06 & 3.0000 & 3.0000 & 3.0000 & 56\\
+P07 & 3.0000 & 3.0000 & 3.0000 & 76\\
+P08 & 3.0000 & 3.0000 & 3.0000 & 79\\
+P09 & 3.0000 & 3.0000 & 3.0000 & 89\\
+P10 & 3.0000 & 3.0000 & 3.0000 & 79\\
+P11 & 3.0000 & 3.0000 & 3.0000 & 73\\
+P12 & 3.0000 & 3.0000 & 3.0000 & 64\\
+P13 & 3.0000 & 3.0000 & 3.0000 & 82\\
+P14 & 3.0000 & 3.0000 & 3.0000 & 37\\
+P15 & 2.3239 & 3.0000 & 2.3735 & 88\\
+\bottomrule\end{tabular}\end{table}
+\begin{figure}[!ht]\centering
+\includegraphics[width=.98\linewidth]{stage8/figures/projection_comparison.pdf}
+\caption{Mean projected width, with $1.96$ Monte Carlo standard errors.
+The dashed line is the full scientific target range and the unchanged
+fixed-grid likelihood width. Statistical coverage and computational
+informativeness are assessed separately.}
+\label{mn8-fig:projection}
+\end{figure}
+
+\paragraph{Verification and What Is Not Established}
+The pre-confirmatory audit contains 119 numerical checks: complex-step
+derivatives for all three blocks and all candidate dictionaries,
+probability centering, exact population drift, misspecification bounds,
+physical restrictions, and new-tangent containment with endpoint
+certificates. The preceding empirical evidence is retained. This pooled-recovery study supplied seven pre-confirmatory results and one post-confirmatory diagnostic proposition. The complete current statement map is provided with the package.
+
+The new study improves the implementable affine branch and exposes the
+limits of predictive selection. It establishes neither generic
+representation-learning rates nor useful finite-sample bounds across
+arbitrary channels. It supplies no new real-data MNAR validation.
+The existing public-log masking evidence remains a conditional experiment;
+a scientifically justified real shadow measurement is still required for
+an application of the MNAR branch. These finite comparisons do not establish global efficiency.
+

@@ -1,0 +1,17 @@
+{
+  "protocol_sha256": "1d5e8e439dc17693e05fb59e255aadd5f898670bfad961d796ce505a1b782dc2",
+  "code_sha256": "4dd67203e7465037615bfa0d22f67597d5bb7eb6f84728141e00e51bb2729cad",
+  "source_hashes": {
+    "feature_state.json": "b8bc28006a5fb977fbf44ba80587df31c25cda628c821646c0efab3c3e137908",
+    "fit_coefficients.npz": "096311fe6ad83c0cf473df36c0d4f3edeaa78c3603b131f6f2a4eeaa06cae753",
+    "protocol.json": "4b9d346f67888f55b3c8950f996ce6fc1450f6656e3f88ef8756c05d45c75f6f",
+    "run_criteo.py": "87ac58447181d71391456b2117ed4de2ebe1b0437b44d7643482ded36e50e88d",
+    "split_metadata.json": "f7a9367490d0a95b7d45e569df7990c40b94d053556e570d85e0d4a7e526c63b"
+  },
+  "training_sha256": "5fd6911f62845f13908a2cd2c995971cde839f2dc3eb59f0ee5252e8d0e4dd9c",
+  "cuts": [
+    21.93292750022878,
+    24.450193346375208
+  ],
+  "description": "No evaluation labels or reference statistics used."
+}

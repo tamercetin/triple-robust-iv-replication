@@ -1,0 +1,32 @@
+{
+  "data_sha256": "2716e1bf0fd157a93b5bf86924d9088419dfbac2022c6cd90030220634f616dc",
+  "split_sha256": "a7d74685cd80604747e9278a04d2dfddad57d0e896c94aa80ba830ac0d09f5a8",
+  "blocks": {
+    "calibration": {
+      "start": 0,
+      "n": 100000
+    },
+    "logs": {
+      "start": 100000,
+      "n": 2000000
+    },
+    "q": {
+      "start": 2100000,
+      "n": 500000
+    },
+    "bridge": {
+      "start": 2600000,
+      "n": 500000
+    },
+    "evaluation": {
+      "start": 3100000,
+      "n": 1000000
+    }
+  },
+  "selected_training_labels": {
+    "q": 10008,
+    "bridge": 9936
+  },
+  "seconds": 25.25057315900085,
+  "peak_rss_mib": 755.09765625
+}

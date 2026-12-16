@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "frozen_fit_and_protocol_hashes_verified": true,
+  "unchanged_prior_core_files": 60,
+  "all_rows_accounted_for": 192000,
+  "all_cells": 192,
+  "paired_targets_exactly_equal": true,
+  "all_fallbacks_retained_with_infinite_width": true,
+  "mask_counts_match_across_methods": true,
+  "raw_record_cache_excluded_from_package": true,
+  "scope": "Numerical and provenance checks; no rerun or tuning based on empirical failures."
+}

@@ -1,0 +1,12 @@
+{
+  "stage": "design audit",
+  "date_utc": "2026-10-05",
+  "data_audit_code_sha256": "eb6b6bb21091fcf0c3f0995c07872d878f344e452463e163ce2a142e3e1815ed",
+  "mask_inference_code_sha256": "804b127fcb6917a68f90c611b3692410d56a9e8ef02daed18774fbbc582504cd",
+  "validation_code_sha256": "08f90b468e94f6281a596dc33b9790cd7819b42810947e0e1aabaf5c4b92c17f",
+  "protocol_sha256": "4b9d346f67888f55b3c8950f996ce6fc1450f6656e3f88ef8756c05d45c75f6f",
+  "full_file_audit_completed": true,
+  "model_fitting_completed": false,
+  "mask_performance_study_completed": false,
+  "deterministic_enumeration_completed": true
+}

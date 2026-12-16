@@ -1,0 +1,12 @@
+{
+  "datasets": 7500,
+  "method_evaluations": 22500,
+  "failures": 0,
+  "cells": 15,
+  "methods": [
+    "plug_in_projection",
+    "projection_CP",
+    "projection_Hoeffding"
+  ],
+  "all_prespecified_rows_retained": true
+}

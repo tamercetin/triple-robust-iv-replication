@@ -1,0 +1,38 @@
+{
+  "derivatives": [
+    {
+      "regime": "MQ",
+      "log_moment_jacobian_max_error": 7.771561172376096e-16,
+      "nuisance_pipeline_derivative_max_error": 1.5922927798506237e-07
+    },
+    {
+      "regime": "MH",
+      "log_moment_jacobian_max_error": 3.3306690738754696e-16,
+      "nuisance_pipeline_derivative_max_error": 8.480843529667936e-07
+    },
+    {
+      "regime": "MA",
+      "log_moment_jacobian_max_error": 1.9147010366094008e-16,
+      "nuisance_pipeline_derivative_max_error": 2.6514013740097653e-07
+    },
+    {
+      "regime": "intersection",
+      "log_moment_jacobian_max_error": 4.440892098500626e-16,
+      "nuisance_pipeline_derivative_max_error": 1.2100546690207992e-06
+    },
+    {
+      "regime": "outside",
+      "log_moment_jacobian_max_error": 0.0,
+      "nuisance_pipeline_derivative_max_error": 1.8570325988065406e-07
+    }
+  ],
+  "aggregate_distribution_check": {
+    "draws": 3000,
+    "rows_per_draw": 100,
+    "maximum_mean_z": 1.4397557856774401,
+    "relative_covariance_error": 0.050378963570489425
+  },
+  "all_regimes_execute": true,
+  "scope": "Independent validation seed; no method was tuned to coverage outcomes.",
+  "five_validation_replications_seconds": 0.02306244800274726
+}

@@ -1,0 +1,525 @@
+{
+  "scope": "Stored-file integrity and selected reaggregation; no simulations rerun and no independent validation of every empirical computation.",
+  "index": {
+    "root": "directory containing empirical_archive/",
+    "entries": 35,
+    "checks": [
+      {
+        "path": "empirical_archive/extended_results/README.txt",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/S10_original.tex",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/S11_original.tex",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/affine_methods.csv",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/affine_methods.tex",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/coherent_projection_methods.csv",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/coherent_projection_methods.tex",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/gaussian_all.csv",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/gaussian_all.tex",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/joint_mnar_design.csv",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/joint_mnar_design.tex",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/joint_mnar_methods.csv",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/joint_mnar_methods.tex",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/joint_mnar_observed_labels.csv",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/joint_mnar_observed_labels.tex",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/mar_design.csv",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/mar_design.tex",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/mar_methods.csv",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/mar_methods.tex",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/mar_observed_labels.csv",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/mar_observed_labels.tex",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/nonlinear_ablations.csv",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/nonlinear_ablations.tex",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/nonlinear_all.csv",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/nonlinear_all.tex",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/projection_design.csv",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/projection_design.tex",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/projection_methods.csv",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/projection_methods.tex",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/projection_observed_labels.csv",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/projection_observed_labels.tex",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/public_masks.csv",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/public_masks.tex",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/reduce_empirical.py",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "empirical_archive/extended_results/reduction_verification.json",
+        "exists": true,
+        "bytes_match": true,
+        "sha256_match": true
+      }
+    ],
+    "all_pass": true
+  },
+  "archives": [
+    {
+      "name": "original_replication.zip",
+      "members": 475,
+      "bytes": 125891227,
+      "sha256": "039e6af36218bc32f2c76f5dab2ee791fa4636c7088de41f8abb77e3204c6e6f",
+      "crc_pass": true,
+      "bad_member": null,
+      "internal_roots": [
+        "TRIV_Rep_Unified_Paper"
+      ]
+    },
+    {
+      "name": "growth_experiment.zip",
+      "members": 596,
+      "bytes": 22356310,
+      "sha256": "4251bc7dd616fc2b358f58157e9988a18acf5d9b18bb592603668832954102d5",
+      "crc_pass": true,
+      "bad_member": null,
+      "internal_roots": [
+        "TRIV_Rep_MNAR_Growth_Experiment"
+      ]
+    },
+    {
+      "name": "additional_MNAR_figures.zip",
+      "members": 49,
+      "bytes": 14432385,
+      "sha256": "c10718ddf4b5141bc1b3aa1d41e334433897a5759f9f5195fcc6d61a05dcfa88",
+      "crc_pass": true,
+      "bad_member": null,
+      "internal_roots": [
+        "TRIV_Rep_Additional_MNAR_Figures"
+      ]
+    }
+  ],
+  "growth": {
+    "configurations": [
+      "B0",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5"
+    ],
+    "configuration_count": 11,
+    "raw_files": 550,
+    "raw_records": 22000,
+    "summary_groups": 22,
+    "comparison_fields": [
+      "coverage",
+      "failed_frequency",
+      "unbounded_frequency",
+      "empty_frequency",
+      "whole_line_frequency",
+      "rejection_08",
+      "successful_fits",
+      "replications"
+    ],
+    "mismatches": [],
+    "checks": [
+      {
+        "cell_id": "B0",
+        "method": "joint",
+        "replications": 1000,
+        "successful_fits": 987,
+        "coverage": 0.758,
+        "failed_frequency": 0.013
+      },
+      {
+        "cell_id": "B0",
+        "method": "sequential",
+        "replications": 1000,
+        "successful_fits": 987,
+        "coverage": 0.911,
+        "failed_frequency": 0.013
+      },
+      {
+        "cell_id": "B1",
+        "method": "joint",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.817,
+        "failed_frequency": 0.0
+      },
+      {
+        "cell_id": "B1",
+        "method": "sequential",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.933,
+        "failed_frequency": 0.0
+      },
+      {
+        "cell_id": "B2",
+        "method": "joint",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.89,
+        "failed_frequency": 0.0
+      },
+      {
+        "cell_id": "B2",
+        "method": "sequential",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.941,
+        "failed_frequency": 0.0
+      },
+      {
+        "cell_id": "B3",
+        "method": "joint",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.935,
+        "failed_frequency": 0.0
+      },
+      {
+        "cell_id": "B3",
+        "method": "sequential",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.947,
+        "failed_frequency": 0.0
+      },
+      {
+        "cell_id": "B4",
+        "method": "joint",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.942,
+        "failed_frequency": 0.0
+      },
+      {
+        "cell_id": "B4",
+        "method": "sequential",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.945,
+        "failed_frequency": 0.0
+      },
+      {
+        "cell_id": "B5",
+        "method": "joint",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.947,
+        "failed_frequency": 0.0
+      },
+      {
+        "cell_id": "B5",
+        "method": "sequential",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.947,
+        "failed_frequency": 0.0
+      },
+      {
+        "cell_id": "R1",
+        "method": "joint",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.867,
+        "failed_frequency": 0.0
+      },
+      {
+        "cell_id": "R1",
+        "method": "sequential",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.945,
+        "failed_frequency": 0.0
+      },
+      {
+        "cell_id": "R2",
+        "method": "joint",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.941,
+        "failed_frequency": 0.0
+      },
+      {
+        "cell_id": "R2",
+        "method": "sequential",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.955,
+        "failed_frequency": 0.0
+      },
+      {
+        "cell_id": "R3",
+        "method": "joint",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.937,
+        "failed_frequency": 0.0
+      },
+      {
+        "cell_id": "R3",
+        "method": "sequential",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.939,
+        "failed_frequency": 0.0
+      },
+      {
+        "cell_id": "R4",
+        "method": "joint",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.958,
+        "failed_frequency": 0.0
+      },
+      {
+        "cell_id": "R4",
+        "method": "sequential",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.957,
+        "failed_frequency": 0.0
+      },
+      {
+        "cell_id": "R5",
+        "method": "joint",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.96,
+        "failed_frequency": 0.0
+      },
+      {
+        "cell_id": "R5",
+        "method": "sequential",
+        "replications": 1000,
+        "successful_fits": 1000,
+        "coverage": 0.962,
+        "failed_frequency": 0.0
+      }
+    ]
+  },
+  "public_data_mapping": {
+    "protocol_path": "TRIV_Rep_Unified_Paper/application/protocol.json",
+    "variables": {
+      "A": "(treatment, f0,...,f11)",
+      "C": "(f0,...,f11)",
+      "D": "exposure",
+      "Y": [
+        "conversion",
+        "visit"
+      ],
+      "S": "New independent Bernoulli observation mask; it is not conversion/visit status and not the publisher release indicator.",
+      "causal_route_if_additional_evidence_arrives": "Conditional IV would need a release-preserving randomized encouragement, exposure exclusion, and an explicit compatible estimand; no latent-proxy partition is inferred from anonymized columns."
+    },
+    "code_path": "TRIV_Rep_Unified_Paper/application/run_criteo.py",
+    "code_evidence": {
+      "lines51_58": "Reads f0,...,f11,treatment,exposure; analyzes conversion and visit as separate outcomes.",
+      "lines78_107": "Uses column12, unrecoded treatment, in instrument dictionary.",
+      "lines111_122": "Uses column13, unrecoded exposure, as D.",
+      "audit_lines9_30": "data_audit.py checks treatment/conversion/visit/exposure in {0,1}."
+    },
+    "binary_encoding": "Retained released 0/1 values.",
+    "feature_details": {
+      "continuous": [
+        "f0",
+        "f2",
+        "f7",
+        "f10"
+      ],
+      "categorical": [
+        "f1",
+        "f3",
+        "f4",
+        "f5",
+        "f6",
+        "f8",
+        "f9",
+        "f11"
+      ],
+      "base": "Intercept and bounded calibration-scale continuous features; deterministic signed hashing of field-name/value categorical tokens to 64 coordinates, SHA256 seed 2026100552.",
+      "nested": "Add squares and all six pair products of the four bounded continuous features.",
+      "b": "Concatenate c(W) and treatment*c(W); drop redundant columns using feature-calibration records only.",
+      "tuning": "No outcome-based instrument/feature tuning. Standardization, clipping thresholds and retained columns frozen using calibration records.",
+      "continuous_transform": "tanh((f_j-calibration_mean_j)/calibration_sd_j); zero-sd coordinate is zero.",
+      "hash_definition": "For each categorical field/value, SHA256 of UTF-8 2026100552|field|value with float value formatted .17g; bin=int.from_bytes(digest[:8],big)%64; sign=+1 if digest[8]%2==0 else -1; add sign/sqrt(8) to bin.",
+      "redundancy": "Use pivoted QR on calibration feature rows; keep columns with abs(diag(R)) > 1e-10*abs(R[0,0]); retain selection for all blocks. Numerical Gram failure later is reported, never retuned."
+    },
+    "summary_group_count": 192
+  },
+  "pooled_failure_definition": {
+    "source": "TRIV_Rep_Unified_Paper/stage8/code/pooled_recovery.py",
+    "lines": {
+      "106": "    if any(np.linalg.eigvalsh(Q.T@Q).min()<1e-8 for Q in meta['Qs']):raise ValueError('causal projection Gram gate')",
+      "107": "    if min(np.linalg.norm(a) for a in meta['acoefs'])<1e-8:raise ValueError('projected direction gate')",
+      "109": "    cov=sum(parts);zmin=float(np.min(np.abs(meta['s'])/np.maximum(np.sqrt(np.maximum(meta['slopevar'],0)/obs[0][0].sum()),1e-100)))",
+      "112": "def regular(fitted,method):",
+      "113": "    val,cov,meta,name,zmin=fitted",
+      "114": "    if zmin<4:raise ValueError('pooled recovery strength gate')",
+      "115": "    if not np.isfinite(cov).all() or np.trace(cov)<=0:raise ValueError('nonpositive pooled variance')"
+    },
+    "conclusion": "The failure definition includes a recovery slope-to-standard-error strength gate (<4), besides Gram/direction and covariance checks. Numerical failures is too narrow a panel label."
+  },
+  "all_checks_pass": true
+}

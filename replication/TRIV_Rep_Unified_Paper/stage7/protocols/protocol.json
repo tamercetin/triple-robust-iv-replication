@@ -1,0 +1,78 @@
+{
+  "stage": 7,
+  "date_utc": "2026-10-06T18:42:45.621639+00:00",
+  "scope": "Finite affine-shadow repair plus coherent general-shadow projection. Retain Stage 6 as original confirmation.",
+  "replications": {
+    "rich": 1000,
+    "projection": 200
+  },
+  "seed": {
+    "diagnostic": 202610061832,
+    "confirmatory": 202610061833
+  },
+  "seed_rule": "SeedSequence([entropy,7 or 8,cell_number,replication,block])",
+  "cells": "All 24 rich and all 15 projection Stage 6 cells unchanged; including violations and no identification.",
+  "methods": {
+    "rich": [
+      "joint",
+      "sequential",
+      "MAR_diagnostic",
+      "repaired_full",
+      "repaired_omit_training"
+    ],
+    "compression": [
+      "repaired_full_compressed",
+      "repaired_omit_training_compressed"
+    ],
+    "projection": [
+      "projection_CP",
+      "coherent_CP",
+      "coherent_UL"
+    ]
+  },
+  "recovery_gate_z": 4.0,
+  "alpha": 0.05,
+  "projection_alpha": {
+    "observed_law": 0.025,
+    "channel": 0.02,
+    "aggregates": 0.005
+  },
+  "likelihood_split": 0.5,
+  "likelihood_predictor": "Jeffreys half-count smoothing on training half only",
+  "likelihood_tangent_scales": [
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0,
+    4.0
+  ],
+  "bounds": {
+    "target": [
+      -1.5,
+      1.5
+    ],
+    "constant_bridge": [
+      -1.0,
+      1.0
+    ],
+    "weight_upper": 2.0
+  },
+  "summaries": [
+    "unconditional coverage",
+    "conditional-on-success coverage",
+    "failure reason",
+    "set geometry and width",
+    "paired coverage differences with MCSE",
+    "whole identified-set coverage",
+    "full scientific-space frequency"
+  ],
+  "failure_policy": "Retain all replicates; whole line for regular-route gates; full scientific range for projection solver failure. No coverage claim for shadow violation.",
+  "tuning": "No changes after implementation freeze; diagnostics use disjoint seeds. Stage 7 designed after Stage 6 results.",
+  "limitations": [
+    "Affine repair requires exact finite bridge span and affine recoverable channel. It is not a generic fix for arbitrary ML fits.",
+    "Regular Gaussian inference is pointwise under rank/stability and remainder conditions; a strength gate is not a finite-sample theorem.",
+    "LP endpoint certificates are exact for supplied coefficients; CP special-function quantiles are numerical and widened."
+  ]
+}

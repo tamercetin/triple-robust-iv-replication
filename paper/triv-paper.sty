@@ -1,0 +1,56 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{triv-paper}[2026/11/20 Article and online appendix]
+\RequirePackage[T1]{fontenc}
+\RequirePackage[utf8]{inputenc}
+\RequirePackage[letterpaper,margin=1.05in,footskip=0.42in]{geometry}
+\RequirePackage{lmodern,amsmath,amssymb,mathtools,amsthm,microtype}
+\RequirePackage{graphicx,booktabs,tabularx,array,longtable,enumitem,placeins,capt-of}
+\RequirePackage[authoryear,round,sort]{natbib}
+\bibpunct{(}{)}{;}{a}{,}{,}
+\RequirePackage{xurl}
+\RequirePackage[destlabel,hidelinks,unicode,pdfencoding=auto,bookmarksnumbered]{hyperref}
+\newcommand{\PaperTitle}{Triple-Robust Instrumental-Variable Estimation with High-Dimensional Proxies and Selectively Observed Outcomes}
+\newcommand{\PaperAuthor}{Tamer \c{C}etin}
+\newcommand{\PaperAffiliation}{Stanford University}
+\newcommand{\PaperContact}{\href{mailto:tcetin@stanford.edu}{tcetin@stanford.edu}}
+\hypersetup{pdfauthor={Tamer Çetin},pdfcreator={LaTeX},pdfdisplaydoctitle=true}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\setlist{leftmargin=*,itemsep=3pt,topsep=4pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\bibsep}{3pt plus 0.5pt}
+\setcounter{tocdepth}{1}
+\renewcommand{\topfraction}{.94}
+\renewcommand{\bottomfraction}{.85}
+\renewcommand{\textfraction}{.07}
+\renewcommand{\floatpagefraction}{.72}
+\setcounter{topnumber}{3}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}{Example}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{trivremark}{Remark}[section]
+\theoremstyle{plain}
+\newenvironment{keywords}{\par\smallskip\noindent\textbf{Keywords:} }{\par}
+\newcommand{\E}{\mathbb E}\newcommand{\Prb}{\mathbb P}
+\newcommand{\R}{\mathbb R}\newcommand{\Pn}{\mathbb P_n}
+\newcommand{\Var}{\operatorname{Var}}\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\ran}{\operatorname{ran}}\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\norm}[1]{\lVert#1\rVert}\newcommand{\ip}[2]{\langle#1,#2\rangle}
+\newcommand{\ind}{\perp\!\!\!\perp}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\proj}{\operatorname{proj}}
+\newcommand{\Pp}{\mathbb P}
+\newcommand{\Pone}{P_1}\newcommand{\one}{\mathbf1}
+\newcommand{\calT}{\mathcal T}\newcommand{\calM}{\mathcal M}\newcommand{\calI}{\mathcal I}
+\newcommand{\calC}{\mathcal C}\newcommand{\calP}{\mathcal P}\newcommand{\calG}{\mathcal G}
+\newcommand{\TV}{\operatorname{TV}}\newcommand{\KL}{\operatorname{KL}}
+\newcommand{\diam}{\operatorname{diam}}\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\op}{o_p}\newcommand{\Op}{O_p}
+\endinput

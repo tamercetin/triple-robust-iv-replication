@@ -1,0 +1,26 @@
+{
+  "status": "pass",
+  "frozen_files_verified": 18,
+  "files": [
+    "stage6/code/mar_study.py",
+    "stage6/code/verify_mar.py",
+    "next_study/protocol.json",
+    "next_study/cells.csv",
+    "next_study/protocol_hashes.json",
+    "historical/growing/code/regularized_triv.py",
+    "stage6/protocols/MNAR_amendment_1.json",
+    "stage6/protocols/MNAR_amendment_2.json",
+    "stage6/protocols/MNAR_cells.csv",
+    "stage6/protocols/MNAR_protocol.json",
+    "stage6/protocols/MNAR_projection_cells.csv",
+    "stage6/protocols/MNAR_protocol_hashes.json",
+    "stage6/code/mnar_study.py",
+    "stage6/code/projection_study.py",
+    "stage6/code/verify_mnar.py",
+    "stage6/code/verify_projection.py",
+    "mnar/development_sources/stage2/code/mnar_learners.py",
+    "mnar/development_sources/stage4/code/stage4_inference.py"
+  ],
+  "all_execution_hashes_match": true,
+  "no_confirmatory_estimator_changes": true
+}

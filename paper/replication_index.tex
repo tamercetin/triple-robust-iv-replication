@@ -1,0 +1,100 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,enumitem,microtype,needspace,url}
+\usepackage[hidelinks,unicode]{hyperref}
+\hypersetup{pdftitle={Replication Index and Reporting Conventions},
+  pdfauthor={Tamer \c{C}etin},pdfdisplaydoctitle=true}
+\urlstyle{tt}
+\setlist[description]{leftmargin=0pt,labelindent=0pt,itemsep=7pt,topsep=5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+
+\begin{document}
+\begin{center}
+  {\Large\bfseries Replication Index and Reporting Conventions\par}
+  \medskip
+  {\itshape Triple-Robust Instrumental-Variable Estimation with
+  High-Dimensional Proxies and Selectively Observed Outcomes\par}
+  \smallskip
+  Tamer \c{C}etin
+\end{center}
+
+Coverage and diameter include all replications. If a required check fails, the reported set equals the parameter space. For failure fraction $\widehat f<1$ the inclusion frequency is $\widehat c=\widehat f+(1-\widehat f)\widehat c_{\rm success}$; when $\widehat f=1$, coverage conditional on success is undefined. Finite-width comparisons report the number of common finite pairs. A successful inversion can itself return the full parameter space. These two sources of uninformative sets are reported separately.
+
+The companion replication package includes a root index, \nolinkurl{REPLICATION_INDEX.md}, for the historical experiments, the empirical addendum and \nolinkurl{technical_note.pdf}. In the addendum, \nolinkurl{Triple_IV_JoE_Empirical_Replication.zip}, \nolinkurl{Triple_IV_Empirical/CLAIMS.csv} links the paired MNAR instrument-selection experiment and the Criteo and JTPA comparisons to code and stored outputs. Within its \path{Triple_IV_Empirical/stratified/} directory, \path{protocol.md}, \path{results.csv} and \path{paired.csv} document the fixed-respondent comparison. The separate sensitivity archive records the population rescaling in \nolinkurl{basis_scaling.csv} and the exploratory penalty check in \nolinkurl{sensitivity_summary.csv}.
+
+For the historical Criteo experiment with 192 configurations, follow
+``Criteo historical 192-configuration study'' in \nolinkurl{REPAIR.md}
+at the root of the revised replication companion. Extract
+\path{empirical_archive/original_replication.zip} and run
+\path{application/run_criteo.py} from \path{TRIV_Rep_Unified_Paper/}
+as directed there. These instructions supersede the \path{original/}
+working directory and commands listed for this experiment in the
+empirical addendum's \nolinkurl{README.md} and \nolinkurl{CLAIMS.csv}.
+
+In the separate instrument-selection archive,
+\nolinkurl{oregon/source/Triple_IV_Oregon_MTO.zip} contains the Oregon
+analysis script and the stored estimates and paired contrasts for
+\href{online_appendix_revised.pdf#tab:oregon_mar}{Online Appendix Table~S7.8}. The Rwanda employment estimates and their
+paired difference are in \nolinkurl{rwanda/prior/results.csv}, with
+code in \nolinkurl{rwanda/prior/analyze.py}.
+The following historical archive filenames are relative to \path{empirical_archive/} at the root of the companion package. Paths inside each ZIP are relative to its stated internal root.
+\begin{description}[style=nextline,font=\normalfont\bfseries]
+\item[Original experiments.]
+\path{original_replication.zip} contains the directory \path{TRIV_Rep_Unified_Paper/}.
+For the Gaussian results, all 102,000 method evaluations are in \path{mc/replications.csv.gz}. Growing-MAR ablation and failure outputs are \path{stage6/results/mar_paired.csv} and \path{stage6/results/mar_failures.csv}; the grid for the original joint experiment is \path{stage6/protocols/MNAR_cells.csv}. Public masking records are \path{application/summary.csv} and \path{application/replications.csv.gz}. The frozen protocols, with their associated cell tables, are
+\begin{center}\begin{tabular}{@{}l@{}}
+\path{mc/protocol.json}\\
+\path{nonlinear/protocol.json}\\
+\path{next_study/protocol.json}\\
+\path{stage6/protocols/MNAR_protocol.json}\\
+\path{stage7/protocols/protocol.json}\\
+\path{stage8/protocols/protocol.json}\\
+\path{application/protocol.json}
+\end{tabular}\end{center}
+\Needspace{7\baselineskip}
+Current inference entry points are
+\begin{center}\begin{tabular}{@{}l@{}}
+\path{revision_step6/count_normalized_inference.py}\\
+\path{stage7/code/repaired_mnar_feasible.py}\\
+\path{stage8/code/pooled_recovery.py}\\
+\path{application/run_criteo.py}
+\end{tabular}\end{center}
+\item[Increasing-information experiment.]
+\path{growth_experiment.zip} contains the directory \path{TRIV_Rep_MNAR_Growth_Experiment/}.
+Its specification, entry point, and stored results are
+\begin{center}\begin{tabular}{@{}l@{}}
+\path{PROTOCOL.md}\\
+\path{code/run_experiment.py}\\
+\path{results/summary.csv}\\
+\path{results/paired_comparisons.csv}\\
+\path{results/replications.csv.gz}
+\end{tabular}\end{center}
+\item[Heterogeneous effects.]
+The directory \path{empirical_archive/heterogeneity/} is relative to the
+package root. Within it, \path{protocol.md} specifies the paired design and
+\path{run.py} generates the multinomial draws. The raw replication
+results in \path{replications.csv} give the estimates, test outcomes and
+failure indicators for six dictionary--effect combinations in each of
+2,000 independent replications. The enumerated targets are in \path{population_targets.csv};
+\path{summary.csv} reports the simulated estimates and inclusion frequencies.
+\path{verify.py} checks the outputs and writes \path{validation.json}.
+The package-level \path{MANIFEST.sha256} lists all these files.
+\item[Complete tables and plotting records.]
+\mbox{\path{Extended_Results_Index.csv}} identifies the complete Gaussian,
+nonlinear, MAR, MNAR, affine, and public-mask tables, as well as archived whole-set projection experiments. The index's
+paths begin \path{empirical_archive/extended_results/} and are
+relative to the package root, not the index's directory. The five growth tables are in \path{growth_tables/}; the additional plotting records are in \path{additional_MNAR_figures.zip}.
+\item[Figures in the online appendix.]
+The accompanying appendix source package contains \mbox{\path{figure_sources/}},
+with the plotting script, the exact archived input tables, and a provenance
+record. It reproduces the accompanying diagnostic plots from the recorded outputs. The growth-figure source directory supplies the additional learning and distribution panels.
+This compact figure-source collection complements the complete replication
+archives above.
+\end{description}
+
+Unconditional diameters retain $+\infty$ for full-line returns. Wilson intervals apply to individual cells. At zero relevance multiple coefficients can satisfy the same moment, so rejection of a second compatible value measures rejection of a true null. The archive retains all original cells and labels follow-up experiments separately.
+
+\end{document}

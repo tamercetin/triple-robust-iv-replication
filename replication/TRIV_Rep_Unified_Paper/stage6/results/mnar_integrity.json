@@ -1,0 +1,15 @@
+{
+  "datasets": 24000,
+  "method_evaluations": 122000,
+  "failures": 4583,
+  "cells": 24,
+  "methods": [
+    "MAR_diagnostic",
+    "joint",
+    "joint_compressed",
+    "oracle_weight",
+    "sequential",
+    "uncentered_variance"
+  ],
+  "all_prespecified_rows_retained": true
+}

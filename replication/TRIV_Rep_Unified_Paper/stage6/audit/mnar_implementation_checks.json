@@ -1,0 +1,650 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "name": "R01_law_mass",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R01_causal_bridge",
+      "error": 3.2959746043559335e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R01_causal_centering",
+      "error": 2.7755575615628914e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R01_shadow_exclusion",
+      "error": 1.1102230246251565e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R02_law_mass",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R02_causal_bridge",
+      "error": 3.469446951953614e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R02_causal_centering",
+      "error": 5.551115123125783e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R02_shadow_exclusion",
+      "error": 2.220446049250313e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R03_law_mass",
+      "error": 2.220446049250313e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R03_causal_bridge",
+      "error": 2.6020852139652106e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R03_causal_centering",
+      "error": 2.7755575615628914e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R03_shadow_exclusion",
+      "error": 1.1102230246251565e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R04_law_mass",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R04_causal_bridge",
+      "error": 2.6020852139652106e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R04_causal_centering",
+      "error": 5.551115123125783e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R04_shadow_exclusion",
+      "error": 1.1102230246251565e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R05_law_mass",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R05_causal_bridge",
+      "error": 3.122502256758253e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R05_causal_centering",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R05_shadow_exclusion",
+      "error": 2.220446049250313e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R06_law_mass",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R06_causal_bridge",
+      "error": 3.469446951953614e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R06_causal_centering",
+      "error": 5.551115123125783e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R06_shadow_exclusion",
+      "error": 1.1102230246251565e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R07_law_mass",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R07_causal_bridge",
+      "error": 3.2959746043559335e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R07_causal_centering",
+      "error": 2.7755575615628914e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R07_shadow_exclusion",
+      "error": 1.1102230246251565e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R08_law_mass",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R08_causal_bridge",
+      "error": 3.469446951953614e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R08_causal_centering",
+      "error": 5.551115123125783e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R08_shadow_exclusion",
+      "error": 2.220446049250313e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R09_law_mass",
+      "error": 2.220446049250313e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R09_causal_bridge",
+      "error": 2.6020852139652106e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R09_causal_centering",
+      "error": 2.7755575615628914e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R09_shadow_exclusion",
+      "error": 1.1102230246251565e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R10_law_mass",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R10_causal_bridge",
+      "error": 2.6020852139652106e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R10_causal_centering",
+      "error": 5.551115123125783e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R10_shadow_exclusion",
+      "error": 1.1102230246251565e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R11_law_mass",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R11_causal_bridge",
+      "error": 3.122502256758253e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R11_causal_centering",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R11_shadow_exclusion",
+      "error": 2.220446049250313e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R12_law_mass",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R12_causal_bridge",
+      "error": 3.469446951953614e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R12_causal_centering",
+      "error": 5.551115123125783e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R12_shadow_exclusion",
+      "error": 1.1102230246251565e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R13_law_mass",
+      "error": 2.220446049250313e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R13_causal_bridge",
+      "error": 3.469446951953614e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R13_causal_centering",
+      "error": 5.551115123125783e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R13_shadow_exclusion",
+      "error": 1.1102230246251565e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R14_law_mass",
+      "error": 2.220446049250313e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R14_causal_bridge",
+      "error": 3.469446951953614e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R14_causal_centering",
+      "error": 5.551115123125783e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R14_shadow_exclusion",
+      "error": 1.1102230246251565e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R15_law_mass",
+      "error": 2.220446049250313e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R15_causal_bridge",
+      "error": 2.42861286636753e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R15_causal_centering",
+      "error": 5.551115123125783e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R15_shadow_exclusion",
+      "error": 2.220446049250313e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R16_law_mass",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R16_causal_bridge",
+      "error": 3.469446951953614e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R16_causal_centering",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R16_shadow_exclusion",
+      "error": 1.1102230246251565e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R17_law_mass",
+      "error": 2.220446049250313e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R17_causal_bridge",
+      "error": 4.5102810375396984e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R17_causal_centering",
+      "error": 5.551115123125783e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R17_shadow_exclusion",
+      "error": 1.1102230246251565e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R18_law_mass",
+      "error": 2.220446049250313e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R18_causal_bridge",
+      "error": 3.469446951953614e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R18_causal_centering",
+      "error": 5.551115123125783e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R18_shadow_exclusion",
+      "error": 1.1102230246251565e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R19_law_mass",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R19_causal_bridge",
+      "error": 3.469446951953614e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R19_causal_centering",
+      "error": 5.551115123125783e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R20_law_mass",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R20_causal_bridge",
+      "error": 3.469446951953614e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R20_causal_centering",
+      "error": 5.551115123125783e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R20_shadow_exclusion",
+      "error": 1.1102230246251565e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R21_law_mass",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R21_causal_bridge",
+      "error": 3.469446951953614e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R21_causal_centering",
+      "error": 5.551115123125783e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R21_shadow_exclusion",
+      "error": 1.1102230246251565e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R22_law_mass",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R22_causal_bridge",
+      "error": 5.377642775528102e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R22_causal_centering",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R22_shadow_exclusion",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R23_law_mass",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R23_causal_bridge",
+      "error": 3.469446951953614e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R23_causal_centering",
+      "error": 5.551115123125783e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R23_shadow_exclusion",
+      "error": 1.1102230246251565e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R24_law_mass",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R24_causal_bridge",
+      "error": 3.469446951953614e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R24_causal_centering",
+      "error": 5.551115123125783e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "R24_shadow_exclusion",
+      "error": 1.1102230246251565e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "fixed_observable_alphabets",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "unidentified_weight_nullity_16",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "alternative_weight_calibration",
+      "error": 7.847107497254942e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "alternative_weight_outcome_functionals",
+      "error": 8.888128473776187e-18,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "alternative_weight_is_physical",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "count_calibration_matches_row_matrix",
+      "error": 1.687538997430238e-14,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "count_rhs_matches_row_target",
+      "error": 1.709743457922741e-14,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "count_joint_matches_row_coefficients",
+      "error": 1.6740081543176188e-16,
+      "tol": 1e-07,
+      "pass": true
+    },
+    {
+      "name": "exact_fitted_population_drift",
+      "error": 3.0531133177191805e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "count_normalized_variance_matches_row_formula",
+      "error": 1.7763568394002505e-14,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "count_normalized_mean_matches_row_formula",
+      "error": 1.1102230246251565e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "name": "observed_count_interface_only",
+      "error": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    }
+  ],
+  "number_of_checks": 107,
+  "population_design_amendment": "MNAR_amendment_1.json",
+  "empirical_performance_validation": false
+}

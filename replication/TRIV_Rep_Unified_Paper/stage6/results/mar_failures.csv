@@ -1,0 +1,167 @@
+cell_id,method,reason,count
+G01,direct_anchor,label-domain check failed,205
+G01,dual_only,label-domain check failed,205
+G01,full_covariate,full-covariate label-domain check failed,25
+G01,full_system,label-domain check failed,205
+G01,oracle_anchor,label-domain check failed,205
+G01,raw,label-domain check failed,205
+G02,direct_anchor,label-domain check failed,207
+G02,dual_only,label-domain check failed,207
+G02,full_covariate,full-covariate label-domain check failed,25
+G02,full_system,label-domain check failed,207
+G02,oracle_anchor,label-domain check failed,207
+G02,raw,label-domain check failed,207
+G03,direct_anchor,label-domain check failed,204
+G03,dual_only,label-domain check failed,204
+G03,full_covariate,full-covariate label-domain check failed,15
+G03,full_system,label-domain check failed,204
+G03,oracle_anchor,label-domain check failed,204
+G03,raw,label-domain check failed,204
+G04,direct_anchor,label-domain check failed,208
+G04,dual_only,label-domain check failed,208
+G04,full_covariate,full-covariate label-domain check failed,21
+G04,full_system,label-domain check failed,208
+G04,oracle_anchor,label-domain check failed,208
+G04,raw,label-domain check failed,208
+G09,direct_anchor,label-domain check failed,114
+G09,dual_only,label-domain check failed,114
+G09,full_system,label-domain check failed,114
+G09,oracle_anchor,label-domain check failed,114
+G09,raw,label-domain check failed,114
+G10,direct_anchor,label-domain check failed,113
+G10,dual_only,label-domain check failed,113
+G10,full_system,label-domain check failed,113
+G10,oracle_anchor,label-domain check failed,113
+G10,raw,label-domain check failed,113
+G11,direct_anchor,label-domain check failed,118
+G11,dual_only,label-domain check failed,118
+G11,full_covariate,full-covariate label-domain check failed,1
+G11,full_system,label-domain check failed,118
+G11,oracle_anchor,label-domain check failed,118
+G11,raw,label-domain check failed,118
+G12,direct_anchor,label-domain check failed,142
+G12,dual_only,label-domain check failed,142
+G12,full_system,label-domain check failed,142
+G12,oracle_anchor,label-domain check failed,142
+G12,raw,label-domain check failed,142
+G17,direct_anchor,label-domain check failed,119
+G17,dual_only,label-domain check failed,119
+G17,full_covariate,full-covariate label-domain check failed,1
+G17,full_system,label-domain check failed,119
+G17,oracle_anchor,label-domain check failed,119
+G17,raw,label-domain check failed,119
+G18,direct_anchor,label-domain check failed,107
+G18,dual_only,label-domain check failed,107
+G18,full_system,label-domain check failed,107
+G18,oracle_anchor,label-domain check failed,107
+G18,raw,label-domain check failed,107
+G19,direct_anchor,label-domain check failed,121
+G19,dual_only,label-domain check failed,121
+G19,full_system,label-domain check failed,121
+G19,oracle_anchor,label-domain check failed,121
+G19,raw,label-domain check failed,121
+G20,direct_anchor,label-domain check failed,144
+G20,dual_only,label-domain check failed,144
+G20,full_covariate,full-covariate label-domain check failed,1
+G20,full_system,label-domain check failed,144
+G20,oracle_anchor,label-domain check failed,144
+G20,raw,label-domain check failed,144
+G25,direct_anchor,label-domain check failed,178
+G25,dual_only,label-domain check failed,178
+G25,full_covariate,full-covariate label-domain check failed,17
+G25,full_system,label-domain check failed,178
+G25,oracle_anchor,label-domain check failed,178
+G25,raw,label-domain check failed,178
+G26,direct_anchor,label-domain check failed,212
+G26,dual_only,label-domain check failed,212
+G26,full_covariate,full-covariate label-domain check failed,21
+G26,full_system,label-domain check failed,212
+G26,oracle_anchor,label-domain check failed,212
+G26,raw,label-domain check failed,212
+G27,direct_anchor,label-domain check failed,15
+G27,dual_only,label-domain check failed,15
+G27,full_covariate,full-covariate label-domain check failed,1
+G27,full_system,label-domain check failed,15
+G27,oracle_anchor,label-domain check failed,15
+G27,raw,label-domain check failed,15
+G28,direct_anchor,label-domain check failed,650
+G28,dual_only,label-domain check failed,650
+G28,full_covariate,full-covariate label-domain check failed,192
+G28,full_system,label-domain check failed,650
+G28,oracle_anchor,label-domain check failed,650
+G28,raw,label-domain check failed,650
+G29,direct_anchor,label-domain check failed,103
+G29,dual_only,label-domain check failed,103
+G29,full_covariate,full-covariate label-domain check failed,6
+G29,full_system,label-domain check failed,103
+G29,oracle_anchor,label-domain check failed,103
+G29,raw,label-domain check failed,103
+G30,direct_anchor,label-domain check failed,204
+G30,dual_only,label-domain check failed,204
+G30,full_covariate,full-covariate label-domain check failed,31
+G30,full_system,label-domain check failed,204
+G30,oracle_anchor,label-domain check failed,204
+G30,raw,label-domain check failed,204
+G31,direct_anchor,label-domain check failed,128
+G31,dual_only,label-domain check failed,128
+G31,full_covariate,full-covariate label-domain check failed,1
+G31,full_system,label-domain check failed,128
+G31,oracle_anchor,label-domain check failed,128
+G31,raw,label-domain check failed,128
+G32,direct_anchor,label-domain check failed,130
+G32,dual_only,label-domain check failed,130
+G32,full_system,label-domain check failed,130
+G32,oracle_anchor,label-domain check failed,130
+G32,raw,label-domain check failed,130
+G33,direct_anchor,label-domain check failed,5
+G33,dual_only,label-domain check failed,5
+G33,full_system,label-domain check failed,5
+G33,oracle_anchor,label-domain check failed,5
+G33,raw,label-domain check failed,5
+G34,direct_anchor,label-domain check failed,559
+G34,dual_only,label-domain check failed,559
+G34,full_covariate,full-covariate label-domain check failed,13
+G34,full_system,label-domain check failed,559
+G34,oracle_anchor,label-domain check failed,559
+G34,raw,label-domain check failed,559
+G35,direct_anchor,label-domain check failed,45
+G35,dual_only,label-domain check failed,45
+G35,full_system,label-domain check failed,45
+G35,oracle_anchor,label-domain check failed,45
+G35,raw,label-domain check failed,45
+G36,direct_anchor,label-domain check failed,164
+G36,dual_only,label-domain check failed,164
+G36,full_system,label-domain check failed,164
+G36,oracle_anchor,label-domain check failed,164
+G36,raw,label-domain check failed,164
+G37,direct_anchor,label-domain check failed,121
+G37,dual_only,label-domain check failed,121
+G37,full_system,label-domain check failed,121
+G37,oracle_anchor,label-domain check failed,121
+G37,raw,label-domain check failed,121
+G38,direct_anchor,label-domain check failed,129
+G38,dual_only,label-domain check failed,129
+G38,full_system,label-domain check failed,129
+G38,oracle_anchor,label-domain check failed,129
+G38,raw,label-domain check failed,129
+G39,direct_anchor,label-domain check failed,3
+G39,dual_only,label-domain check failed,3
+G39,full_system,label-domain check failed,3
+G39,oracle_anchor,label-domain check failed,3
+G39,raw,label-domain check failed,3
+G40,direct_anchor,label-domain check failed,541
+G40,dual_only,label-domain check failed,541
+G40,full_covariate,full-covariate label-domain check failed,17
+G40,full_system,label-domain check failed,541
+G40,oracle_anchor,label-domain check failed,541
+G40,raw,label-domain check failed,541
+G41,direct_anchor,label-domain check failed,46
+G41,dual_only,label-domain check failed,46
+G41,full_system,label-domain check failed,46
+G41,oracle_anchor,label-domain check failed,46
+G41,raw,label-domain check failed,46
+G42,direct_anchor,label-domain check failed,134
+G42,dual_only,label-domain check failed,134
+G42,full_system,label-domain check failed,134
+G42,oracle_anchor,label-domain check failed,134
+G42,raw,label-domain check failed,134

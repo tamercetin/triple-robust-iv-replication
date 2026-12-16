@@ -1,0 +1,77 @@
+{
+  "cells": 34,
+  "replications_per_cell": 1000,
+  "method_replicates": 102000,
+  "feasible_failure_count": 0,
+  "protected_joint_coverage_range": [
+    0.923,
+    0.978
+  ],
+  "outside_joint_coverage_range": [
+    0.631,
+    0.954
+  ],
+  "largest_paired_gain": [
+    {
+      "cell_id": "C08",
+      "coverage_gain": 0.088,
+      "gain_mcse": 0.008963053962592012,
+      "lost_coverage": 0,
+      "gained_coverage": 88,
+      "regime": "MH",
+      "n": 5000,
+      "L": 5000,
+      "M": 50000,
+      "labels": 100,
+      "strength": 10,
+      "proxy_noise": 1.0,
+      "selection": 0.6
+    },
+    {
+      "cell_id": "C07",
+      "coverage_gain": 0.083,
+      "gain_mcse": 0.008728527206074758,
+      "lost_coverage": 0,
+      "gained_coverage": 83,
+      "regime": "MH",
+      "n": 5000,
+      "L": 5000,
+      "M": 50000,
+      "labels": 100,
+      "strength": 3,
+      "proxy_noise": 1.0,
+      "selection": 0.6
+    },
+    {
+      "cell_id": "C05",
+      "coverage_gain": 0.081,
+      "gain_mcse": 0.008632121032139988,
+      "lost_coverage": 0,
+      "gained_coverage": 81,
+      "regime": "MQ",
+      "n": 5000,
+      "L": 5000,
+      "M": 50000,
+      "labels": 500,
+      "strength": 10,
+      "proxy_noise": 1.0,
+      "selection": 0.6
+    },
+    {
+      "cell_id": "C04",
+      "coverage_gain": 0.076,
+      "gain_mcse": 0.008384169266796462,
+      "lost_coverage": 0,
+      "gained_coverage": 76,
+      "regime": "MQ",
+      "n": 5000,
+      "L": 5000,
+      "M": 50000,
+      "labels": 500,
+      "strength": 3,
+      "proxy_noise": 1.0,
+      "selection": 0.6
+    }
+  ],
+  "runtime_is_not_scalability_evidence": true
+}

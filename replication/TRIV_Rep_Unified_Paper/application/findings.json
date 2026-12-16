@@ -1,0 +1,523 @@
+{
+  "method_evaluations": 192000,
+  "summary_cells": 192,
+  "fit_failures": 0,
+  "bernstein_coverage_range": [
+    1.0,
+    1.0
+  ],
+  "gaussian_coverage_range": [
+    0.555,
+    0.964
+  ],
+  "all_bernstein_geometries": {
+    "interval": 192000
+  },
+  "all_gaussian_geometries": {
+    "interval": 190080,
+    "all": 1920
+  },
+  "gaussian_fallbacks": 1920,
+  "gaussian_under_90": [
+    {
+      "M": 200000,
+      "method": "hard_smd_nested",
+      "outcome": "conversion",
+      "augmentation": "learned",
+      "eta": 0.0,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.843
+    },
+    {
+      "M": 200000,
+      "method": "hard_smd_nested",
+      "outcome": "conversion",
+      "augmentation": "learned",
+      "eta": 0.8,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.893
+    },
+    {
+      "M": 200000,
+      "method": "hard_smd_nested",
+      "outcome": "conversion",
+      "augmentation": "learned",
+      "eta": 0.8,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.86
+    },
+    {
+      "M": 200000,
+      "method": "hard_smd_nested",
+      "outcome": "conversion",
+      "augmentation": "zero",
+      "eta": 0.0,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.84
+    },
+    {
+      "M": 200000,
+      "method": "hard_smd_nested",
+      "outcome": "conversion",
+      "augmentation": "zero",
+      "eta": 0.8,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.862
+    },
+    {
+      "M": 200000,
+      "method": "hard_smd_nested",
+      "outcome": "visit",
+      "augmentation": "learned",
+      "eta": 0.0,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.896
+    },
+    {
+      "M": 200000,
+      "method": "hard_smd_nested",
+      "outcome": "visit",
+      "augmentation": "zero",
+      "eta": 0.0,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.878
+    },
+    {
+      "M": 200000,
+      "method": "hard_smd_nested",
+      "outcome": "visit",
+      "augmentation": "zero",
+      "eta": 0.8,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.877
+    },
+    {
+      "M": 200000,
+      "method": "prediction_nested",
+      "outcome": "conversion",
+      "augmentation": "learned",
+      "eta": 0.0,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.776
+    },
+    {
+      "M": 200000,
+      "method": "prediction_nested",
+      "outcome": "conversion",
+      "augmentation": "learned",
+      "eta": 0.8,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.555
+    },
+    {
+      "M": 200000,
+      "method": "prediction_nested",
+      "outcome": "conversion",
+      "augmentation": "zero",
+      "eta": 0.0,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.825
+    },
+    {
+      "M": 200000,
+      "method": "prediction_nested",
+      "outcome": "conversion",
+      "augmentation": "zero",
+      "eta": 0.8,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.713
+    },
+    {
+      "M": 200000,
+      "method": "prediction_nested",
+      "outcome": "visit",
+      "augmentation": "zero",
+      "eta": 0.8,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.89
+    },
+    {
+      "M": 200000,
+      "method": "task_soft_linear",
+      "outcome": "conversion",
+      "augmentation": "learned",
+      "eta": 0.0,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.86
+    },
+    {
+      "M": 200000,
+      "method": "task_soft_linear",
+      "outcome": "conversion",
+      "augmentation": "learned",
+      "eta": 0.8,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.898
+    },
+    {
+      "M": 200000,
+      "method": "task_soft_linear",
+      "outcome": "conversion",
+      "augmentation": "learned",
+      "eta": 0.8,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.848
+    },
+    {
+      "M": 200000,
+      "method": "task_soft_linear",
+      "outcome": "conversion",
+      "augmentation": "zero",
+      "eta": 0.0,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.855
+    },
+    {
+      "M": 200000,
+      "method": "task_soft_linear",
+      "outcome": "conversion",
+      "augmentation": "zero",
+      "eta": 0.8,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.853
+    },
+    {
+      "M": 200000,
+      "method": "task_soft_linear",
+      "outcome": "visit",
+      "augmentation": "learned",
+      "eta": 0.0,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.894
+    },
+    {
+      "M": 200000,
+      "method": "task_soft_linear",
+      "outcome": "visit",
+      "augmentation": "zero",
+      "eta": 0.0,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.885
+    },
+    {
+      "M": 200000,
+      "method": "task_soft_linear",
+      "outcome": "visit",
+      "augmentation": "zero",
+      "eta": 0.8,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.878
+    },
+    {
+      "M": 200000,
+      "method": "task_soft_nested",
+      "outcome": "conversion",
+      "augmentation": "learned",
+      "eta": 0.0,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.848
+    },
+    {
+      "M": 200000,
+      "method": "task_soft_nested",
+      "outcome": "conversion",
+      "augmentation": "learned",
+      "eta": 0.8,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.889
+    },
+    {
+      "M": 200000,
+      "method": "task_soft_nested",
+      "outcome": "conversion",
+      "augmentation": "learned",
+      "eta": 0.8,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.873
+    },
+    {
+      "M": 200000,
+      "method": "task_soft_nested",
+      "outcome": "conversion",
+      "augmentation": "zero",
+      "eta": 0.0,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.844
+    },
+    {
+      "M": 200000,
+      "method": "task_soft_nested",
+      "outcome": "conversion",
+      "augmentation": "zero",
+      "eta": 0.8,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.874
+    },
+    {
+      "M": 200000,
+      "method": "task_soft_nested",
+      "outcome": "visit",
+      "augmentation": "learned",
+      "eta": 0.0,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.899
+    },
+    {
+      "M": 200000,
+      "method": "task_soft_nested",
+      "outcome": "visit",
+      "augmentation": "zero",
+      "eta": 0.0,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.879
+    },
+    {
+      "M": 200000,
+      "method": "task_soft_nested",
+      "outcome": "visit",
+      "augmentation": "zero",
+      "eta": 0.8,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.888
+    },
+    {
+      "M": 2000000,
+      "method": "hard_smd_nested",
+      "outcome": "conversion",
+      "augmentation": "learned",
+      "eta": 0.0,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.84
+    },
+    {
+      "M": 2000000,
+      "method": "hard_smd_nested",
+      "outcome": "conversion",
+      "augmentation": "learned",
+      "eta": 0.8,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.835
+    },
+    {
+      "M": 2000000,
+      "method": "hard_smd_nested",
+      "outcome": "conversion",
+      "augmentation": "zero",
+      "eta": 0.0,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.833
+    },
+    {
+      "M": 2000000,
+      "method": "hard_smd_nested",
+      "outcome": "conversion",
+      "augmentation": "zero",
+      "eta": 0.8,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.84
+    },
+    {
+      "M": 2000000,
+      "method": "hard_smd_nested",
+      "outcome": "visit",
+      "augmentation": "learned",
+      "eta": 0.0,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.894
+    },
+    {
+      "M": 2000000,
+      "method": "hard_smd_nested",
+      "outcome": "visit",
+      "augmentation": "zero",
+      "eta": 0.0,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.872
+    },
+    {
+      "M": 2000000,
+      "method": "hard_smd_nested",
+      "outcome": "visit",
+      "augmentation": "zero",
+      "eta": 0.8,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.868
+    },
+    {
+      "M": 2000000,
+      "method": "prediction_nested",
+      "outcome": "conversion",
+      "augmentation": "learned",
+      "eta": 0.0,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.78
+    },
+    {
+      "M": 2000000,
+      "method": "prediction_nested",
+      "outcome": "conversion",
+      "augmentation": "learned",
+      "eta": 0.8,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.562
+    },
+    {
+      "M": 2000000,
+      "method": "prediction_nested",
+      "outcome": "conversion",
+      "augmentation": "zero",
+      "eta": 0.0,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.828
+    },
+    {
+      "M": 2000000,
+      "method": "prediction_nested",
+      "outcome": "conversion",
+      "augmentation": "zero",
+      "eta": 0.8,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.729
+    },
+    {
+      "M": 2000000,
+      "method": "prediction_nested",
+      "outcome": "visit",
+      "augmentation": "zero",
+      "eta": 0.8,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.896
+    },
+    {
+      "M": 2000000,
+      "method": "task_soft_linear",
+      "outcome": "conversion",
+      "augmentation": "learned",
+      "eta": 0.0,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.857
+    },
+    {
+      "M": 2000000,
+      "method": "task_soft_linear",
+      "outcome": "conversion",
+      "augmentation": "learned",
+      "eta": 0.8,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.83
+    },
+    {
+      "M": 2000000,
+      "method": "task_soft_linear",
+      "outcome": "conversion",
+      "augmentation": "zero",
+      "eta": 0.0,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.847
+    },
+    {
+      "M": 2000000,
+      "method": "task_soft_linear",
+      "outcome": "conversion",
+      "augmentation": "zero",
+      "eta": 0.8,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.834
+    },
+    {
+      "M": 2000000,
+      "method": "task_soft_linear",
+      "outcome": "visit",
+      "augmentation": "learned",
+      "eta": 0.0,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.894
+    },
+    {
+      "M": 2000000,
+      "method": "task_soft_linear",
+      "outcome": "visit",
+      "augmentation": "zero",
+      "eta": 0.0,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.878
+    },
+    {
+      "M": 2000000,
+      "method": "task_soft_linear",
+      "outcome": "visit",
+      "augmentation": "zero",
+      "eta": 0.8,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.864
+    },
+    {
+      "M": 2000000,
+      "method": "task_soft_nested",
+      "outcome": "conversion",
+      "augmentation": "learned",
+      "eta": 0.0,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.842
+    },
+    {
+      "M": 2000000,
+      "method": "task_soft_nested",
+      "outcome": "conversion",
+      "augmentation": "learned",
+      "eta": 0.8,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.84
+    },
+    {
+      "M": 2000000,
+      "method": "task_soft_nested",
+      "outcome": "conversion",
+      "augmentation": "zero",
+      "eta": 0.0,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.837
+    },
+    {
+      "M": 2000000,
+      "method": "task_soft_nested",
+      "outcome": "conversion",
+      "augmentation": "zero",
+      "eta": 0.8,
+      "expected_labels": 10000,
+      "gaussian_coverage": 0.846
+    },
+    {
+      "M": 2000000,
+      "method": "task_soft_nested",
+      "outcome": "visit",
+      "augmentation": "learned",
+      "eta": 0.0,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.894
+    },
+    {
+      "M": 2000000,
+      "method": "task_soft_nested",
+      "outcome": "visit",
+      "augmentation": "zero",
+      "eta": 0.0,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.873
+    },
+    {
+      "M": 2000000,
+      "method": "task_soft_nested",
+      "outcome": "visit",
+      "augmentation": "zero",
+      "eta": 0.8,
+      "expected_labels": 1000,
+      "gaussian_coverage": 0.87
+    }
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.39"
+}

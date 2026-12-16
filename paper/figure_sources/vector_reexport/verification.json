@@ -1,0 +1,18 @@
+{
+  "mar_instrument_alignment": {
+    "plotted_records_verified": 24,
+    "minimum_final_text_points": 9.216000366210936,
+    "vector_only": true,
+    "fonts_embedded": true,
+    "text_within_canvas": true,
+    "sha256": "3c410f82f55b7a664186c922a5b6871b278a9afbc93aa9583242296152ff7f48"
+  },
+  "public_release_conditional_coverage": {
+    "plotted_records_verified": 24,
+    "minimum_final_text_points": 9.216000366210936,
+    "vector_only": true,
+    "fonts_embedded": true,
+    "text_within_canvas": true,
+    "sha256": "cc93d79555ec8731fa07bee49cc9acbf7ef16923cfc85c575f02d6cd5b74a59a"
+  }
+}

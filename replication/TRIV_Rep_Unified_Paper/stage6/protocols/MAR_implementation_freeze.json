@@ -1,0 +1,27 @@
+{
+  "frozen_at_utc": "2026-10-06T17:25:53.572540+00:00",
+  "status": "frozen_before_confirmatory_execution",
+  "original_protocol_changed": false,
+  "specification": "MAR adapter v1.0",
+  "clarifications": [
+    "Full-covariate regressions minimize empirical mean squared error plus the declared ridge; the outcome loss is averaged over observed outcomes and its penalty uses the prescribed record-count times rho budget.",
+    "Global relative-propensity bounds use the analytic envelope of all supplied features, with the same (.1,1.2) gate.",
+    "Each method-specific zero-variance or inference failure affects that method only. Shared required fit failure propagates only to users of that fit.",
+    "Fast nuisance fitting and profile derivative products are algebraically identical to the archived equations; checks and separate-seed timing diagnostics completed before execution."
+  ],
+  "diagnostic_entropy": 20261005202856,
+  "confirmatory_entropy": 20261005202855,
+  "confirmatory_datasets": 42000,
+  "method_evaluations": 252000,
+  "checks": "stage6/audit/mar_implementation_checks.json",
+  "diagnostic_run": "stage6/audit/mar_diagnostic_execution.jsonl",
+  "no_coverage_based_tuning": true,
+  "files": {
+    "stage6/code/mar_study.py": "b3b910b0588fb57b9f1e3f5b3b2cbe155f91b93e7e416d16b048b1fc59133ad5",
+    "stage6/code/verify_mar.py": "663d285fee010786e75456f8289537771e02ba41a2a5175c0fef6326552b12ed",
+    "next_study/protocol.json": "a87c40782486c7e54518538bb36298a526ae53c64c898e2b629b4fa5116ad177",
+    "next_study/cells.csv": "fa3d45386c76482c80a32f3f16efb4b90d7a3183ccb1e15ada108a7edb8ca85c",
+    "next_study/protocol_hashes.json": "0772d65d948d59f1c1c100233d00409a66b8ab5d1a0d86342416765500181d6f",
+    "historical/growing/code/regularized_triv.py": "d3e3d482b6be2a2540aa44d57d6ab0dc10503eac5677c9ccb9f1a3755974e819"
+  }
+}

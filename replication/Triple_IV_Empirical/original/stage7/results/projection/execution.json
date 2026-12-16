@@ -1,0 +1,8 @@
+{
+  "complete": true,
+  "kind": "projection",
+  "replications": 200,
+  "seed": 202610061833,
+  "elapsed": 89.60421895980835,
+  "workers": 2
+}

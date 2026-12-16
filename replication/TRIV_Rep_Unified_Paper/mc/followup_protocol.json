@@ -1,0 +1,44 @@
+{
+  "seed": 2026100520,
+  "replications": 2000,
+  "trigger": "Main cell C17 had joint coverage 0.923 (MCSE 0.00843).",
+  "design": "A disclosed follow-up: repeat C17; increase all three sample sizes fourfold at the same rho and fixed causal coefficient; repeat C17 with known propensities but fitted outcome and instrument nuisances.",
+  "cells": [
+    {
+      "regime": "MA",
+      "n": 5000,
+      "L": 5000,
+      "M": 50000,
+      "labels": 500,
+      "strength": 10,
+      "proxy_noise": 1.0,
+      "selection": 0.6,
+      "cell_id": "F00",
+      "known_p": false
+    },
+    {
+      "regime": "MA",
+      "n": 20000,
+      "L": 20000,
+      "M": 200000,
+      "labels": 2000,
+      "strength": 20,
+      "proxy_noise": 1.0,
+      "selection": 0.6,
+      "cell_id": "F01",
+      "known_p": false
+    },
+    {
+      "regime": "MA",
+      "n": 5000,
+      "L": 5000,
+      "M": 50000,
+      "labels": 500,
+      "strength": 10,
+      "proxy_noise": 1.0,
+      "selection": 0.6,
+      "cell_id": "F02",
+      "known_p": true
+    }
+  ]
+}

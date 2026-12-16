@@ -1,0 +1,8 @@
+{
+  "status": "post-confirmatory diagnostic",
+  "purpose": "Determine whether conditional evaluation noise or fitted population drift explains undercoverage.",
+  "formula": "z_oracle=sqrt(n)*(L-tau*J-exact_population_drift)/sqrt(estimated_variance_at_tau)",
+  "not_feasible": true,
+  "no_estimator_tuning_or_new_seed_selection": true,
+  "all_original_rows_retained": true
+}

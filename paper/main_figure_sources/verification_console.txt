@@ -1,0 +1,46 @@
+{
+  "fig01_inference": {
+    "width_bp": 518.4000244140625,
+    "height_bp": 532.7999877929688,
+    "source_font_sizes_pt": [
+      7.98,
+      11.4,
+      12.0
+    ],
+    "min_ordinary_source_size_pt": 11.4,
+    "nominal_manuscript_width_bp": 423.36,
+    "min_ordinary_final_size_pt": 9.309999561545311,
+    "text_outside_canvas": [],
+    "sha256": "6d382b5f02aee037543dbbb971bbf85854ee25c3c58c5424f86fef50573169b8"
+  },
+  "fig02_learning": {
+    "width_bp": 518.4000244140625,
+    "height_bp": 453.6000061035156,
+    "source_font_sizes_pt": [
+      7.98,
+      11.4
+    ],
+    "min_ordinary_source_size_pt": 11.4,
+    "nominal_manuscript_width_bp": 423.36,
+    "min_ordinary_final_size_pt": 9.309999561545311,
+    "text_outside_canvas": [],
+    "sha256": "66f15d8e828cfb8fe2f858ced85f3c9cbeb759bf9a7fa57ba8f0c437e40dace3"
+  },
+  "fig03_distributions": {
+    "width_bp": 518.4000244140625,
+    "height_bp": 496.79998779296875,
+    "source_font_sizes_pt": [
+      6.098,
+      7.125,
+      7.98,
+      11.4,
+      13.0
+    ],
+    "min_ordinary_source_size_pt": 11.4,
+    "nominal_manuscript_width_bp": 423.36,
+    "min_ordinary_final_size_pt": 9.309999561545311,
+    "text_outside_canvas": [],
+    "sha256": "4afcdbf22a8fd7087ce8a1b8715f2c712119b33ede858248cc0e9a8aa9e0cf6e"
+  }
+}
+{'figure4_rows': 24, 'figure5_rows': 108, 'figure6_observation_rows': 43948, 'figure6_quantile_rows': 44, 'figure6_density_grid_rows': 17644, 'density_estimation_recomputed': False, 'quantiles_recomputed': False, 'fitting_or_simulation_performed': False, 'all_inputs_match_archive_hashes': True}

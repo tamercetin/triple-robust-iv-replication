@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "elapsed": 9.462869644165039,
+  "workers": 4,
+  "code_sha256": "5c27205997f147fc2c2e6bf3f645e5d78b8aa1589e9790f73adc54d29886360c",
+  "replications": 1000,
+  "cell_ids": [
+    "B0",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5"
+  ]
+}

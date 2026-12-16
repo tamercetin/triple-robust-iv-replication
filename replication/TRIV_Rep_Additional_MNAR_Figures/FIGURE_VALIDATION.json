@@ -1,0 +1,64 @@
+{
+  "source_hashes_unchanged": true,
+  "figures": {
+    "fig01_inference": {
+      "pdf_pages": 1,
+      "out_of_bounds_text": 0,
+      "maximum_color_channel_difference": 0,
+      "raster_dimensions": [
+        3240,
+        3150
+      ],
+      "raster_dpi": 450,
+      "pdf_bytes": 24101
+    },
+    "fig02_learning": {
+      "pdf_pages": 1,
+      "out_of_bounds_text": 0,
+      "maximum_color_channel_difference": 0,
+      "raster_dimensions": [
+        3240,
+        2610
+      ],
+      "raster_dpi": 450,
+      "pdf_bytes": 23184
+    },
+    "fig03_distributions": {
+      "pdf_pages": 1,
+      "out_of_bounds_text": 0,
+      "maximum_color_channel_difference": 0,
+      "raster_dimensions": [
+        3240,
+        2970
+      ],
+      "raster_dpi": 450,
+      "pdf_bytes": 309949
+    },
+    "fig04_paired": {
+      "pdf_pages": 1,
+      "out_of_bounds_text": 0,
+      "maximum_color_channel_difference": 0,
+      "raster_dimensions": [
+        3240,
+        2970
+      ],
+      "raster_dpi": 450,
+      "pdf_bytes": 16942
+    },
+    "fig05_studentization": {
+      "pdf_pages": 1,
+      "out_of_bounds_text": 0,
+      "maximum_color_channel_difference": 0,
+      "raster_dimensions": [
+        3240,
+        2700
+      ],
+      "raster_dpi": 450,
+      "pdf_bytes": 48334
+    }
+  },
+  "atlas_pages": 5,
+  "all_pages_visually_inspected": true,
+  "no_simulations_rerun": true,
+  "replication_rows": 22000
+}

@@ -1,0 +1,103 @@
+{
+  "fits": [
+    {
+      "key": "task_soft_linear_200000",
+      "min_eigen_B": 2.472542101943876e-05,
+      "min_eigen_C": 0.00038456715625364733,
+      "min_eigen_H": 0.0003845671562536487,
+      "lambda_value": 0.005,
+      "solver_or_constraint_residual": 1.002448486555735e-13,
+      "rms_direction": 0.02862987110051692,
+      "empirical_leakage": 0.0002006171013680146,
+      "train_treatment_moment": 0.0008464303948784266
+    },
+    {
+      "key": "task_soft_nested_200000",
+      "min_eigen_B": 8.372511950862444e-06,
+      "min_eigen_C": 0.00012401284342323756,
+      "min_eigen_H": 0.0001240128434232663,
+      "lambda_value": 0.005,
+      "solver_or_constraint_residual": 1.8488387490174255e-13,
+      "rms_direction": 0.029445818745605788,
+      "empirical_leakage": 0.00022939018480089233,
+      "train_treatment_moment": 0.0008963163020245674
+    },
+    {
+      "key": "hard_smd_nested_200000",
+      "min_eigen_B": 8.372511950862444e-06,
+      "min_eigen_C": 0.00012401284342323756,
+      "min_eigen_H": 0.0001240128434232663,
+      "lambda_value": 0.005,
+      "solver_or_constraint_residual": 4.4602743096369e-16,
+      "rms_direction": 0.029443334412186908,
+      "empirical_leakage": 4.4602743096369e-16,
+      "train_treatment_moment": 0.0008669099413077795
+    },
+    {
+      "key": "prediction_nested_200000",
+      "min_eigen_B": 8.372511950862444e-06,
+      "min_eigen_C": 0.00012401284342323756,
+      "min_eigen_H": 0.0001240128434232663,
+      "lambda_value": 0.005,
+      "solver_or_constraint_residual": 2.727712291547663e-16,
+      "rms_direction": 0.08232611035679652,
+      "empirical_leakage": 0.046107427144917376,
+      "train_treatment_moment": 0.0067775884464793806
+    },
+    {
+      "key": "task_soft_linear_2000000",
+      "min_eigen_B": 2.602004759147421e-05,
+      "min_eigen_C": 0.0003933766880651253,
+      "min_eigen_H": 0.0003933766880651243,
+      "lambda_value": 0.0015811388300841897,
+      "solver_or_constraint_residual": 2.2083345483874473e-13,
+      "rms_direction": 0.027954171655248574,
+      "empirical_leakage": 6.241309217440689e-05,
+      "train_treatment_moment": 0.0007896237017906351
+    },
+    {
+      "key": "task_soft_nested_2000000",
+      "min_eigen_B": 7.908418476613799e-06,
+      "min_eigen_C": 0.00011765289394519982,
+      "min_eigen_H": 0.00011765289394530891,
+      "lambda_value": 0.0015811388300841897,
+      "solver_or_constraint_residual": 2.982254176656047e-13,
+      "rms_direction": 0.028610671597436008,
+      "empirical_leakage": 7.120113832664255e-05,
+      "train_treatment_moment": 0.0008274823983450222
+    },
+    {
+      "key": "hard_smd_nested_2000000",
+      "min_eigen_B": 7.908418476613799e-06,
+      "min_eigen_C": 0.00011765289394519982,
+      "min_eigen_H": 0.00011765289394530891,
+      "lambda_value": 0.0015811388300841897,
+      "solver_or_constraint_residual": 2.498441133798201e-16,
+      "rms_direction": 0.028610425347283402,
+      "empirical_leakage": 2.498441133798201e-16,
+      "train_treatment_moment": 0.0008185564385522732
+    },
+    {
+      "key": "prediction_nested_2000000",
+      "min_eigen_B": 7.908418476613799e-06,
+      "min_eigen_C": 0.00011765289394519982,
+      "min_eigen_H": 0.00011765289394530891,
+      "lambda_value": 0.0015811388300841897,
+      "solver_or_constraint_residual": 1.95366802910321e-16,
+      "rms_direction": 0.08045343442442021,
+      "empirical_leakage": 0.045102754960248355,
+      "train_treatment_moment": 0.006472755110684462
+    }
+  ],
+  "failures": [],
+  "q_training_labels": 10008,
+  "q_training_positives": [
+    24,
+    448
+  ],
+  "bridge_training_labels": 9936,
+  "bridge_training_positives": [
+    25,
+    461
+  ]
+}

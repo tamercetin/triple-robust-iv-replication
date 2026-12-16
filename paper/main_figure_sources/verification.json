@@ -1,0 +1,105 @@
+{
+  "inputs": [
+    {
+      "path": "data/fig01_plot_data.csv",
+      "unchanged": true,
+      "sha256": "e25cbc1521352a340fc7b0e358374a82b176e988ea4e5df402a3ec353e300fb1"
+    },
+    {
+      "path": "data/fig02_plot_data.csv",
+      "unchanged": true,
+      "sha256": "d255e8754a5d6a8a1d8086a5fecf5bedb13a73a523aba48d683ff9f35ee7a12b"
+    },
+    {
+      "path": "data/fig03_kernel_densities.csv",
+      "unchanged": true,
+      "sha256": "a507147a775672f04b5da4531368f0a952f56fdc7d4e086458c1e6c0a657b1c1"
+    },
+    {
+      "path": "data/fig03_observations.csv",
+      "unchanged": true,
+      "sha256": "40157248fea376787230fc154782aaf75e322104fa8872a25eb10063a8f4c5b2"
+    },
+    {
+      "path": "data/fig03_quantiles.csv",
+      "unchanged": true,
+      "sha256": "f54520f3c96210f0ac8a04e29a25f26232728f97fb788904364378c041f541ca"
+    },
+    {
+      "path": "data/fig03_fig05_audit.json",
+      "unchanged": true,
+      "sha256": "92a9613fafb1ea7a85ca7451eb2fa30798226807f36a6719df72ce03c5b68025"
+    },
+    {
+      "path": "original_code/make_growth_learning.py",
+      "unchanged": true,
+      "sha256": "ee6e05b7b8f9be7245f4a70ca1e202d2aebe5bcd036d36bca599a2977a962c51"
+    },
+    {
+      "path": "original_code/make_distributions.py",
+      "unchanged": true,
+      "sha256": "3845fa75657c161735fb2e3ec573d25ace0db97c3c173941266adda38d240eac"
+    },
+    {
+      "path": "original_code/plot_style.py",
+      "unchanged": true,
+      "sha256": "e730825bd572eb4ef3a64a3cc341d843a992c273f4fd98ea4652f8ef63633233"
+    }
+  ],
+  "figures": {
+    "fig01_inference": {
+      "width_bp": 518.4000244140625,
+      "height_bp": 532.7999877929688,
+      "source_font_sizes_pt": [
+        7.98,
+        11.4,
+        12.0
+      ],
+      "min_ordinary_source_size_pt": 11.4,
+      "nominal_manuscript_width_bp": 423.36,
+      "min_ordinary_final_size_pt": 9.309999561545311,
+      "text_outside_canvas": [],
+      "sha256": "6d382b5f02aee037543dbbb971bbf85854ee25c3c58c5424f86fef50573169b8"
+    },
+    "fig02_learning": {
+      "width_bp": 518.4000244140625,
+      "height_bp": 453.6000061035156,
+      "source_font_sizes_pt": [
+        7.98,
+        11.4
+      ],
+      "min_ordinary_source_size_pt": 11.4,
+      "nominal_manuscript_width_bp": 423.36,
+      "min_ordinary_final_size_pt": 9.309999561545311,
+      "text_outside_canvas": [],
+      "sha256": "66f15d8e828cfb8fe2f858ced85f3c9cbeb759bf9a7fa57ba8f0c437e40dace3"
+    },
+    "fig03_distributions": {
+      "width_bp": 518.4000244140625,
+      "height_bp": 496.79998779296875,
+      "source_font_sizes_pt": [
+        6.098,
+        7.125,
+        7.98,
+        11.4,
+        13.0
+      ],
+      "min_ordinary_source_size_pt": 11.4,
+      "nominal_manuscript_width_bp": 423.36,
+      "min_ordinary_final_size_pt": 9.309999561545311,
+      "text_outside_canvas": [],
+      "sha256": "4afcdbf22a8fd7087ce8a1b8715f2c712119b33ede858248cc0e9a8aa9e0cf6e"
+    }
+  },
+  "plotted_records": {
+    "figure4_rows": 24,
+    "figure5_rows": 108,
+    "figure6_observation_rows": 43948,
+    "figure6_quantile_rows": 44,
+    "figure6_density_grid_rows": 17644,
+    "density_estimation_recomputed": false,
+    "quantiles_recomputed": false,
+    "fitting_or_simulation_performed": false,
+    "all_inputs_match_archive_hashes": true
+  }
+}

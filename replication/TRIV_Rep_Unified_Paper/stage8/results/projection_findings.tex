@@ -1,0 +1,12 @@
+Adaptive projection contains the whole population compatible set in all
+1,500 fresh datasets, with no solver failures and two certified endpoints
+per fit. In P15 its mean width is $2.3735$, compared with $3$ for the fixed
+tangent grid: a $20.88\%$ reduction, or $0.6265$ (paired MCSE $0.01142$).
+Coherent CP is still narrower, with mean width $2.3239$; the adaptive-minus-CP
+width difference is $0.04963$ (MCSE $0.00527$). Both procedures return the
+full scientific range in every dataset outside P15. Adaptive refinement
+reaches its cap in 1,060 of 1,500 fits ($70.67\%$); 1,711 of 3,000 endpoint
+solutions attain the numerical likelihood tolerance. These caps preserve
+outer coverage but prevent a blanket computational-convergence claim.
+The adaptive method therefore repairs the fixed-grid precision failure in
+one cell without establishing dominance or generally informative projection.

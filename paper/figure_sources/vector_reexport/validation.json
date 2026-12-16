@@ -1,0 +1,35 @@
+{
+  "mar_instrument_alignment": {
+    "pages": 1,
+    "width_points": 432.0,
+    "height_points": 345.6000061035156,
+    "minimum_text_size": 9.600000381469727,
+    "text_spans": 27,
+    "image_count": 0,
+    "sha256": "3c410f82f55b7a664186c922a5b6871b278a9afbc93aa9583242296152ff7f48",
+    "fonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nBXGEVL+DejaVuSerif                   CID TrueType      Identity-H       yes yes yes     27  0\n",
+    "off_page": []
+  },
+  "public_release_conditional_coverage": {
+    "pages": 1,
+    "width_points": 432.0,
+    "height_points": 345.6000061035156,
+    "minimum_text_size": 9.600000381469727,
+    "text_spans": 34,
+    "image_count": 0,
+    "sha256": "cc93d79555ec8731fa07bee49cc9acbf7ef16923cfc85c575f02d6cd5b74a59a",
+    "fonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nGCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes     23  0\nBXGEVL+DejaVuSerif                   CID TrueType      Identity-H       yes yes yes     30  0\n",
+    "off_page": []
+  },
+  "pooled_recovery_comparison": {
+    "pages": 1,
+    "width_points": 432.0,
+    "height_points": 338.3999938964844,
+    "minimum_text_size": 9.300000190734863,
+    "text_spans": 52,
+    "image_count": 0,
+    "sha256": "c0f55168243ec1a6c78480459306b5431ea68c1946cf2c34afd7f371b125198f",
+    "fonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nBMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     33  0\nBXGEVL+DejaVuSerif                   CID TrueType      Identity-H       yes yes yes     40  0\n",
+    "off_page": []
+  }
+}

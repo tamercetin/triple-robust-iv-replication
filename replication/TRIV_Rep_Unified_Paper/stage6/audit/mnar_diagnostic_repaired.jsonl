@@ -1,0 +1,4 @@
+{"cell": "R04", "start": 0, "stop": 3, "rows": 15, "seconds": 0.042022705078125, "batches_done": 1, "batches_total": 4, "elapsed": 0.05771183967590332}
+{"cell": "R12", "start": 0, "stop": 3, "rows": 15, "seconds": 0.03117537498474121, "batches_done": 2, "batches_total": 4, "elapsed": 0.09003591537475586}
+{"cell": "R19", "start": 0, "stop": 3, "rows": 15, "seconds": 0.049231767654418945, "batches_done": 3, "batches_total": 4, "elapsed": 0.1396040916442871}
+{"cell": "R21", "start": 0, "stop": 3, "rows": 15, "seconds": 0.08258748054504395, "batches_done": 4, "batches_total": 4, "elapsed": 0.22252178192138672}

@@ -1,0 +1,313 @@
+\section{Pooled recovery, approximation bias, and adaptive projection}\label{mn8-sec:theory}
+All notation and causal restrictions of Section~\ref{mn7-sec:projection}
+remain in force. Strata, when present, are included in $V$; causal projection
+is performed separately within each stratum. We display the one-stratum
+formulas. Independent blocks are denoted by $W,J,H,E$ as before.
+
+\subsection{Lower-dimensional recovery and learned relevance}
+Given a dictionary $f:V\to\R^d$, define
+\begin{align}
+ x_f(y,v)&=(f(v)^\top,yf(v)^\top)^\top,&
+ A_f&=\E[Sx_fx_f^\top],\nonumber\\
+ \theta_f&=A_f^{-1}\E[Sx_fH],&
+ b_f(v)&=f(v)^\top\theta_{f,b},\quad
+ s_f(v)=f(v)^\top\theta_{f,s},\label{mn8-eq:pooled}\\
+ R_f(H,V)&=\{H-b_f(V)\}/s_f(V),&
+ \delta_f(y,v)&=q_0(y,v)-b_f(v)-s_f(v)y,\nonumber
+\end{align}
+where $q_0(y,v)=\E[H\mid Y=y,V=v]$ and $s_f$ is nonzero.
+The selected least-squares projection is observable under shadow exclusion.
+It need not be a recovery map: $\delta_f=0$ is an additional restriction.
+
+On $J$, learn both $f$ and a direction. One label-free direction construction is
+\begin{equation}
+ d_J=P_J[\phi D],\qquad Q_J=P_J[\phi\zeta^\top],\qquad
+ \alpha_J=\Pi_{Q_J}d_J/\norm{\Pi_{Q_J}d_J}.
+ \label{mn8-eq:direction}
+\end{equation}
+A zero denominator or singular Gram returns the full target space.
+The initial projection prevents a direction aligned with the bridge space
+from degenerating solely because causal relevance is zero. The independent
+$H$ block still supplies the projection used in the final moment. Labels
+on $J$ are used only for dictionary selection and the optional bias certificate.
+
+\begin{proposition}[Targeted approximation drift]\label{mn8-prop:drift}
+For any fixed fitted surrogate $(\widetilde b,\widetilde s)$, nonzero
+$\widetilde s$, and coefficient $\widetilde a_c=\Pi_{\widetilde Q}\alpha$,
+write $\widetilde a=\phi^\top\widetilde a_c$ and
+$\widetilde\delta=q_0-\widetilde b-\widetilde sY$. Then
+\begin{equation}
+ \E[\widetilde a\{R_{\widetilde\theta}-\tau_0D\}]
+ =\E[\widetilde a\widetilde\delta/\widetilde s]
+ -\widetilde a_c^\top(\widetilde Q-Q)\beta_0.
+ \label{mn8-eq:drift}
+\end{equation}
+In particular, at $Q$,
+$M_t=(\tau_0-t)J+B_f$, where
+$B_f=\E[a\delta_f/s_f]$. If $\omega=\rho/\pi\le W$,
+\begin{equation}
+ |B_f|\le\frac W\rho\E[S|a\delta_f/s_f|]
+ \le\frac W\rho\{\E[S(a/s_f)^2]\}^{1/2}
+                         \{\E[S\delta_f^2]\}^{1/2}.
+ \label{mn8-eq:transport}
+\end{equation}
+\end{proposition}
+\begin{proof}
+Conditional expectation gives
+$\E[R_{\widetilde\theta}\mid Y,V]=Y+\widetilde\delta/\widetilde s$.
+The causal bridge yields
+$\E[\widetilde a(Y-\tau_0D)]=\widetilde a_c^\top Q\beta_0$;
+subtract $\widetilde a_c^\top\widetilde Q\beta_0=0$.
+Finally, $\E|u(Y,V)|=\rho^{-1}\E[S\omega|u(Y,V)|]$;
+apply the physical bound and Cauchy--Schwarz.
+\end{proof}
+Prediction risk alone neither fixes the factor $W/\rho$ nor controls the
+inverse recovery factor $1/s_f$. The signed functional $B_f$, rather than
+an unweighted prediction criterion, is the relevant approximation error.
+
+\begin{lemma}[Pooled training influence]\label{mn8-lem:influence}
+Suppose $\delta_f=0$. Condition on the independent $(f,\alpha)$ and set
+\begin{equation}
+ g_f=-\E\left[\frac{a}{s_f}
+             \binom{f(V)}{R_f f(V)}\right].
+ \label{mn8-eq:g}
+\end{equation}
+At the true target the three centered block influences are
+\begin{align}
+ \xi_W&=g_f^\top A_f^{-1}Sx_f(Y,V)\{H-x_f(Y,V)^\top\theta_f\},\nonumber\\
+ \xi_H&=-a h_0,\qquad
+ \xi_E=a(R_f-\tau_0D).\label{mn8-eq:influences}
+\end{align}
+The recovery influence depends on a $2d$-dimensional normal equation,
+instead of two coefficients for every covariate--stratum cell.
+\end{lemma}
+\begin{proof}
+Differentiation of $A_f\theta_f=\E[Sx_fH]$ gives
+$D\theta_f=A_f^{-1}Sx_f(H-x_f^\top\theta_f)$.
+Also $D R_f[d\theta]=-s_f^{-1}(f^\top,R_ff^\top)d\theta$,
+whose evaluation mean is $g_f^\top d\theta$.
+The projector derivative in \eqref{mn7-eq:dproject} and
+$\E[\phi(R_f-\tau_0D)]=Q\beta_0$ give $\xi_H$.
+The direct evaluation derivative gives $\xi_E$. The selected normal
+equations, bridge annihilation and zero target drift center these terms.
+\end{proof}
+
+\begin{theorem}[Regular inference after independent selection]\label{mn8-thm:regular}
+Let the candidate dictionaries form a fixed finite collection. With
+probability tending to one, suppose the dictionary selected on $J$
+satisfies $\delta_f=0$. Uniformly over these selected dictionaries and the
+admitted unit directions, assume fixed positive finite support,
+$A_f\succ0$, $Q^\top Q\succ0$, $\min|s_f|>0$, comparable diverging block
+sizes, bounded second derivatives, and $nv_n$ bounded above and away from
+zero, where $v_n=\sum_{j=W,H,E}\Var(\xi_j)/n_j$.
+Fit $\theta_f$ on $W$, project on $H$, and evaluate on $E$. Then
+\begin{equation}
+ \widehat M_{\tau_0}=\sum_{j=W,H,E}P_j\xi_j+o_p(n^{-1/2}),\qquad
+ \frac{\widehat M_{\tau_0}}{\sqrt{\widehat v(\tau_0)}}
+ \rightsquigarrow N(0,1),
+ \label{mn8-eq:normal}
+\end{equation}
+where $\widehat v(t)$ uses all three empirical derivatives of
+$(\widehat L,\widehat J)$. Undivided score inversion has asymptotic
+coverage $1-\alpha_0$. Whole-line fit fallbacks preserve the lower bound;
+equality additionally requires vanishing fallback probability. A
+nonvanishing causal slope yields root consistency and asymptotic linearity
+after division by $J$. No efficiency-attainment assertion follows.
+\end{theorem}
+\begin{proof}
+Condition on $J$. The selected dictionary and direction are fixed relative
+to $W,H,E$. On the stated regular neighborhood, the empirical-law map is
+twice differentiable; its remainder is $O_p(n^{-1})$ and its derivatives
+are those of Lemma~\ref{mn8-lem:influence}. The independent block central
+limit theorem and covariance consistency give the conditional limit,
+uniformly over the admitted choices. Average over $J$ and discard the
+vanishing event on which the selected dictionary is incorrect. Inversion
+tests the moment at $\tau_0$ without dividing by $J$; the root assertion
+uses the affine identity and Slutsky's theorem.
+\end{proof}
+The simulation's least-squares BIC is a declared selection algorithm;
+the theorem does not prove its uniform correctness. Under approximation,
+one must instead center the expansion at its actual drift, verify
+$|B_f|=o_p(\sqrt{v_n})$, and check the corresponding derivative and
+remainder conditions. For growing dictionaries or rare labels, the
+Hessian, Lindeberg and relative-variance conditions in
+\eqref{mn7-eq:array} remain sufficient conditions for that
+Taylor/CLT argument; the fixed-dictionary theorem is not a neural-network
+rate theorem. Dimension reduction removes coefficients, not assumptions.
+
+\subsection{A finite bound that allows a wrong recovery dictionary}
+Here $H\in\{0,1\}$, $|Y|\le1$, $|D|\le1$, $|h_0|\le H_0$,
+$t\in\Theta=[-T,T]$, and $\omega\le W$. Allow arbitrary nonzero fitted
+slopes and dictionary selection. Construct simultaneous intervals from $J$
+for $q_{vy}=P(H=1\mid S=1,V=v,Y=y)$, selected masses
+$s_{vy}=P(S=1,V=v,Y=y)$, and $\rho$, and from $H$ for $\nu_v=P(V=v)$.
+Their error probabilities are $\alpha_q,\alpha_s,\alpha_\rho,\alpha_\nu$.
+The fitted surrogate, direction and projection use only $W,J,H$.
+Define
+\begin{align}
+ \Delta_{vy}&=\max_{u\in\{q^-_{vy},q^+_{vy}\}}
+                 |u-\widehat b_v-\widehat s_v y|,\nonumber\\
+ B_R&=\frac W{\rho^-}\sum_{vy}s^+_{vy}
+                      \frac{|\widehat a_v|}{|\widehat s_v|}\Delta_{vy},\label{mn8-eq:BR}\\
+ B_H&=H_0\sum_v|\widehat a_v|
+         \max\{\nu^+_v-\widehat\nu_v,\widehat\nu_v-\nu^-_v\},\nonumber\\
+ C_T&=\max_{v,h}|\widehat a_v|
+              (|R_{\widehat\theta}(h,v)|+T),\qquad
+ r_E=C_T\sqrt{2\log(2/\alpha_E)/n_E}.\label{mn8-eq:finite-radius}
+\end{align}
+For strata the sums use joint $(\text{stratum},v)$ masses. Exact empirical
+bridge projection makes $P_H[\widehat a h]=0$ for every $h$ in the bridge
+span. A computable bound on this residual is added to $B_H$ if numerical
+projection is inexact. In the implementation, $\zeta=(1,C)$, $C=\pm1$,
+so $|h|\le H_0$ implies $|\beta_j|\le H_0$ and the residual bound is explicit.
+
+\begin{theorem}[Finite-sample point coverage under approximate recovery]\label{mn8-thm:bias}
+Assume the shadow, causal bridge and physical restrictions above and valid
+simultaneous intervals. If $\rho^->0$, set
+\begin{equation}
+ \mathcal C_B=\{t\in\Theta:
+       |\widehat L-t\widehat J|\le B_R+B_H+r_E\}.
+ \label{mn8-eq:finite-set}
+\end{equation}
+Otherwise, or if a required fit is undefined, return $\Theta$.
+For each admissible true target $\tau_0\in\Theta$,
+\begin{equation}
+ P(\tau_0\in\mathcal C_B)\ge
+ 1-\alpha_q-\alpha_s-\alpha_\rho-\alpha_\nu-\alpha_E.
+ \label{mn8-eq:finite-cover}
+\end{equation}
+No affine specification, consistent dictionary selection, nonzero causal
+slope, or Gaussian approximation is required. This is point coverage,
+not a simultaneous whole-identified-set statement.
+\end{theorem}
+\begin{proof}
+On the joint band event shadow exclusion gives
+$|q_0-\widehat b-\widehat sY|\le\Delta$. Formula
+\eqref{mn8-eq:transport} and the selected-mass upper bounds yield $B_R$.
+Empirical annihilation and $|h_0|\le H_0$ bound
+$|\E[\widehat a h_0]-P_H[\widehat a h_0]|$ by $B_H$.
+These events are simultaneous in their coordinates, so the inequalities
+hold for the fitted coefficients even though $J,H$ are reused to learn them.
+Conditionally on all three training blocks, the iid evaluation summands
+$\widehat a(R_{\widehat\theta}-\tau_0D)$ lie in $[-C_T,C_T]$.
+Hoeffding's inequality gives error at most $\alpha_E$ for deviation
+exceeding $r_E$. A union bound and \eqref{mn8-eq:drift} prove the claim.
+Returning the entire scientific range on failure only enlarges the set.
+\end{proof}
+The finite bound pays for approximation, inverse recovery and label
+scarcity explicitly. It can equal the entire scientific range, even
+when the Gaussian interval is short. Intersecting the two nominal
+95\% sets does not inherit either coverage theorem without a new argument.
+The code reports them separately. Its Clopper--Pearson quantiles are
+numerical and widened; as in Stage~7, exact statistical bands and exact
+LP certificates should not be conflated.
+
+\subsection{Adaptive likelihood refinement with preserved containment}
+Retain the common observed-law region, missing masses, channel intervals,
+physical bounds and McCormick envelopes of Section~\ref{mn7-sec:projection}.
+For $C_o>0$, any anchor $a_o>0$ supplies the valid inequality
+\begin{equation}
+ \ell_o\le \log a_o-1+p_o/a_o.\label{mn8-eq:cut}
+\end{equation}
+At each endpoint LP solution, evaluate its actual log likelihood. If the
+threshold deficit exceeds $\varepsilon$, add coordinate tangents at that
+solution; a positive numerical anchor safeguard does not impose a lower
+bound on $p_o$. Retain every preceding cut and the best certified endpoint.
+The implementation allows 30 rounds per endpoint and uses
+$\varepsilon=0.05$ in total log-likelihood units. A cap is reported explicitly.
+
+\begin{proposition}[Containment at every computational stopping rule]\label{mn8-prop:adaptive}
+For any data-dependent finite sequence of positive tangent anchors, every
+compatible full law on the simultaneous confidence event of
+Theorem~\ref{mn7-thm:projection} remains feasible. Consequently every
+certified outer interval returned at a data-dependent computational stop
+has whole-compatible-set coverage at least $1-\alpha_0$.
+No error budget is spent on choosing cuts. Best retained certified
+endpoints can only tighten the returned interval. A refinement cap does
+not invalidate containment, but does not certify convergence either.
+\end{proposition}
+\begin{proof}
+Concavity gives \eqref{mn8-eq:cut} simultaneously for every $a_o>0$ and
+$p_o>0$. Thus the embedding $\ell_o=\log p_o$ survives every adaptive cut
+on the same confidence event. A true zero cell has zero evaluation count
+almost surely and requires no log variable. Apply the exact weak-duality
+bound of Proposition~\ref{mn7-prop:certificate} to each retained LP.
+The maximum of valid lower bounds and minimum of valid upper bounds
+remain valid on this single event. The stopping rule is computational;
+this statement does not authorize optional sampling of additional data.
+\end{proof}
+
+\begin{lemma}[Convergence of exact endpoint refinement]\label{mn8-lem:convergence}
+Consider one endpoint problem with a nonempty compact feasible outer
+domain. Suppose its LP optimizers have $p_o\ge\delta>0$ for all positive
+count coordinates. Use exact solves and exact tangents at those coordinates,
+retain all cuts, and continue without a round cap. Then every accumulation
+point satisfies the unrelaxed likelihood inequality. The endpoint
+objectives converge to the optimum with that likelihood inequality and
+the remaining outer constraints. Other McCormick/channel relaxations
+are still present.
+\end{lemma}
+\begin{proof}
+Compactness supplies a convergent subsequence of LP optimizers
+$(p^{k_j},\ell^{k_j},\ldots)$. Every later iterate obeys the cuts added
+at an earlier member. Let first the later index and then the earlier
+index tend to infinity along this subsequence. Continuity on
+$[\delta,1]$ yields $\ell_o^*\le\log p_o^*$.
+The retained inequality $\sum_oC_o\ell_o\ge c$ therefore gives
+$\sum_oC_o\log p_o^*\ge c$. The LP objective bounds are monotone and
+bound the exact-likelihood optimum; the feasible accumulation point
+attains their limit, so that limit is the optimum. The same proof applies
+after changing the sign for a maximum. A fixed anchor floor satisfies
+this argument only when it is below the stated $\delta$ and never binds
+on the relevant subsequence.
+\end{proof}
+
+\begin{proposition}[Likelihood accuracy and contraction]\label{mn8-prop:contraction}
+On a fixed positive alphabet, let $\widehat p=C/n$ and let an independent
+training predictor satisfy $\widetilde p-p_0=O_p(n^{-1/2})$, with comparable
+training/evaluation sizes. Any probability vector obeying
+\begin{equation}
+ \sum_o C_o\log p_o\ge
+ \sum_o C_o\log\widetilde p_o+\log\alpha_P-\varepsilon_n
+ \label{mn8-eq:approx-like}
+\end{equation}
+with $\varepsilon_n\ge0$ satisfies
+$\norm{p-p_0}_1=O_p(n^{-1/2}+\sqrt{\varepsilon_n/n})$.
+If every active coordinate $p_o$ and its nearest tangent anchor lie in
+$[\delta,1]$ at distance at most $h_n$, the total tangent overestimate is
+at most $nh_n^2/(2\delta^2)$. Thus $h_n=O(n^{-1/2})$ suffices to retain
+root-$n$ contraction of this likelihood component. This statement does
+not ensure contraction of a partially identified target set.
+\end{proposition}
+\begin{proof}
+Subtract from the saturated log likelihood to obtain
+\[
+ n\operatorname{KL}(\widehat p\Vert p)
+ \le n\operatorname{KL}(\widehat p\Vert\widetilde p)
+       +\log(1/\alpha_P)+\varepsilon_n.
+\]
+Fixed-dimensional positivity and both root-$n$ rates make the first term
+$O_p(1)$. Pinsker's inequality and the triangle inequality give the claim.
+Taylor's theorem for $\log$ bounds a tangent's excess by
+$(p_o-a_o)^2/(2\delta^2)$. Sum with weights $C_o$ to obtain the mesh bound.
+The implementation's likelihood deficits are floating-point diagnostics;
+its coverage protection comes from certified outer endpoints, not from
+treating these diagnostics as exact feasible witnesses.
+\end{proof}
+
+\subsection{Relation to established methods}
+Functional shadow recovery is an established identification strategy
+\citep{limiao2023}. Selection of nuisance learners for causal functionals
+also predates this construction \citep{cui2023selective}; our BIC comparison
+does not establish that paper's oracle property. Split likelihood and
+cutting-plane optimization are classical components
+\citep{wasserman2020,kelley1960}. The additions here concern their explicit
+coupling to the TRIV target, the observable three-block training influence,
+the targeted approximation certificate, and coverage-preserving numerical
+projection with separate sampling and optimization uncertainty.
+\citet{zuo2026ivmnar} study identifiability of CACE under MNAR treatment
+and outcome mechanisms. That target and classification problem differ
+from our additive bridge target with observed treatment and auxiliary
+shadow recovery. Their work precludes a broad claim that IV identification
+under MNAR is unaddressed. These distinctions support a precise comparison;
+they do not certify priority for every combined construction.

@@ -1,0 +1,82 @@
+cell_id,method,reason,count
+R01,pooled_A,pooled recovery strength gate,498
+R01,pooled_selected,pooled recovery strength gate,6
+R01,saturated,affine recovery strength gate,499
+R01,saturated,recovery critic Gram gate,1
+R02,saturated,affine recovery strength gate,425
+R02,saturated,recovery critic Gram gate,1
+R03,pooled_A,pooled recovery strength gate,500
+R03,pooled_selected,pooled recovery strength gate,10
+R03,saturated,affine recovery strength gate,499
+R03,saturated,recovery critic Gram gate,1
+R04,saturated,affine recovery strength gate,423
+R04,saturated,recovery critic Gram gate,1
+R05,pooled_A,pooled recovery strength gate,500
+R05,pooled_selected,pooled recovery strength gate,10
+R05,saturated,affine recovery strength gate,494
+R05,saturated,recovery critic Gram gate,6
+R06,saturated,affine recovery strength gate,437
+R06,saturated,recovery critic Gram gate,10
+R07,pooled_A,pooled recovery strength gate,168
+R07,saturated,affine recovery strength gate,500
+R09,pooled_A,pooled recovery strength gate,180
+R09,saturated,affine recovery strength gate,500
+R11,pooled_A,pooled recovery strength gate,174
+R11,saturated,affine recovery strength gate,500
+R12,saturated,affine recovery strength gate,6
+R13,saturated,affine recovery strength gate,444
+R13,saturated,recovery critic Gram gate,5
+R14,saturated,affine recovery strength gate,435
+R14,saturated,recovery critic Gram gate,7
+R15,pooled_A_compressed,pooled recovery strength gate,500
+R15,pooled_selected_compressed,pooled recovery strength gate,6
+R15,saturated,affine recovery strength gate,431
+R15,saturated,recovery critic Gram gate,6
+R15,saturated_compressed,affine recovery strength gate,494
+R15,saturated_compressed,recovery critic Gram gate,6
+R16,pooled_A_compressed,pooled recovery strength gate,499
+R16,pooled_A_compressed,pooled slope zero,1
+R16,pooled_selected_compressed,pooled recovery strength gate,500
+R16,saturated,affine recovery strength gate,426
+R16,saturated,recovery critic Gram gate,6
+R16,saturated_compressed,affine recovery strength gate,494
+R16,saturated_compressed,recovery critic Gram gate,6
+R17,pooled_A,pooled recovery strength gate,498
+R17,pooled_A,pooled slope zero,2
+R17,pooled_selected,pooled recovery strength gate,494
+R17,saturated,affine recovery strength gate,492
+R17,saturated,recovery critic Gram gate,8
+R18,saturated,affine recovery strength gate,384
+R18,saturated,recovery critic Gram gate,1
+R19,pooled_A,pooled recovery strength gate,1
+R19,saturated,affine recovery strength gate,479
+R19,saturated,recovery critic Gram gate,20
+R20,saturated,affine recovery strength gate,483
+R20,saturated,recovery critic Gram gate,17
+R21,saturated,Singular matrix,2
+R21,saturated,affine recovery strength gate,68
+R21,saturated,recovery critic Gram gate,430
+R22,pooled_A,pooled recovery strength gate,499
+R22,pooled_A,pooled slope zero,1
+R22,pooled_selected,pooled recovery strength gate,499
+R22,pooled_selected,pooled slope zero,1
+R22,saturated,affine recovery strength gate,496
+R22,saturated,recovery critic Gram gate,4
+R22,selected_finite,selected fit unavailable,1
+R23,pooled_A,pooled recovery strength gate,69
+R23,saturated,Singular matrix,29
+R23,saturated,affine recovery strength gate,459
+R23,saturated,recovery critic Gram gate,12
+R24,saturated,affine recovery strength gate,9
+R24,saturated,recovery critic Gram gate,5
+R25,pooled_selected,pooled recovery strength gate,491
+R25,saturated,affine recovery strength gate,491
+R26,saturated,affine recovery strength gate,499
+R27,saturated,affine recovery strength gate,487
+R27,saturated,recovery critic Gram gate,13
+R28,pooled_A,pooled recovery strength gate,497
+R28,pooled_A,pooled slope zero,3
+R28,pooled_selected,pooled recovery strength gate,123
+R28,saturated,Singular matrix,99
+R28,saturated,affine recovery strength gate,2
+R28,saturated,recovery critic Gram gate,399

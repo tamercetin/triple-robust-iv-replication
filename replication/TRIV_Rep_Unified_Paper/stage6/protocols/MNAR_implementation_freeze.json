@@ -1,0 +1,24 @@
+{
+  "frozen_at_utc": "2026-10-06T17:47:14.953407+00:00",
+  "status": "frozen_before_confirmatory_execution",
+  "rich_replications": 24000,
+  "rich_method_evaluations": 122000,
+  "projection_replications": 7500,
+  "projection_method_evaluations": 22500,
+  "checks": 217,
+  "diagnostics": "Separate seed only; repaired probability laws in amendments 1 and 2; no coverage tuning.",
+  "files": {
+    "stage6/protocols/MNAR_amendment_1.json": "f47b2bbbf664561be66041ce243ac3c3805f51ba633d0a21403fd5c58045c5dc",
+    "stage6/protocols/MNAR_amendment_2.json": "68b787a5779883376b03707c8a96b546e5b673d00e16e96ecac588af61e6642a",
+    "stage6/protocols/MNAR_cells.csv": "b224fb5d7c452518e83e11356a316aef94367ffe6f0d352c3ee0a6debf753b13",
+    "stage6/protocols/MNAR_protocol.json": "9d32d1ebd7869b8a6dee476cc72b58b20010370641d55da31a2e483b0877576e",
+    "stage6/protocols/MNAR_projection_cells.csv": "b204d5c2dfdc4192a68f21dae6401f1b78d44b976dfb91fe38bb5c6515e0b804",
+    "stage6/protocols/MNAR_protocol_hashes.json": "f192df0c8a1e58a4e0a587f1b75d04cfc7a10445ece30785f562b60b20c83229",
+    "stage6/code/mnar_study.py": "ed308da36b4706529a4c3a67604ea950f6c84dee58534f935606c8282e592279",
+    "stage6/code/projection_study.py": "3a4da5cb716c558bb5bd76b570e074fcaf29cba2eea23c42606bfaa78a484b98",
+    "stage6/code/verify_mnar.py": "32f43b9ce39909b6f746d2813739dfcc1dc7ce684768dabb3ae8381d27857cd5",
+    "stage6/code/verify_projection.py": "b960536d7d73c9512983ea984532a86b78ac9e9b4d560a343916be4e68627857",
+    "mnar/development_sources/stage2/code/mnar_learners.py": "d7e0ab9c8c20b864a2db3734973a9c7b62202a05d3b9da752e3d0fffe00a02fd",
+    "mnar/development_sources/stage4/code/stage4_inference.py": "a8c820b365c931f96c10468c3c65e4bb8a79e5104f59460667a3afb73575ba28"
+  }
+}

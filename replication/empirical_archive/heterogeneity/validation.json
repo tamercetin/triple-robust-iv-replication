@@ -1,0 +1,25 @@
+{
+  "rational_enumeration": {
+    "linear": {
+      "slope": "91/500",
+      "signed_modifier_contrast": "60/637",
+      "roots": [
+        "2/5",
+        "1304/3185",
+        "1334/3185"
+      ]
+    },
+    "interaction": {
+      "slope": "9559/200000",
+      "signed_modifier_contrast": "15288/9559",
+      "roots": [
+        "2/5",
+        "26762/47795",
+        "34406/47795"
+      ]
+    }
+  },
+  "max_training_derivative_absolute_error": 1.0101239289461716e-11,
+  "saved_summaries_verified": 6,
+  "unique_replication_rows": 12000
+}

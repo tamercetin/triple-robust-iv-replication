@@ -1,0 +1,6 @@
+{
+  "masked_estimates_sha256": "95b0f896ad92b5c52cc38d1cf4a505ebe43616eae35dc2eb49d25e1eadc62af6",
+  "intervals_sha256": "a6371352ebcfdd4cc704d901e10c90554285b35d83754bb9c3fb287dd7897881",
+  "fit_freeze_sha256": "80281e826b710f437e2c73bdf1e98130d10f7d7dba4cc1503ba9e6743903e8e3",
+  "scope": "All feasible estimates and uncertainty sets frozen before unveiling the complete evaluation outcomes."
+}

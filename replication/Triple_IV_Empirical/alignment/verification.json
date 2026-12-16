@@ -1,0 +1,10 @@
+{
+  "joint": "original fit_and_invert point, covariance and interval endpoints matched",
+  "sequential": "original fit_and_invert point, covariance and interval endpoints matched",
+  "seed_replayed": 73,
+  "record_count": 4000,
+  "replications": 1000,
+  "recovery_matrices_identical": true,
+  "direct_and_adapter_evaluation_verified_every_success": true,
+  "master_seed": 261126376
+}
