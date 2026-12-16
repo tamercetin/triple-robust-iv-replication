@@ -1,14 +1,21 @@
-# Installing this snapshot in a private GitHub repository
+# Uploading this snapshot to the existing private repository
 
-After extracting the archive, open a terminal in the directory containing README.md. With the GitHub CLI installed and signed into the intended personal GitHub account, run:
+The target is `tamercetin/triple-robust-iv-replication`. Do not change its visibility or force-push. If the repository already has commits, stop and inspect them before uploading this snapshot.
+
+For a freshly extracted local copy, run these commands from the folder containing README.md. They assume an authenticated GitHub CLI and an empty remote:
 
 ```sh
-gh auth status
+set -e
+test "$(gh api user --jq .login)" = tamercetin
+test "$(gh repo view tamercetin/triple-robust-iv-replication --json visibility --jq .visibility)" = PRIVATE
+gh auth setup-git
+url=https://github.com/tamercetin/triple-robust-iv-replication.git
+refs="$(git ls-remote --heads --tags "$url")"
+test -z "$refs"
 git init -b main
 git add .
 git commit -m "Add Triple-Robust IV replication package"
-gh repo create triple-robust-iv-replication --private --source=. --remote=origin --push
-gh repo view --json nameWithOwner,visibility,url
+git remote add origin "$url"
+git push -u origin main
+test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
 ```
-
-If the repository already exists, do not run the create command or force-push. Inspect the existing repository and choose the intended branch. The snapshot should remain private until the exact manuscript version and any third-party materials have been cleared for public release. No license or collaborator access is set by this package.
