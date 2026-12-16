@@ -6,6 +6,8 @@ When outcomes are observed for only a subset of the sample, a stronger first sta
 
 [Manuscript](paper/PDFs/main.pdf) · [Online appendix](paper/PDFs/online_appendix_revised.pdf) · [Technical note](paper/PDFs/technical_note.pdf) · [Replication index](replication/REPLICATION_INDEX.md)
 
+The [data, code availability, and AI-use declaration](paper/Triple_IV_Declarations.tex) accompanies the manuscript.
+
 ## Installation
 
 Clone or extract the repository, then run from its root. Use Python 3.12 and Bash. For fresh simulations, install the pinned dependencies in a virtual environment:

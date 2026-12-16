@@ -7,3 +7,6 @@
 - The snapshot is not certified to match the exact version uploaded to the journal; the fingerprints in SOURCE_ARCHIVES.sha256 identify the upstream replication and manuscript archives.
 
 - The corrected LaTeX source rebuilt the manuscript, appendix, and technical note in a clean working directory. The bundled link checker passed. These freshly built PDFs and reference maps are included.
+
+- Private file locators in four documentation and audit-metadata files were replaced with neutral labels or a bundled relative link. Source archive fingerprints remain unchanged; delivered-member hashes record the edited files. The manuscript disclosures, model code, results and frozen scripts and original execution logs were retained.
+- The empirical addendum delivery manifest no longer lists three older editorial preview files omitted from the repository. The original source manifest and archive fingerprints remain available.

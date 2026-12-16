@@ -10,7 +10,7 @@ Q5 UI bağımsız bir kaynaktan gelmiyor. İş/eyalet değişimleri anket takibi
 
 # Önceki analiz
 
-5.892 yetişkin kadında tam UI / yanıtlayanlar / AIPW teklif karşılaştırması $265,35 / $355,18 / $209,35. 12 ek kat ayrımında kadın AIPW $139–314. Tüm 15.270 kişide aynı üç değer $122,42 / $123,10 / $116,50. Bunlar tam örneklemden önceki sonuçlardır. [Önceki doğrulama, orijinal kod ve CSV](https://chatgpt.com/library?file_id=libfile_b955e9b2a38881918227ca8eb40450c9&account_id=personal)
+5.892 yetişkin kadında tam UI / yanıtlayanlar / AIPW teklif karşılaştırması $265,35 / $355,18 / $209,35. 12 ek kat ayrımında kadın AIPW $139–314. Tüm 15.270 kişide aynı üç değer $122,42 / $123,10 / $116,50. Bunlar tam örneklemden önceki sonuçlardır. [Önceki doğrulama, orijinal kod ve CSV](source/JTPA_Dogrulama.zip)
 
 # Araç seçimi ve ortak hedef
 
