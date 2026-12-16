@@ -16,9 +16,9 @@
 \numberwithin{table}{section}
 \numberwithin{figure}{section}
 \maketitle
-\noindent The analysis distinguishes the treatment moment $\E[aD]$ from the outcome moment $\E[aY]$. I characterize recovery of the outcome moment, derive learning bounds under MAR and shadow-variable exclusion, and account for sampling variation in the fitted moments. A conditional-IV extension allows the conditioning variable to be estimated. In the finite-support experiment, the precision of inference depends on both the instrument and the shadow measurement. The simulation results include both failed and successful fits. Throughout the shadow analysis, $\|\cdot\|_1$ is the $L^2$ norm under the respondent law and $\rho=\Prb(S=1)$. Under MAR, $\rho_n$ denotes the scale of the response probabilities.
+\noindent The analysis distinguishes the treatment moment $\E[aD]$ from the outcome moment $\E[aY]$. I give conditions for identification and stable recovery of the outcome moment, derive learning bounds under MAR and shadow-variable exclusion, and account for sampling variation in the fitted moments. A conditional-IV extension allows the conditioning variable to be estimated. In the finite-support experiment, the precision of inference depends on both the instrument and the shadow measurement. The simulation results include both failed and successful fits. Throughout the shadow analysis, $\|\cdot\|_1$ is the $L^2$ norm under the respondent law and $\rho=\Prb(S=1)$. Under MAR, $\rho_n$ denotes the scale of the response probabilities.
 
-\section{Additional Identification Results and Operator Comparisons}\label{app:A}
+\section{Identification and recovery of IV outcome moments}\label{app:A}
 Theorem~\ref{m-thm:mnar_id} asks which full-data IV moments are determined by the observed records. Let $P_1=P(\,\cdot\mid S=1)$, $H_1=L^2(P_{Y,V\mid S=1})$ and $H_\nu=L^2(P_{B,V})$. Example~\ref{mn1-ex:nonunique} holds the observed law fixed and varies the selection probabilities. Its outcome moment remains identified while the auxiliary measurement is retained. The subsequent range comparison shows precisely what compression can cost.
 \begin{lemma}[Relative-overlap operator bound]\label{mn1-lem:adjoint}
 Under Assumption~\ref{m-ass:shadow}, the additional bound $\pi_0\le C\rho$ implies $\|T\|_{H_1\to H_\nu}\le\sqrt C$.
@@ -49,7 +49,7 @@ Let $A$ be uniform on $\{-1,1\}$, $D=A$, and $C$ constant. Conditional on $A$, t
 Indeed $w_{A,j}+s_Av_j\ge3/2$, and multiplying each full cell mass by its recording probability yields $q_j$. Multiplication also by $p_j$ or $1-p_j$ fixes both respondent-shadow masses. The full probability $P(B=1\mid A)=\sum_jq_jp_jw_{A,j}+s_A\sum_jq_jp_jv_j$ is constant in $s_A$. Subtracting the respondent cells fixes the nonrespondent-shadow cells as well. Under each law, $\rho=.4$, $\omega=.4(w_A+s_Av)\ge\rho$, and the exclusion gives $\E[B\mid Y,A,S=1]=.5+.3Y$. Hence $g_a=A(B-.5)/.3$ satisfies $T^*g_a=AY$. Since $D=A$, $\E[A\mid C]=0$ and $\E[AD]=1$, every compatible law admitting a bridge has coefficient $\E[AY]=\E[g_a]=.2$. The displayed laws attain this value with $h_0=0$.  Now replace $B$ by a constant. In each arm the respondents contribute $\sum_jY_jq_j=0$ to the arm mean, and the missing mass is $.6$. Thus $\mu_a=\E[Y\mid A=a]\in[-.6,.6]$. Since $C$ is constant, the bridge gives $t=(\mu_{+1}-\mu_{-1})/2\in[-.6,.6]$. For any $t$ in this interval, take the full conditional masses in arm $a$ to be \[  m_a(t)=(.4-ta/2,\ .2,\ .4+ta/2). \] They sum to one and satisfy $m_{a,j}(t)\ge q_j>0$. The response probabilities $q_j/m_{a,j}(t)$ therefore reproduce every respondent cell and the nonresponse mass. Then $\mu_a=ta$, $h_0=0$, and $Y(d)=td+(Y-tD)$ satisfies consistency and the constant-effect restriction. This attains every $t\in[-.6,.6]$, including the endpoints.
 \end{example}
 
-\begin{proposition}[Measurement transformations]\label{mn1-prop:encoder}
+\begin{proposition}[Shadow-variable transformations and outcome moment recovery]\label{mn1-prop:encoder}
 If $S\ind H\mid(Y,V)$, every fixed measurable $B=r(H,V)$ satisfies $S\ind B\mid(Y,V)$. This also holds conditional on independent training of $r$. Compression cannot enlarge the attainable adjoint range or improve the minimum representer norm, using the corresponding full-law norms. If $B=r(V)$, then $\overline{\ran T_B^*}$ is exactly the closed $V$-measurable subspace of $H_1$; for $aY\in H_1$,
 \begin{equation}
  aY\in\overline{\ran T_B^*}
@@ -150,7 +150,7 @@ Components outside the test spans require the separate approximation bounds. Thi
 
 For fixed $a$, the functional $L_a(\omega)=\langle\omega,aY\rangle_1$ on $T\omega=1$ corresponds to \citet[arXiv v2, Theorem 1 and Assumption 2]{limiao2023}: on the unrestricted affine calibration class, invariance requires $aY\in\overline{\ran T^*}$, whereas an exact representer requires $aY\in\ran T^*$. Writing $p_{BV}=\Prb(S=1\mid B,V)$, their respondent operator $Qw=\E_1[w\mid B,V]$ satisfies $T=\rho^{-1}p_{BV}Q$, and their odds parameter becomes $\omega=\rho(1+\mathrm{odds})$. Two-sided relative overlap makes the codomain norms equivalent; otherwise the weighted spaces must be retained. Indeed $dP_{B,V\mid S=1}/d\nu=p_{BV}/\rho$, so $\|f\|_{P_{B,V\mid S=1}}^2=\E[(p_{BV}/\rho)f(B,V)^2]$. Moreover the affine feasible differences on $T\omega=1$ equal $\ker T$, since $T(\omega_0+h)=1$ for every $h\in\ker T$; their annihilator is $(\ker T)^\perp=\overline{\ran T^*}$. On the constrained compatibility class $\Gamma$, the exact invariance condition is instead $aY\in\overline{\operatorname{span}(\Gamma-\Gamma)}^\perp$, as proved in main-text Appendix~\ref{m-proof:thm:mnar_id}. The affine representer is inherited from that literature; dictionary-wide bounded selection of representers and propagation of estimated moments and numerical error are additional requirements of the fitted estimator.
 
-\section{Concentration and MAR Nuisance Estimation}\label{app:C}\label{sec:attainable} Theorems~\ref{m-thm:sieve} and~\ref{m-thm:joint_attainable} require two different sample sizes. Estimating the centering restriction uses treatment and proxy records whether or not $Y$ is observed. Estimating the outcome regression requires respondents. The next lemma gives both concentration bounds; the histogram calculation then puts the respondent count into the MAR bias bound. Condition throughout on any independent dictionary training.
+\section{Concentration bounds and nuisance estimation under MAR}\label{app:C}\label{sec:attainable} Theorems~\ref{m-thm:sieve} and~\ref{m-thm:joint_attainable} require two different sample sizes. Estimating the centering restriction uses treatment and proxy records whether or not $Y$ is observed. Estimating the outcome regression requires respondents. The next lemma gives both concentration bounds; the histogram calculation then puts the respondent count into the MAR bias bound. Condition throughout on any independent dictionary training.
 \begin{lemma}[Feature moments, observed-outcome counts, and whitening]
 \label{lem:gram}\label{mn2-lem:conc}
 Let a fixed finite collection of feature vectors have total dimension at
@@ -350,7 +350,7 @@ of \eqref{m-eq:primitive_joint} is at most
 If \(\widehat p=p_0\), \(E_{p,n}=0\) identically.
 \end{proof}
 
-\subsection{Population-Gram reference}\label{sec:matrix_reference}
+\subsection{Instrument estimation with known marginal Gram matrices}\label{sec:matrix_reference}
 When the marginal Grams are supplied, only the treatment and cross moments are estimated. This reference case isolates the additional perturbation terms in Proposition~\ref{m-prop:energy}. For $\E[bb^\top]=I$, $\E[cc^\top]=I$, put
 $G=\E[bc^\top]$, $t=\E[bD]$, and
 \begin{equation}
@@ -358,7 +358,7 @@ $G=\E[bc^\top]$, $t=\E[bD]$, and
  \label{eq:matrix}
 \end{equation}
 Both dictionaries are whitened by their population second moments.
-\begin{proposition}[Population-Gram perturbation]\label{prop:matrix}
+\begin{proposition}[Perturbation bound with known marginal Gram matrices]\label{prop:matrix}
 For the plug-in version of \eqref{eq:matrix}, if
 $\|\widehat G-G\|\le d_G$ and $\|\widehat t-t\|\le d_t$, then
 $\|\widehat\theta_\lambda-\theta_\lambda\|
@@ -382,7 +382,7 @@ Let \(E=\widehat G-G,\ e=\widehat t-t,\ Q=I+GG^\top/\lambda\) and
 \end{align*}
 \end{proof}
 
-\section{Supporting Results for Joint MNAR Estimation}\label{app:D}
+\section{Error bounds for joint estimation under MNAR}\label{app:D}
 \label{sec:mnar_learning_proofs}
 Under outcome-dependent selection, the IV numerator $\E[aY]$ changes with the choice of $a$. A representer for one prespecified instrument need not recover the moments for other instruments in its training dictionary. The linear lifting condition below covers the entire dictionary and converts calibration error into an error bound for the vector of outcome moments. Combined with the conditional-centering and bridge bounds, this yields the feasible bias bound in Theorem~\ref{m-thm:mnar_learning}. Use the operators and independent
 blocks of Section~\ref{m-sec:mnar_learning}. Throughout
@@ -395,7 +395,7 @@ $M_j=\sum_{i\in I_j}S_i$ for observed outcomes in block $j$; $P_j,P_{1j}$
 are their respective means. A zero selected count is a failed fit.
 Within each block the sampling units are independent with a common law.
 
-\subsection{Recovery and Projected Restrictions}\label{mn2-sec:recoverable}
+\subsection{Exact recovery and projected moment restrictions}\label{mn2-sec:recoverable}
 \begin{assumption}[Bounded exact representation on the instrument sieve]
 \label{mn2-ass:rd}
 For $a_\alpha(A)=\phi(A)^\top\alpha$, there is a linear choice
@@ -444,7 +444,7 @@ full \((B,V)\) law. Linearity follows from
 \end{proof}
 The constant $s_*^{-1}$ records how a weak auxiliary measurement affects recovery. Discarding $H$ can shrink the adjoint range, as Proposition~\ref{mn1-prop:encoder} shows. The construction keeps the conditioning variables $A,C,V$ fixed and accommodates nonunique selection laws.
 
-\subsubsection{Matrices and omitted test-function components}\label{mn2-sec:matrices}
+\subsubsection{Sieve projections and approximation error in conditional moments}\label{mn2-sec:matrices}
 Use the dictionaries and population-whitened matrices of main
 \eqref{m-eq:mnar_matrices}. For $a_\alpha=\phi^\top\alpha$,
 $g_\beta=\eta^\top\beta$, and $\omega_w=\xi^\top w$, they satisfy
@@ -471,7 +471,7 @@ These formulas follow from the normal equations $G_xc=P[xh]$ for $\Pi_xh=x^\top 
 \end{align}
 Lemma~\ref{mn2-lem:conc} bounds sampling error in the empirical matrices and their accepted inverse square roots. Equations~\eqref{mn2-eq:criticK}--\eqref{mn2-eq:critics} measure the separate error from the finite test spaces.
 
-\subsection{Calibration and General Source Bounds}\label{mn2-sec:weights}
+\subsection{Calibration and joint estimation under source conditions}\label{mn2-sec:weights}
 Let $\mathcal W$ be closed and convex, $\|w\|\le R_W$, and
 $0\le\omega_w\le W$ over the whole domain. Use main
 \eqref{m-eq:mnar_weightfit}, with coefficient penalty $\lambda_W\|w\|^2$
@@ -545,7 +545,7 @@ Consequently
 \end{align*}
 \end{proof}
 
-\subsubsection{Joint target}\label{mn2-sec:joint}
+\subsubsection{Population target and error bounds for joint estimation}\label{mn2-sec:joint}
 Use $F,\ell,\widehat\theta_\lambda$ from main
 \eqref{m-eq:mnar_jointfit}, with $\theta_0=P_{\ker F}\ell$ and
 $\theta_\lambda=\lambda(F^\top F+\lambda I)^{-1}\ell$.
@@ -704,11 +704,11 @@ the corresponding residual vanishes by linearity. Thus
 \end{align*}
 \end{proof}
 
-\subsection{Bridge-Contrast Error and Primitive Attainability}\label{mn2-sec:heads}
+\subsection{Bridge estimation and verification of rate conditions}\label{mn2-sec:heads}
 Use $Q,y,d,\widehat v_Y,\widehat v_D$ from main
 \eqref{m-eq:mnar_heads}; in particular $y=\E[\phi Y]$ and the same
 regularized matrix fits both regressions.
-\begin{lemma}[Transfer of calibrated outcome moments]\label{mn2-lem:ymoment}
+\begin{lemma}[Calibration error bound for instrument-weighted outcome moments]\label{mn2-lem:ymoment}
 Under Assumption~\ref{mn2-ass:rd}, conditional on weight training,
 \begin{equation}
  \|\E_1[\widehat\omega\phi Y]-y\|
@@ -811,7 +811,7 @@ solver errors \(e_Y,e_D\), their additional function error satisfies
 \sqrt{G_\zeta}(\epsilon_Y+|\tau_0|\epsilon_D)\).
 \end{proof}
 
-\subsubsection{A growing bounded construction}\label{mn2-sec:rate}
+\subsubsection{Verification of rate conditions with growing dictionaries}\label{mn2-sec:rate}
 Main Theorem~\ref{m-thm:mnar_learning} obtains $O_p(\delta_n^{3/2})$ moment bias from the product of coefficient and conditional-moment errors. The following construction verifies the sufficient learning conditions in a sequence of growing dictionaries and exhibits a nonunique calibration law throughout.
 Let $U,e_Z,e_Q,e_C,\nu$ be independent symmetric signs and
 $e_Y\sim\operatorname{Unif}\{-1,0,1\}$ independent. Set
@@ -901,7 +901,7 @@ If $s_*$ deteriorates,
 the factor $L_{\rm rec}\le C_H/s_*$ and all other changing constants
 must remain explicit.
 
-\subsubsection{Estimated feature maps}\label{mn2-sec:encoder}
+\subsubsection{Estimated basis functions}\label{mn2-sec:encoder}
 Realized dictionaries must satisfy the preceding assumptions conditional
 on their independent training. Their approximation errors may enter
 the theorem's $b_{\mathrm{app},n}$; a comparison with fixed reference features
@@ -959,8 +959,8 @@ Substitute these bounds in
 \end{proof}
 These vector norms include the dimension of the dictionary. A coordinatewise prediction bound must therefore be translated into the indicated norms. Orthogonal feature rotations preserve the Euclidean penalty; other invertible transformations require the corresponding regularization metric. Up to this point the conditioning variables have been fixed. I next consider what changes when an estimated regressor enters the conditioning set itself.
 
-\section{Generated Regressors and Estimated Nuisance Functions}\label{app:F}
-\subsection{Conditional IV with an estimated instrument mean}\label{sec:anchor_main}\label{sec:anchor_full}\label{sec:compression_detail}
+\section{Generated regressors in conditional IV estimation}\label{app:F}
+\subsection{The estimated conditional mean of the instrument as a control}\label{sec:anchor_main}\label{sec:anchor_full}\label{sec:compression_detail}
 In the conditional-IV design of Section~\ref{m-sec:representation_interface}, an instrument mean estimated from outcome-free records enters the controls. Refitting a restricted outcome regression can then introduce first-order bias even when the controls retain all baseline information (Proposition~\ref{rf-prop:counter}). Building on \citet{locallyrobust2022,generated2026}, I derive the correction in main-text equation~\eqref{m-eq:main_profile_correction} and establish uniform asymptotic coverage for the fully fitted procedure under the conditions of Theorem~\ref{gr-thm:attain}.
 
 For each triangular-array row, observe independent copies of $O=(X,Z,D,S,SY)$, with $W=(X,Z,D)$, and maintain
@@ -1024,7 +1024,7 @@ $B_R(m)=\|Q_Rm\|_2^2$. Thus $B_R(g)=0$ for every $g$ exactly when $m=P_Rm$ a.s.
 
 For scalar $Z$ these are linear-IV moment statements; they do not imply every conditional moment given $(Z,R)$. For binary $Z$, preserving its conditional mean also gives instrumental-propensity balancing. Unrelated prediction accuracy supplies neither the required error bound nor relevance.
 
-\paragraph{Observed-data bias and reference regimes.}
+\paragraph{Moment bias and sufficient conditions for zero bias.}
 For working outcome, observation, instrument, treatment, and centering functions $\mu,p,\pi,d,\ell$, respectively, define
 \begin{equation}\begin{aligned}
  A_p&=\mu(W)+\frac S{p(W)}\{Y-\mu(W)\},\qquad \psi_t=\phi_0-t\phi_1,\\
@@ -1082,7 +1082,7 @@ At the reference $R_0$, sufficient nuisance restrictions are
 \]
 Each list is sufficient under \eqref{gr-eq:model}--\eqref{gr-eq:mar}; restrictions on its unlisted working functions are unnecessary for zero population bias.
 
-\paragraph{Refitting can introduce bias without information loss.}
+\paragraph{First-order bias from outcome refitting with an information-preserving control.}
 \begin{proposition}[A representation perturbation can violate nuisance-model robustness conditions]\label{rf-prop:counter}
 Let $X_1,X_2,Z,U,\varepsilon$ be independent symmetric signs. Fix $\tau$, $0<c<1$, $\nu\ne0$, and bounded $\kappa$. Define
 \begin{align}
@@ -1153,7 +1153,7 @@ $a+b(X_1+sX_2)=X_1$ a.s. would require, by taking inner products with $(1,X_1,X_
 
 For $\kappa\ne0$, the population ratio is $\tau-cs/(\kappa H_s)$; weak relevance amplifies its error. Moment bias is already first order at $\kappa=0$. The correction below differentiates through the fitted nuisance equations rather than attributing this effect to compression.
 
-\subsection{Regularized Nuisance Estimation and Corrected Moments}\label{sec:anchor_growing}\label{fx-sec:system}
+\subsection{Regularized nuisance estimation and corrected moments}\label{sec:anchor_growing}\label{fx-sec:system}
 Use five independent samples: $M$ records for $\mu_Z$, $B$ for nuisance coefficients, $C$ for Jacobians and score gradients, $D_\lambda$ for derivative regression, and $n$ for evaluation. Only $(X,Z)$ is needed on the first block. Set $N=n\rho_n$; auxiliary samples are additional. This growing nuisance system and the main operator learner's instrument sieve are separate constructions whose rates cannot be combined without a joint proof.
 
 At complexity $K$, the nuisance dimension $k_K$ may increase. Distinguish the unpenalized population root $\theta_K(\mu_Z)$ from its regularized estimate. At $\mu_{Z,0}$ write the fitted reference functions as $(v_K,\mu_K,\pi_K,d_K,\ell_K)$, with $p_K=\rho_nv_K$. Define $m_0=\E[Y\mid R_0]$, $d_0=\E[D\mid R_0]$, and
@@ -1204,7 +1204,7 @@ Adding yields \eqref{gr-eq:beta}.
 
 Exact $Q,L,P$ restrictions make both reference biases zero. Under approximation a correct component's error can enter linearly because its partner remains misspecified; generic $N^{-1/4}$ rates need not suffice. Regularization correction does not recover directions outside the sieve.
 
-\subsubsection{Regularized Sieve Estimation and Influence-Function Adjustment}
+\subsubsection{Regularized sieve estimation and influence-function adjustment}
 Take bounded feature vectors, differentiable in the evaluated instrument conditional-mean coordinate,
 \[
  v_\beta=s^\top\beta,\quad \mu_\gamma=f^\top\gamma,\quad
@@ -1288,7 +1288,7 @@ dual-equation residual. A useful observable-to-population bound is
  &+\norm{\widehat A^\top\widehat w_j-\widehat G_j^\top}.\label{gr-eq:dualbudget}
 \end{align}
 
-\begin{remark}[Why correcting only the variance is insufficient]
+\begin{remark}[First-step correction to the estimating moment]
 At an exact unpenalized empirical root, \(\mathbb P_Bg_K=0\), so subtracting
 \(\widehat w_j^\top g_K\) does not change the training-sample moment mean.
 With ridge, \(\mathbb P_Bg_K\simeq\upsilon_n\widehat\theta\); the correction is
@@ -1297,7 +1297,7 @@ are not zero even for an unpenalized training fit. Accordingly the estimator bel
 includes the correction in every evaluated observation, not just its standard error.
 \end{remark}
 
-\subsubsection{Generated-Regressor Adjustment with Dimension-Dependent Bounds}
+\subsubsection{Generated-regressor adjustment with dimension-dependent bounds}
 Let \(e_{\mu_Z}=\norm{\mu_Z-\mu_{Z,0}}_2\). For the profiled moment at sieve size \(K\), define
 \begin{equation}
  \lambda_{j,K,\mu_Z}(X)=\E[\partial_{\mu_Z}\phi_j-w_{j,K}^\top\partial_{\mu_Z} g_K\mid X],
@@ -1374,7 +1374,7 @@ Finally,
 \]
 \end{proof}
 
-\subsubsection{Remainder Bounds and Uniform Inference}
+\subsubsection{Remainder bounds and uniform inference}
 Fit two derivative regressions on a further independent sample of size \(D_\lambda\),
 with observable targets
 \begin{equation}
@@ -1388,7 +1388,7 @@ On the final independent sample evaluate the corrected score $\widehat\zeta_j$ d
 Write
 \(\widehat\zeta_t=\widehat\zeta_0-t\widehat\zeta_1\).
 
-\begin{theorem}[Finite-dimensional identity, valid for every growing sieve]\label{gr-thm:bias}
+\begin{theorem}[Moment bias bounds conditional on training]\label{gr-thm:bias}
 Conditionally on all training, under Assumption~\ref{gr-ass:curv},
 \begin{align}
  |\E\widehat\zeta_0-\tau_0C_X-b_{0,K}|&\leq R_{0,K},\notag\\
@@ -1537,7 +1537,7 @@ $|\widehat\tau-\tau_0|=\{\Omega_n/(nC_X^2)\}^{1/2}|R_n^{-1}Z_n|=o_p(1)$.
 For $\Omega_n\asymp_p\rho_n^{-1}$, $nC_X^2/\Omega_n\asymp_p n\rho_n C_X^2$.
 \end{proof}
 
-\subsubsection{Explicit Learning and Optimization Error Bounds}\label{gr-sec:rates}
+\subsubsection{Bounds on sieve estimation and optimization errors}\label{gr-sec:rates}
 The general theorem permits different learners through their verified errors.
 For a dense-sieve construction, put \(k=k_K\), and let
 \(m_B=B\rho_n\), \(m_C=C\rho_n\), \(m_D=D_\lambda \rho_n\).
@@ -1697,7 +1697,7 @@ No rate for an arbitrary feature map is assumed. Equations~\eqref{gr-eq:beta},
 \eqref{gr-eq:r}, \eqref{gr-eq:d}, and \eqref{gr-eq:elambda}, substituted into
 \eqref{gr-eq:mainrate}, include every source of error in the implemented procedure.
 
-\subsubsection{A Fixed Nonparametric Construction with Three Distinct Regimes}\label{gr-sec:construct}
+\subsubsection{A nonparametric example with three robustness regimes}\label{gr-sec:construct}
 Let \(H,V\sim\operatorname{Unif}[-1,1]\) and \(T_0\sim\operatorname{Unif}[0,1]\)
 be mutually independent. The variable $V$ is a scalar baseline coordinate. Extra baseline coordinates can be appended independently.
 The baseline vector is \(X=(H,V,T_0,\ldots)\), and the representation contains \((H,T_0,\mu_Z(X))\).
@@ -1892,7 +1892,7 @@ Using $Z^2=Z$ and $\E[Z\mid X]=q$ gives
 Hence $\inf_{\kappa}\|k_f\|\ge 71/300$, including $\kappa=0$.
 \end{proof}
 
-\paragraph{Path stability for the fitted instrument mean.}
+\paragraph{Stability under perturbations of the estimated instrument mean.}
 In this construction, let $h=\widehat\mu_Z-\mu_{Z,0}$, $d=\|h\|_\infty$,
 and $q_u=\mu_{Z,0}+uh$, $0\le u\le1$. If $M/k\to\infty$, there are events
 of probability tending uniformly to one on which the unpenalized roots along
@@ -2067,10 +2067,10 @@ $\|\Delta\lambda\|_2\le C\sqrt k(\|\Delta\theta\|+\|\Delta w_j\|)$.
 Together these inequalities give \eqref{gr-eq:histbounds}.
 \end{proof}
 
-\subsubsection{A Simultaneous Choice of Sample Sizes and Tuning Parameters}
+\subsubsection{Sample allocation and choice of tuning parameters}
 With $m=N$ as below, the next allocation chooses $K$ so that analytic-series truncation error is at most of order $m^{-1}$. It chooses $J$ by balancing the derivative approximation term $k^{3/2}J^{-1/3}$ against the sampling term $(kJ/m)^{1/2}$. The condition on $M$ then makes the product of instrument-mean error and derivative-learning error negligible on the inference scale.
 
-\paragraph{Computable acceptance checks.}
+\paragraph{Sample eigenvalue and response-probability checks.}
 For the construction below put $t_m=(1+m)^{-2}$. At each least-squares
 solve, check that the smallest eigenvalue of the unpenalized empirical
 Gram, normalized by the size of its block (with its actual regression
@@ -2293,7 +2293,7 @@ This is a sufficient allocation, not a minimax assertion. Records used without o
 
 The allocation applies to the displayed analytic class and dense series fits. For other feature spaces, \eqref{gr-eq:beta} and \eqref{gr-eq:mainrate} retain their dependence on approximation, dimension, profile curvature, and estimation of the derivative. In particular, extending this construction to an $\ell_1$-sparse $p\gg n$ model would require corresponding restricted-eigenvalue and dual-estimation bounds.
 
-\subsubsection{Analytic Derivatives and Reproducible Implementation}\label{gr-app:derivatives}
+\subsubsection{Jacobians and score derivatives for the sieve estimator}\label{gr-app:derivatives}
 This appendix records the exact derivatives used by the executable estimator.
 They also justify the dimension bounds for the feature specification in \eqref{gr-eq:features}.
 For a fixed observation and parameter, abbreviate
@@ -2345,7 +2345,7 @@ The replication package checks these formulas by complex-step differentiation of
 
 \section{Sampling variation from nuisance estimation and outcome recovery}\label{app:E}
 Main Section~\ref{m-sec:training_interface} asks how precisely the estimating equation can be evaluated when different samples estimate its components. Even at a population fit with zero moment bias, estimating the instrument, the observation law, or the recovery function can contribute to its variance. I derive the contributions for independent samples, then specialize to known observation probabilities and to MNAR recovery. All variances below refer to the sampling design stated for the corresponding estimator.
-\subsection{Nuisance estimation and independent-block covariance}\label{sec:training}\label{sec:regular_supp}
+\subsection{Variance contributions from nuisance estimation}\label{sec:training}\label{sec:regular_supp}
 For two independent samples the relevant derivative is the change in the population moment with the training fit. It can be nonzero at a misspecified working limit satisfying the moment restriction. Consider independent training and evaluation blocks of sizes $m,n$, with $m\asymp n$, iid observations within each triangular-array row, and fixed-dimensional $\theta$. Let $\widehat\theta$ be a consistent interior local root of $P_mg(\theta)=0$, $\E g(\theta_*)=0$, and $\E\psi_{\tau_0}(\theta_*)=0$. Assume $n\rho_n\to\infty$, a uniformly nonsingular $A_g=\E\partial_\theta g(\theta_*)$, and two continuous derivatives of $g,\psi_t$ on a fixed neighborhood. The functions $g,\psi_t$ and their first two $\theta$ derivatives are dominated there, in their respective Euclidean or operator norms, by $\mathcal E(V,Y)(1+S/\rho_n)$, with uniformly bounded $\E\mathcal E^4$. Maintain MAR relative overlap. Define $I_\theta=-A_g^{-1}g(\theta_*)$ and $G_t=\E\partial_\theta\psi_t(\theta_*)$.
 
 \begin{theorem}[Inference at a nuisance limit satisfying the moment restriction]\label{thm:regular}
@@ -2425,7 +2425,7 @@ If \(P_mg(\widehat\theta)=d_m=o_p(r_m)\), then
 \(GA_m^{-1}d_m=o_p(\sqrt{v_n})\). The probability bounds are uniform under the stated uniform conditions.
 \end{proof}
 
-\subsubsection{Three independent blocks}\label{sec:threeblock}
+\subsubsection{Variance contributions from three independent samples}\label{sec:threeblock}
 Let $z=(U,V)^\top$, $\psi_t=U-tV$, and $e_t=(1,-t)^\top$. An $M$-record block estimates instrument and bridge-operator moments without outcomes; an independent $n_{\rm nuis}$-record block estimates outcome nuisances; $n$ records evaluate the score. Assume $n_{\rm nuis}\asymp n$, $n\lesssim M\lesssim C_Mn$, and the preceding regular local-root and envelope conditions for each block. Let $I_M^{UV},I_{\rm nuis}^{UV}$ be the centered, two-dimensional derivative contributions of all fits sharing their respective block.
 \begin{proposition}[Three-block affine inference]\label{prop:threeblock}
 \begin{align}
@@ -2479,8 +2479,8 @@ Here a row-constant centering term can be removed from \(\widehat Z_b\). Indeed 
 Squaring at \(\tau_0\) proves the asserted coverage; replacing a covariance block by a fit with projected error \(o_p(v)\) preserves the ratio.
 \end{proof}
 
-\subsubsection{Implemented derivatives}\label{sec:adjoints}
-For $\beta=T y$, $T=(G^\top B^{-1}G)^{-1}G^\top B^{-1}$, put $v=B^{-1}(y-G\beta)$, $\ell=(G^\top B^{-1}G)^{-1}g_\beta$, and $w=B^{-1}G\ell$. For $\theta=Q^{-1}t_D$, $Q=B+\lambda^{-1}GC_0^{-1}G^\top$, put $w_\theta=Q^{-1}g_\theta$, $\gamma=C_0^{-1}G^\top\theta$, and $\ell_\theta=C_0^{-1}G^\top w_\theta$. Holding $\lambda$ fixed within each sample-size row, differentiation gives
+\subsubsection{Derivatives of the bridge and instrument estimators}\label{sec:adjoints}
+Let $g_\beta$ and $g_\theta$ be fixed vectors in the coefficient spaces of $\beta$ and $\theta$, respectively. For $\beta=T y$, $T=(G^\top B^{-1}G)^{-1}G^\top B^{-1}$, put $v=B^{-1}(y-G\beta)$, $\ell=(G^\top B^{-1}G)^{-1}g_\beta$, and $w=B^{-1}G\ell$. For $\theta=Q^{-1}t_D$, $Q=B+\lambda^{-1}GC_0^{-1}G^\top$, put $w_\theta=Q^{-1}g_\theta$, $\gamma=C_0^{-1}G^\top\theta$, and $\ell_\theta=C_0^{-1}G^\top w_\theta$. Holding $\lambda$ fixed within each sample-size row, differentiation gives
 \begin{align*}
  g_\beta^\top d\beta&=v^\top(dG)\ell+w^\top dy-w^\top(dG)\beta-w^\top(dB)v,\\
  g_\theta^\top d\theta&=w_\theta^\top dt_D-w_\theta^\top(dB)\theta
@@ -2611,7 +2611,7 @@ For \((Z,E)=R(\cos\Theta,\sin\Theta)\), the Jacobian is \(R\) and \(f_{R,\Theta}
 \end{align*}
 The event \(R=0\) has probability zero; \(h/\sqrt{\widehat v}\sim N(0,1/4)\).
 \end{proof}
-\subsection{Sufficient MNAR conditions and training corrections}\label{sec:mnar_inference_proofs}\label{mn3-sec:estimation}
+\subsection{Conditions for inference under MNAR with estimated nuisance functions}\label{sec:mnar_inference_proofs}\label{mn3-sec:estimation}
 In this subsection, $N$ is the total number of evaluation records, denoted by $n$ in Section~\ref{sec:known_logging}. The expected respondent count is $N\rho$, where $\rho=\E S$. Use $f_{\eta,t},v_\eta,u_\eta,c_\eta,\chi_\eta,\nu_\eta$ from main-text Section~\ref{m-sec:mnar_inference} and write $\sigma^2=\E[(\chi^\dagger)^2]$ for the reference variance. Set $e_\eta=h_Y-\tau_0h_D-h_0$, $r_\eta=aY-T^*g$, and $b_\eta=\Psi_\eta(\tau_0)$. Theorem~\ref{m-thm:mnar_drift} gives
 \begin{equation}
  |b_{\widehat\eta}|\le r_Ke_H+e_Wr_T,\quad
@@ -2775,7 +2775,7 @@ For nonzero approximation error the same product calculation uses \(d=\sqrt x+x+
 \end{proof}
 
 At a fixed law, put $e^\dagger=h_Y^\dagger-\tau_0h_D^\dagger-h_0$ and $r^\dagger=a^\dagger Y-T^*g^\dagger$. Perturbations obey the main score domains, including its graph-norm condition.
-\begin{proposition}[Derivative and exact remainder]\label{mn3-prop:derivative}
+\begin{proposition}[Nuisance derivative and exact remainder of the MNAR moment]\label{mn3-prop:derivative}
 The derivative $L$ is equation~\eqref{m-eq:mnar_trainingderivative}. For admissible $\Delta\eta$, its remainder is exactly
 \begin{equation}
  b_{\eta^\dagger+\Delta\eta}-b_{\eta^\dagger}-L(\Delta\eta)
@@ -2919,7 +2919,7 @@ Since \(\widehat J=P_E v^\dagger\), \(\E(\widehat J-J)^2=\Var(v^\dagger)/N\). Th
 The unscaled difference tends to zero. Multiplication by \(\sqrt N\) gives \(N^{1/4}c_v/J+O_p(1)\), diverging with the sign of \(c_v/J\).
 \end{proof}
 
-\paragraph{Joint ridge under local treatment relevance.}\hypertarget{ex:joint-ridge-local-relevance}{}
+\paragraph{Joint ridge under local treatment relevance.}
 Let $Z$ be a fair sign, $A=Z$, $C$ constant, $V=(Z,D)$, and
 $\kappa_n=n^{-1/2}$ for $n>4$. Conditional on $Z$, draw binary $D$
 and a sign $Y$ independently with $\Prb(D=1\mid Z)=1/2+\kappa_n Z$
@@ -3292,7 +3292,7 @@ At changing laws, the fixed-law proof applies only if the Taylor, variance and C
  \widehat v(\tau_0)/v_n\to_p1,\qquad
  \sum_j\frac{\E_J[\xi_j^2\mathbf1\{|\xi_j|>\epsilon n_j\sqrt{v_n}\}]}{n_j v_n}\to_p0 .
 \]
-\begin{corollary}[Changing sample sizes]\label{mn7-cor:array}
+\begin{corollary}[Studentized inference with varying block sizes]\label{mn7-cor:array}
 Use the affine map $F(p_W,p_H,p_E)=(L,J)^\top$, $\Delta_j=\widehat p_j-p_j$, and $v_n=\sum_j\Var(\xi_j\mid\mathcal T_J)/n_j>0$. The Hessian, relative-variance, and Lindeberg conditions following Theorem~\ref{mn7-thm:regular}, uniformly conditionally over the fitted instruments, imply its studentized limit for triangular arrays. Under bounded features, outcomes, and bridge, fixed support, $\sup_n|\tau_{0,n}|<\infty$, and uniformly nonsingular $Q^\top Q$ and $A_v/\rho$, the additional variance bound is
 \begin{equation}
  v_n\lesssim\|\alpha\|^2\{(n_W\rho s_*^2)^{-1}+n_H^{-1}+(n_Es_*^2)^{-1}\},\qquad s_* =\min_v|s_v|.\label{mn7-eq:budget}
@@ -3337,7 +3337,7 @@ The cell indicators are mutually exclusive and $\sum_v S\mathbf1_v=S$. Hence
 \end{align*}
 The final inequality uses $\sup_v|s_v|\le C$. Inserting these three second moments in $v_n=\sum_j \E_J\xi_j^2/n_j$ gives \eqref{mn7-eq:budget}.
 \end{proof}
-\subsection{Pooled Shadow-Variable Regression and Specification Bias}
+\subsection{Pooled shadow-variable regression and specification bias}
 \label{sec:stage8_method}
 
 When few outcomes are observed in each covariate cell, the shadow regression in Section~\ref{sec:stage7_method} can be fitted across cells by restricting the intercept and slope to a common basis. The resulting bias depends on the error of the regression divided by its slope. I derive the regular expansion for an independently selected, correctly specified basis and a finite-sample bound for a possibly misspecified basis.
@@ -3772,7 +3772,7 @@ With $f=1$, $x=(1,Y)^\top$ and $r=Y+c_\star Z$, independence of $Z$ and $(S,Y)$ 
 \end{align*}
 \end{proof}
 
-\subsection{Differentiating the fitted equations}\label{app:I}\label{sec:affine_proofs}\label{mn7-sec:repair}
+\subsection{Derivatives of the finite-cell estimating equations}\label{app:I}\label{sec:affine_proofs}\label{mn7-sec:repair}
 The calibration in \eqref{m-eq:mnar_weightfit} may impose feature bounds and a Euclidean norm bound together. To compute the sampling variance of a regular finite-cell fit, perturb the empirical cell probabilities in every fitted equation, including the locally active constraints. This also accounts for a penalty or bound estimated on the same observations.
 \begin{proposition}[Differentiation of a regular fitted system]\label{mn7-prop:KKT}
 Let $G(\vartheta,p_1,\ldots,p_q,\lambda(p))=0$ define a twice continuously differentiable local fitting map, with nonsingular $A_G=\partial_\vartheta G$ and total probability derivatives $B_j=\partial_{p_j}G$ including tuning. For a constrained fit include the locally active equations and their multipliers in this system. Assume independent comparable finite-cell blocks, fixed positive cell probabilities, a square-integrable centered evaluation influence $\chi_\lambda$, and bounded second derivatives of the fitting and implemented-score maps, including count normalization. Include all direct training inputs of the score in $\vartheta$. A numerical approximation must induce $o_p(n^{-1/2})$ error in the implemented moment. Along changing penalties require the same Taylor and numerical remainder orders. With $b_\lambda=\Psi(\vartheta_\lambda,P,\tau_0)$ and $\dot b=\partial_\vartheta\Psi$,
@@ -3901,9 +3901,9 @@ All contributions using a common block are summed in its
 $\kappa_j$ before forming the variance.
 For a feasible numerical fit with original objective gap at most $\epsilon_W$ and $\lambda_W>0$, put $d=\widehat w-\widehat w_{\rm exact}$ and write $f$ for the original squared objective. Feasibility in the convex constraint set gives $\nabla f(\widehat w_{\rm exact})^\top d\ge0$; expanding the quadratic gives $\epsilon_W\ge f(\widehat w)-f(\widehat w_{\rm exact})=\nabla f(\widehat w_{\rm exact})^\top d+\|\widehat A_Wd\|^2+\lambda_W\|d\|^2$. Hence $\|d\|\le\sqrt{\epsilon_W/\lambda_W}$. If the downstream moment is locally $C_n$-Lipschitz in the calibration fit, $C_n\sqrt{\epsilon_W/\lambda_W}$ bounds this numerical contribution. To transfer the fixed-law expansion and its studentization, it suffices for this contribution to be $o_p(n^{-1/2})$ and $o_p(\sqrt{V_n})$ and for the plug-in block influences to give relative variance consistency. Alternatively a smooth numerical algorithm can be included explicitly in $G$. Along weak-shadow or vanishing-penalty sequences the inverse Jacobian can grow; normal inference requires a central limit theorem, a negligible remainder and negligible null bias at the actual $\sqrt{V_n}$ scale, or a valid bias allowance. A changing active set or singular Jacobian is outside this calculation.
 
-\section{Model-specific efficiency, information and sensitivity}\label{app:G}\label{sec:mnar_efficiency}
+\section{Efficiency bounds, confidence set diameter, and sensitivity to misspecification}\label{app:G}\label{sec:mnar_efficiency}
 Main Section~\ref{m-sec:inference} separates validity of an inverted moment test from its ability to distinguish nearby coefficients. I first derive efficiency bounds for regular estimation in two specified shadow-variable models. For weak identification, where a regular variance bound need not describe a confidence set, I give a lower bound on expected diameter in an explicit subexperiment. Finally I bound the effect of violations of the bridge and shadow restrictions on the tested moment.
-\subsection{Efficiency with an Unrestricted Shadow-Variable Distribution}
+\subsection{Semiparametric efficiency with an unrestricted shadow-variable distribution}
 First allow the shadow-variable distribution and the selection propensity to vary freely within the maintained model. Using the main paper's operators, put $X=(Y,V)$, $r=Y-\tau_0D-h_0(C)$, and $\mathcal B\ell=\E[r\ell\mid A]$, so $\mathcal B^*a=ar$. The dominated full law is $p(x)q(b\mid x)\pi(x)^s\{1-\pi(x)\}^{1-s}$, with $\E_p[r\mid A]=0$, unrestricted $q,\pi$, and observed image $O=(V,B,S,SY)$.
 
 I use the conditional-moment and missing-data influence-function
@@ -4118,7 +4118,7 @@ The gap vanishes at a fixed dictionary exactly at containment; for a sequence it
 tends to zero exactly when the distances to the respective feasible sets tend to zero.
 \end{proof}
 
-\begin{corollary}[Finite-support attainment]\label{mn3-cor:attain}
+\begin{corollary}[Attainment of the efficiency bound on finite support]\label{mn3-cor:attain}
 Under Assumption~\ref{mn3-ass:eff}, use saturated dictionaries on fixed positive cells. Assume $K$ is injective, each respondent measurement matrix $Q_v=(P(B=b\mid y,v,S=1))_{b,y}$ has full column rank, and the nonzero singular values of $F$ have a fixed positive lower bound. Assume the variance minimization is regular as in Corollary~\ref{mn3-cor:optimal}. On each training fold estimate $Q_v$ by conditional frequencies. For the missing outcome distribution in cell $v$, fit
 \[
  \widehat f_{0v}=\argmin_{\mathbf1^\top u=1}
@@ -4248,7 +4248,7 @@ failure probabilities by \(o(1)\). A fixed fallback on their union preserves
 the expansion in probability.
 \end{proof}
 
-\subsection{Efficiency with an Unidentified Selection Law}
+\subsection{Efficiency in an affine shadow model with unidentified response probabilities}
 An affine restriction on the shadow measurement changes the observed tangent space. It can identify the outcome mean even when the selection law is unidentified. Let $V,Y$ have fixed finite support, with at least three distinct outcome values $y_j$, and $H\in\{0,1\}$. Impose $H\ind S\mid(Y,V)$ and
 $P(H=1\mid Y=y_j,V=v)=b_v+s_vy_j$, with $|s_v|\ge s_*>0$. Use observed coordinates
 $x=(\nu_v,r_v,f_{jv},b_v,s_v,z_v)$, where $\nu_v=P(V=v)$, $r_v=P(S=1\mid v)$, $f_{jv}=P(Y=y_j\mid v,S=1)$, and $z_v=P(H=1\mid v,S=0)$, omitting one coordinate from each simplex. The observed probabilities are
@@ -4469,7 +4469,7 @@ and \(P_0\phi_0=0\), respectively.
 
 These efficiency conclusions are pointwise at an interior law. At a stratum with $|s_v|=s_*$, a differentiable two-sided admissible path must have $\dot s_v=0$. A one-sided path may instead move inward with $\operatorname{sign}(s_v)\dot s_v\ge0$. The equality constraints $F=0$ alone miss this distinction. For an explicit law take $V=A=D\in\{0,1\}$ with equiprobable strata, constant $C$, and $P(S=1\mid V)=1/2$. Give $Y\in\{-1,0,1\}$ equal conditional mass in each stratum of $(S,V)$ and set $P(H=1\mid Y,V,S)=1/2+Y/4$, with $s_*=1/4$. The missing mean is zero, $z_v=b_v=1/2$, and $\tau=h=0$ satisfies the two independent bridge equations. Changing only one $s_v$ while holding $z_v,b_v$ fixed preserves that mean and both equalities. It changes the respondent-cell law, yet cannot generate a two-sided score at the cutoff. Extending the conclusions uniformly would also require uniform control of the slope margin, cell and compatibility margins, the relevant singular values, and the estimation remainders.
 
-\subsection{A Weak-Instrument, Weak-Shadow Subexperiment}\label{mn4-sec:information}
+\subsection{Confidence set diameter in a weak-instrument, weak-shadow experiment}\label{mn4-sec:information}
 To see how treatment relevance and outcome information jointly limit precision, consider two laws differing in the coefficient but close in their observable distributions. Fix $T>0$, $\tau\in[-T,T]$, $0\le\kappa\le\min\{1,(3T)^{-1}\}$, $0\le\gamma\le1/8$, and $0<\rho\le1/4$. For $a,d\in\{-1,1\}$ and $Y\in\{-1,0,1\}$, set
 \begin{equation}\label{mn4-eq:lowerAD}
 \begin{gathered}
@@ -4504,7 +4504,7 @@ laws give
  =\tfrac12+\rho\gamma c/(1-\rho).
 \end{align*}
 \end{proof}
-\begin{theorem}[Information and expected diameter]\label{mn4-thm:lower}
+\begin{theorem}[Lower bound on expected confidence set diameter]\label{mn4-thm:lower}
 For the design in \eqref{mn4-eq:lowerAD}, the observed laws satisfy \eqref{m-eq:mnar_information} and
 $\TV(P_{\tau_0}^{O\otimes n},P_{\tau_1}^{O\otimes n})\le2\sqrt{n\rho}\kappa\gamma|\tau_1-\tau_0|$. Any confidence set with uniform coverage at least $1-\alpha$, $\alpha<1/2$, obeys
 $\sup_{|\tau|\le T}\E_\tau\diam(\mathcal C_n)\ge c_\alpha\min\{T,(\sqrt{n\rho}\kappa\gamma)^{-1}\}$.
@@ -4550,7 +4550,7 @@ At \(\kappa\gamma=0\), the conditional probabilities coincide and
 \(P_0=P_1\). For \(b\to0\), the bound at \(d=T\) gives
 \(\liminf_nP_0^{\otimes n}(\diam\mathcal C_n\ge T)\ge1-2\alpha>0\).
 \end{proof}
-\begin{proposition}[Matching expected-diameter benchmark]\label{mn4-prop:benchmark}
+\begin{proposition}[Matching upper bound on expected diameter with a known shadow loading]\label{mn4-prop:benchmark}
 For known $\gamma>0$, unknown $\kappa$, $N=n\rho$, $n_S=\sum S_i$, and $\ell_\alpha=\log(4/\alpha)$, define, when $n_S>0$,
 \begin{equation}\label{mn4-eq:benchmark}
  \widehat m(t)=P_{1n}\{A(H-\gamma Y)\}+\gamma tP_nAD,\qquad
@@ -4623,7 +4623,7 @@ gives at most \(3T/(4\sqrt e)\), yielding \(K_{\alpha,T}\).
 \end{proof}
 The benchmark assumes known $\gamma$ and concerns this experiment, whose shadow marginal carries no target information. It does not establish adaptive minimaxity for the general model.
 
-\subsection{Bias allowances and sensitivity to exclusion}\label{sec:sensitivity_bias}
+\subsection{Bias allowances and sensitivity to the bridge and shadow restrictions}\label{sec:sensitivity_bias}
 Sampling error, fitted-moment bias and violations of an identifying restriction have different implications for an interval. The first proposition gives finite-sample inversion with a supplied bias bound. The next two calculate population bias under the maintained model and under a measured departure from its restrictions.
 \begin{proposition}[Conditional Bernstein inversion]\label{rs-prop:bernstein}\label{sec:additional_main}
 For iid evaluation observations independent of training and a score fixed given training, suppose at the true target $|\E\psi_\tau|\le b_\tau$, $\Var\psi_\tau\le v_\tau$, and $|\psi_\tau-\E\psi_\tau|\le L_\tau$, conditionally on training. Inverting
@@ -4732,12 +4732,12 @@ This proves \eqref{m-eq:mnar_sensitivity} using only the true marginal
 selection probability given \(X\) in \(\omega_0\).
 \end{proof}
 
-\section{Experimental designs and supporting calculations}\label{app:J}\label{sec:empirical_contract}\label{sec:section7_additional_diagnostics}
+\section{Simulation designs and empirical applications}\label{app:J}\label{sec:empirical_contract}\label{sec:section7_additional_diagnostics}
 Under the maintained structural restrictions in the constant-effect simulations of Section~\ref{m-sec:experiments}, the full-data IV equations for valid instruments hold at a common coefficient within each design. The outcome moment $\E[a(A)Y]$ depends on the instrument $a$. The MAR design varies instrument training while holding the outcome budget and law fixed. The MNAR designs vary the observation law, training allocation or both. The heterogeneous-effect experiment varies the target induced by the instrument, and the public-data exercise isolates uncertainty from imposing a mask on a fixed release. Population biases, variances and directions are computed after fitting. Cell identifiers are local to each study; B0--B5 and R1--R5 are two allocations under one fixed MNAR law.
 \subsection{Outcome-free instrument training under MAR}
 The Gaussian design isolates the structural and observation components of the bias identity. The nonlinear design varies the instrument dictionary and its training sample at a fixed observed-outcome budget. The final design uses the separately estimated conditioning variable of Section~\ref{m-sec:learning}.
 
-\subsubsection{Gaussian diagnostic}\label{sec:gaussian_protocol}
+\subsubsection{Coverage and boundedness of confidence sets in the Gaussian MAR design}\label{sec:gaussian_protocol}
 Use equation~\eqref{m-eq:witness} with $(\gamma,\beta,b,\omega,\tau_0)=(1/2,3/4,2/3,1/2,3/2)$ and $C=U+\sigma_Ce_W$. Set $p_0=\rho(1+.6\tanh C)$ and $\kappa_D=\delta\sqrt{1+\gamma^2}/\sqrt{n\rho}$. The baseline has $(n,n_{\rm nuis},M)=(5000,5000,50000)$, $n\rho\in\{100,500\}$, $\delta\in\{0,3,10\}$, and $\sigma_C=1$, crossed with the three nuisance regimes, their intersection, and an outside-union case. Four additional cells, at $\mathcal M_A$, $\delta=3$, and $n\rho=500$, change $M$ to 5000 or 500000, $\sigma_C$ to 2, or selection severity to zero. Correct outcome and relative-probability regressors are $(1,Z,Q,C,D)$ and $(1,\tanh C)$; misspecified versions are intercepts, with relative probabilities clipped to $[.1,1.9]$. The regimes use respectively correct outcome/bridge, probability/bridge, or probability/instrument fits; the last uses zero bridge regressions. There are 1000 replications per cell (seed 2026100519). Gaussian sufficient statistics generate the instrument-training block exactly, not a large-record processing benchmark.
 
 \begin{table}[ht]
@@ -4759,7 +4759,7 @@ The three named specifications are those of Theorem~\ref{m-thm:bias}. Its additi
 
 C17's 92.3\% coverage triggered a disclosed, separately seeded 2000-replication follow-up. Coverage using the combined training and evaluation variance was 94.85\% on repetition, 95.65\% with all sample sizes quadrupled at the same law, and 94.70\% with known observation probabilities; no follow-up fit failed. These checks do not replace the original cell.
 
-\subsubsection{Nonlinear law and instrument projection}\label{sec:nonlinear_full}
+\subsubsection{Instrument projection in the nonlinear MAR design}\label{sec:nonlinear_full}
 For $J\ge4$, let $U_1,\ldots,U_J$ be independent symmetric signs. Independently of $U$, let $E_{Qj},E_{Zj},E_{Cj}\in\{-1,1\}$ be independent across coordinates and measurement channels, with $P(E_{Wj}=1)=(1+r_W)/2$ for $W\in\{Q,Z,C\}$. Put $(Q_j,Z_j,C_j)=U_j(E_{Qj},E_{Zj},E_{Cj})$, $A=(Q,Z)$, and $s_j=(-1)^{j-1}/\sqrt J$, with cyclic indices. Let
 \[
 \begin{split}
@@ -4863,22 +4863,22 @@ Thus \(\nu_{v,P}^2/\nu_v^2=\mathcal I_P\) and
 
 The 24 baseline cells cross both laws, $J=16$, $n=L_q=L_h=5000$, $n\rho\in\{100,500\}$, $\delta\in\{0,3,10\}$, and $M\in\{5000,50000\}$. Eight additional cells change $J$ to 32, $r_C$ to $.4/.8$, $\eta$ to $0/.9$, or add $.5Z_1$ to $Y$ (an exclusion failure). Each has 1000 replications, seed 2026100531. Instruments use zero, half, or all pair blocks and $\lambda=.005\sqrt{5000/M}$. The common outcome fit is observed-outcome ridge on $(b,c_{-1},D)$ with penalty $.1$ and unpenalized intercept; duplicate columns in this concatenation are retained and regularized. The bridge uses its full dictionary. Equality-constrained SMD imposes $\widehat G^\top\theta=0$; when $c=E^\top b$, $\widehat G=\widehat BE$ and its direction equals $\widehat m(A)-\widehat r(C)$. Prediction omits the conditional-moment penalty; IPW replaces augmentation by $SY/p_0$. All methods share records and probabilities. Evaluation-only variance is an ablation of the identical fitted score; joint variance adds instrument/bridge-training contributions, conditional on the independent outcome fit. Gram eigenvalues below $10^{-8}$ cause full-space returns.
 
-\paragraph{Exclusion-violation diagnostic.}\phantomsection\label{sec:exclusion_diagnostic}
+\paragraph{Moment bias under a violation of the exclusion restriction.}\phantomsection\label{sec:exclusion_diagnostic}
 Adding $.5Z_1$ violates the maintained exclusion. For the full penalized and equality-constrained population sieve directions with compatible projected bridge regressions, the added moment bias is $.5\kappa_D(.3)v_1/\sqrt J$, while the residualized slope is $\kappa_D^2\nu_v^2$. For $\delta>0$,
 \[
  \tau_*-1.5
  =\frac{.5\kappa_D(.3)v_1/\sqrt J}{\kappa_D^2\nu_v^2}
  =\frac{.15v_1\sqrt{n\rho}}{\sqrt J\,\delta\nu_v}.
 \]
-For nonlinear cells N24 and N25 ($\delta=3$ and $10$, respectively, $J=16$, $M=50000$, $n\rho=500$, $r_C=\eta=.6$), the roots are $1.707494/1.562248$, yet coverage for the full penalized estimator at $\tau_0=1.5$ is $95.5/95.0\%$ (MCSE $.656/.689$ percentage points). Each uses 1000 replications with no failed fits; 999/1000 and 1000/1000 sets are bounded. These finite-sample coverage values do not validate exclusion: uncertainty and conservative variance can conceal nonzero population moment bias. The exact root calculation and full cell summaries are archived as \mbox{\path{nonlinear/exclusion_population_drift.json}} and \mbox{\path{nonlinear/summary.csv}} under the original-archive root in the accompanying Replication Index (\nolinkurl{replication_index.pdf}).
+For nonlinear cells N24 and N25 ($\delta=3$ and $10$, respectively, $J=16$, $M=50000$, $n\rho=500$, $r_C=\eta=.6$), the roots are $1.707494/1.562248$, yet coverage for the full penalized estimator at $\tau_0=1.5$ is $95.5/95.0\%$ (MCSE $.656/.689$ percentage points). Each uses 1000 replications with no failed fits; 999/1000 and 1000/1000 sets are bounded. These finite-sample coverage values do not validate exclusion: uncertainty and conservative variance can conceal nonzero population moment bias. The exact root calculation and full cell summaries are archived as \mbox{\path{nonlinear/exclusion_population_drift.json}} and \mbox{\path{nonlinear/summary.csv}} under the original-archive root in the \href{replication_index.pdf}{replication index}.
 
-\subsubsection{Growing nuisance systems}\label{sec:stage6_mar}
+\subsubsection{Inference with estimated controls and a growing sieve dimension}\label{sec:stage6_mar}
 The generator and nuisance regimes are those of Section~\ref{gr-sec:construct}. Five independent blocks have sizes $(M,n,n,n,n)$ for instrument-mean learning, nuisance fitting, dual fitting, derivative regression, and evaluation. The 42 cells each use 1000 replications. Write $N=n\rho_n$, $K=\lceil\log_2N\rceil$ except stated grid offsets, and use ridge $.01\sqrt{(1+K)/N}$, derivative bins $\max\{2,\lfloor(.005(15+5K)^{1.2}N^{.6})^{1/3}\rfloor\}$, and derivative-target clipping at $10^4\sqrt{1+K}$. The global relative-probability check is $(.1,1.2)$; failed checks are not repaired by retuning. The raw, nuisance-adjusted, direct-derivative-only, and full corrections use their actually evaluated score covariance. The full-covariate comparator pools three auxiliary outcome-bearing blocks and also uses the $M$ records for instrument/treatment regression. Exact configurations and seed maps remain in the indexed protocols. These finite grids do not establish the uniform remainder and variance conditions of Theorem~\ref{gr-thm:coverage}.
 
-\subsection{Selective observation: laws, estimators and information budgets}\label{sec:joint_evidence}
+\subsection{Outcome recovery and sample allocation under MNAR}\label{sec:joint_evidence}
 Four independently sampled blocks separate calibration, instrument and recovery fitting, bridge estimation and evaluation. The comparisons below specify which block changes, whether its observed-outcome count changes and whether the observation probabilities stay fixed.
 
-\subsubsection{Finite-support law and fitted procedures}\label{sec:stage6_mnar}
+\subsubsection{The finite-support MNAR design and estimators}\label{sec:stage6_mnar}
 Let $U,Z,Q,C,D$ be signs, $U$ symmetric, and $P(W=w\mid U=u)=(1+r_Wuw)/2$ independently for $(Z,Q,C)$ with reliabilities $(.3,.7,.6)$. Set $A=(Z,Q)$, $V=(Z,Q,C,D)$ and $H\in\{0,1\}$. Generate $D,Y,H,S$ successively using fresh independent draws from the following conditional laws:
 \[
 \begin{split}
@@ -4908,7 +4908,7 @@ R19 & MNAR, shadow exclusion violated & 62.3 & 74.6 & 89.4\\\bottomrule
 \end{table}
 All three cells use $\kappa=.3$, $\gamma=.4$, one stratum and the uncompressed shadow. From R18 to R06, only the coefficient of $Y$ in the relative observation probability changes, from $\eta=0$ to $.5$. From R06 to R19 only the coefficient of the centered shadow changes, from $\delta=0$ to $.15$. The MAR procedure fits the response probability and outcome mean from observed cells. All its fits succeed. For each shadow procedure the failure counts in R18, R06 and R19 are 0, 16 and 46, respectively. The structural coefficient is $.4$ throughout.
 
-\subsubsection{Affine and pooled implementations}\label{sec:stage7_supp}\label{mn8-sec:empirical}
+\subsubsection{Outcome recovery with affine and pooled shadow regressions}\label{sec:stage7_supp}\label{mn8-sec:empirical}
 Condition on the direction from $I_J$; affine regression fits the measurement model on $I_W$, projects on $I_H$, and evaluates on $I_E$. Its variance sums the three block-centered derivative covariances. Checks require projection eigenvalue, projected norm, and absolute slope at least $10^{-8}$, and absolute slope divided by its selected-OLS standard error at least four. Pooled candidates are $1$, $(1,ZQ)$, $(1,Z,Q,ZQ)$, saturated $V$, and its stratum-specific version. With $d$ features and $m_J$ observed outcomes, minimize
 $ m_J\log\max\{\mathrm{RSS}/\max(m_J,1),10^{-15}\}+2d\log\max(m_J,2)$;
 singular candidates have value $+\infty$. Selection is on $I_J$ and refitting on $I_W$. The finite-bias allowance uses $(W,H_0,\Theta)=(4,1,[-1.5,1.5])$ and error allocations $(.01,.005,.005,.01,.02)$ for measurement probabilities, selected masses, response probability, covariate masses, and evaluation. It omits the regular slope-strength check but retains the conditions of Theorem~\ref{mn8-thm:bias}.
@@ -4923,7 +4923,7 @@ The added pooled laws replace the measurement probability by
 \]
 R25--R27 have 80000 records per block and $\rho=.1$; R27 has $\kappa_k=.05+.10k$. R28 has $(n_W,n_J,n_H,n_E)=(5000,20000,20000,20000)$ and $\rho=.025$. Other added cells use $\kappa=.3$. R19 remains an exclusion violation.
 
-\subsubsection{Fixed-law sequence and numerical certificates}\label{sec:mnar_sequence_construction}
+\subsubsection{Sample allocation and optimization error under a fixed MNAR law}\label{sec:mnar_sequence_construction}
 Fix $(\kappa,\gamma,\rho,\eta,\delta)=(.3,.4,.1,.5,0)$. Shadow exclusion gives
 \[
  g_a(H,V)=\frac{a(A)(H-1/2)}{.4(1+.2ZQ)},\qquad
@@ -4970,7 +4970,7 @@ R21 & 128 & 96.9 [95.6,97.8] & 87.2 & 1.437 & .9935\\\bottomrule
 
 The first five rows of Table~\ref{tab:mnar_drift_budget} have $n_E\rho=2000$ and the last two 8000. For R21, $.969=.872+.128(97/128)$: high unconditional coverage is largely a failed-fit return. For $R=1000$, a 95\% coverage estimate has MCSE about $.69$ percentage points; uncertainty is cell-specific, not pooled across distinct laws. In R14/R06/R13, each block has 10,000/20,000/80,000 records and 2,000 expected respondents. In R23/R06/R24, only $n_W$ changes (5,000/20,000/80,000); the other blocks have 20,000 records and $\rho=.1$. Standardized bias rises in the first sequence and falls in the second. Neither isolates additional outcome-free training under a fixed MNAR law and outcome budget. The variance ratio conditions on the fits.
 
-\paragraph{Adding nonrespondents at a fixed MNAR law.}\phantomsection\label{sec:fixed_respondent_budget}
+\paragraph{Additional nonrespondents at a fixed respondent count under MNAR.}\phantomsection\label{sec:fixed_respondent_budget}
 A separate stratified experiment compares instrument-training samples with the same 400 respondents and either 3,600 or 14,400 nonrespondents. The larger sample retains the smaller one. The calibration, bridge and evaluation blocks each have 4,000 records and are held fixed within each pair. Respondent and nonrespondent moments are combined with their known population shares, $.1$ and $.9$. The fit uses fixed, unweighted test functions, a ridge penalty of $.02$, and evaluation variance in the test inversion. The binary-outcome design specifies a common structural mean slope of $.4$ per unit of treatment.
 
 With 32 proxies and shadow loading $.10$, all 160 paired fits of the joint rule with fitted recovery yield bounded, nonempty sets. Adding the nonrespondents reduces mean width from $2.455$ to $2.293$ (paired change $-.1613$, Monte Carlo standard error $.0160$). Coverage of the structural mean slope changes from $149/160$ to $150/160$ ($+.625$ percentage points, standard error $1.085$ points). Mean coefficient bias changes from $-.1394$ to $-.1516$ (paired change $-.0122$, standard error $.0170$). Thus the estimated width reduction is precise in this design, while the coverage difference is smaller than its Monte Carlo standard error. The stratified sampling law and known shares are part of this comparison.
@@ -5018,7 +5018,7 @@ Figure~\ref{fig:stage8_recovery} compares fixed pooling, selected pooling, and s
 \captionof{figure}{Distributions of fitted-moment bias and conditional variance accuracy. Panel A plots $d_r$; panel B plots $\widehat\sigma_r^2/\sigma_r^2$ (the axes use $b_{\widehat\eta}=b_r$, $V_{\widehat\eta}=\sigma_r^2$, and $\widehat V=\widehat\sigma_r^2$). Dark upper and gray lower halves denote joint and sequential estimation. Symbols are medians; bars are empirical fifth--ninety-fifth percentiles, not confidence intervals; ticks show all remaining observations. Diagnostics use successful fits: 987 per method at B0 and 1,000 elsewhere. Variance accuracy conditions on training; it excludes repeated-training uncertainty. Common horizontal scales retain every observation; Gaussian kernel densities use Scott's rule and configuration-specific height normalization.}
 \label{fig:mnar-additional-fig03_distributions}
 \end{minipage}\end{center}
-\paragraph{Randomized follow-up and new outcome measurements.}
+\paragraph{Randomized follow-up of initial nonrespondents.}
 Randomized follow-up supplies new outcome measurements for initial
 nonrespondents. In Stage~9, design R09, both rules use the same instrument
 and the same uniform follow-up draws, yielding about 3,838 additional
@@ -5044,7 +5044,7 @@ routine MAR) was $-.67$ percentage points, with an approximate $95\%$
 confidence interval of $[-3.03,\,1.69]$ percentage points allowing for
 clustering at the household level.
 
-\subsubsection{Random-count normalization at a misspecified limit}\label{sec:count_centering_diagnostic}
+\subsubsection{Respondent-count normalization with a misspecified recovery function}\label{sec:count_centering_diagnostic}
 The archived finite-law verification uses the true normalized observation weights and bridge but a misspecified representer, with zero population moment bias. Write $c=\E_1[\omega(aY-g)]$. If $\psi_{\tau_0}$ denotes the score normalized by the population probability $\rho$, the influence function for normalization by the realized observed-outcome count satisfies
 \[
  \chi=\psi_{\tau_0}+c(1-S/\rho),\qquad
@@ -5057,11 +5057,11 @@ For \(M_n=\mathbb P_n[S\omega(aY-g)]\) and \(\widehat\rho=\mathbb P_n S\), \(\E 
   =\frac{M_n-\rho c}{\rho}-\frac{c}{\rho}(\widehat\rho-\rho)
      +o_p(n^{-1/2}),
 \]
-at this fixed law with \(\rho>0\), since \(M_n-\rho c\) and \(\widehat\rho-\rho\) are \(O_p(n^{-1/2})\). The second term adds \(c(1-S/\rho)\) to each evaluation influence value in \eqref{m-eq:mnar_hajek}. A zero full moment does not require this particular component mean \(c\) to vanish. Under the original-archive root specified in the accompanying Replication Index (\nolinkurl{replication_index.pdf}), the diagnostic directory is
+at this fixed law with \(\rho>0\), since \(M_n-\rho c\) and \(\widehat\rho-\rho\) are \(O_p(n^{-1/2})\). The second term adds \(c(1-S/\rho)\) to each evaluation influence value in \eqref{m-eq:mnar_hajek}. A zero full moment does not require this particular component mean \(c\) to vanish. Under the original-archive root specified in the \href{replication_index.pdf}{replication index}, the diagnostic directory is
 \begin{center}\path{integration/reference_checks/stage3/}\end{center}
 Within that directory, \path{code/verify_stage3.py} enumerates the finite law and \path{audit/stage3_verification.json} contains the resulting moments. The calculation uses no simulation draws.
 
-\subsubsection{Alignment of treatment signal with outcome recovery}\label{sec:alignment_mechanism}
+\subsubsection{Alignment of first-stage signal and recovery strength across strata}\label{sec:alignment_mechanism}
 Two equally likely strata have shadow loadings $\gamma_g=.4$ and $.025$, respectively. Within each stratum, $Z,Q,C,U$ are independent symmetric signs. Treatment is $D=U+k_gZ$. The outcome takes values in $\{-1,0,1\}$ with $\Pr(Y=0\mid C,U)=.2$ and $\Pr(Y=\pm1\mid C,U)=(.8\pm(.25U+.15C))/2$. Set $Y(d)=Y$ for each $d$, so the common causal effect is zero. Given the full data, the binary shadow and the response indicator are drawn independently with probabilities $\Pr(H=1\mid Y,g)=.5+\gamma_gY$ and $\Pr(S=1\mid Y,Z)=.1[1+(.45+.25Z)Y]$. The outcome bridge is $.15C$.
 
 The well-aligned design sets $(k_1,k_2)=(.4,0)$; the mixed design sets $(k_1,k_2)=.4(1,3)/\sqrt{10}$. Both have \(\E[k_g^2]=.08\), since \(\E[D\mid g,Z,Q]=k_gZ\) and \(\|k_gZ\|_2^2=(k_1^2+k_2^2)/2\). The weak stratum's share of squared treatment signal is \(k_2^2/(k_1^2+k_2^2)\), hence \(0\%\) and \(90\%\), respectively. To see the recovery requirement at the same population law, let \(b_a=a(g,Z,Q)(H-.5)/\gamma_g\). Conditional independence of \(H,S\) given the full data and the stated shadow law give \(\E[b_a\mid Y,V,g,S=1]=aY\); moreover \(b_a^2=a^2/(4\gamma_g^2)\) pointwise. For equal within-stratum values of $\E[a^2\mid g]$, this particular exact recovery function has a second moment $({.4}/{.025})^2=256$ times as large in the weak-shadow stratum as in the strong-shadow stratum. The four independent blocks each contain 40,000 records. Both methods use the stratum-specific dictionaries of Section~\ref{sec:stage6_mnar}, the same data, and $\lambda=.02$. Only the joint fit includes the recovery criterion in choosing the instrument. The two designs share the same primitive draws in each replication. The population angle between the penalized instrument directions increases from $.38$ to $37.69$ degrees. In the mixed design the weak stratum accounts for $90.000\%$ of the sequential instrument's squared norm and $31.358\%$ under joint coefficient ridge. Multiplying only $H\phi$ by $1/2$ or $2$ in both strata gives joint shares of $66.8\%$ and $12.0\%$, respectively.  For a population comparison at $\lambda=.02$, keep the projected restrictions and the treatment relevance term fixed. Within each stratum replace the coefficient penalty by $\lambda\{\E_g[a_\alpha^2]+\E_g[g_\beta^2]\}/2$, where $\E_g$ averages over all records in stratum $g$ and $Y$ is in its original units. Since $\E[H\mid Z,Q,g]=1/2$ and $\E_g[\phi\phi^\top]=I$, the recovery features $(\phi^\top,(2H-1)\phi^\top)^\top$ have identity Gram matrix. Coefficient ridge in these coordinates therefore gives the function penalty in the original coordinates. The weak stratum's share is $5.923\%$ under either calculation. Table~\ref{tab:alignment_mechanism} reports sampling results for the original two rules.
@@ -5152,9 +5152,9 @@ $ZQ$& 0   & .400 & .397 & 94.15 & 94.15\\
 The Monte Carlo standard errors range from $.51$ to $.54$ percentage points for root coverage and from $.52$ to $1.12$ points for ATE inclusion. The two roots coincide under a constant effect. Under heterogeneity the signed weights can move the limit outside the range of individual effects even with a correctly specified observation law and a relevant, centered instrument.
 \FloatBarrier
 
-\subsection{The release, its reference moment and repeated masking}\label{sec:public_evidence}\label{sec:release_proof}
+\subsection{Instrument-specific benchmarks under repeated masking in the Criteo data}\label{sec:public_evidence}\label{sec:release_proof}
 The public release permits the instrument-weighted outcome moment to be computed before any outcomes are masked. Its release-specific value is the reference in Section~\ref{m-sec:mask_main}. The next two results separate selection into the release from subsequent random masking within it.
-\begin{proposition}[Release transport]\label{prop:release}
+\begin{proposition}[Population moments under selective release]\label{prop:release}
 For a release indicator $R$ with $P(R=1\mid V,Y)=\pi_{\rm rel}(V,Y)$ and a measurable $\psi=\psi(V,Y)$, $\E\pi_{\rm rel}>0$, and $\E[\pi_{\rm rel}|\psi|]<\infty$,
 $\E_{\rm rel}\psi=\E[\pi_{\rm rel}\psi]/\E\pi_{\rm rel}$.
 If additionally $\psi\in L^1(P)$ and $\E\psi=0$, this equals $\Cov(\pi_{\rm rel},\psi)/\E\pi_{\rm rel}$.
@@ -5189,7 +5189,7 @@ The last identity uses \(\psi\in L^1(P)\); if \(\E\psi=0\) it yields the covaria
 \end{proof}
 
 Condition on the evaluation records and fitted functions. Define $m_*(t)$ as in Section~\ref{m-sec:mask_main}; its derivative is $-J_*$ and its root need not exist or be unique when $J_*=0$.
-\begin{proposition}[Independent-mask inversion]\label{prop:mask}
+\begin{proposition}[Confidence sets under independent outcome masking]\label{prop:mask}
 For independent Bernoulli masks with known $p_i>0$, $Y_i,q_i\in[0,1]$, put $e_i=a_i(Y_i-q_i)$, $c_i=|a_i|\max(q_i,1-q_i)$, and
 \[
 \begin{split}
@@ -5254,7 +5254,7 @@ Indeed, the two values of \(X_i\) give \(n^3\E_S|X_i|^3=|e_i|^3\{(1-p_i)^3/p_i^2
 \(\Var_S(\widehat V_S)=\sum_i p_i(1-p_i)u_i^2=n^{-4}\sum_i (1-p_i)^3e_i^4/p_i^3\).
 Thus the first condition gives \(\sum_i X_i/\sqrt{V_S}\Rightarrow N(0,1)\) by Lyapunov; the second gives \(\widehat V_S/V_S\to_p1\) by Chebyshev. Slutsky yields studentized normality. A nonpositive estimated variance returns $\R$ in the experiment.
 
-\subsubsection{Released-data implementation and approximation diagnostics}\label{sec:application_protocol}
+\subsubsection{Criteo masking design and normal approximation}\label{sec:application_protocol}
 The source has 13,979,592 rows and no missing cells in the released variables, including 40,774 conversions and 656,929 visits. Assignment and exposure retain their released binary encodings; $C=X$ comprises the twelve baseline variables and $A=(Z,X)$. Feature calibration uses 100,000 records; instrument-training sizes are 200,000 and 2,000,000 (nested); the outcome and bridge fits use 500,000 records each and evaluation uses 1,000,000. The base/nested dictionaries have 69/79 adjustment and 138/158 instrument coordinates. The two training samples for the outcome and bridge fits contain 10,008/9,936 observed outcomes, but only 24/25 observed conversions. Sampling uncertainty reflects variation across masks conditional on the release and trained functions. Calibration-only scaling and $\tanh$ transform $f_0,f_2,f_7,f_{10}$; the other eight variables use a shared fixed 64-bin signed SHA256 encoding. The nested dictionary adds four squares and six products; $b=(c,Zc)$. Instrument eigenvalue checks use $10^{-8}$; penalties are $.005\sqrt{200000/M}$ for instrument fitting, $10^{-6}$ for the bridge system, and $.1$ for outcome ridge with unpenalized intercept and predictions clipped to $[0,1]$. Independent training masks have probability $.02$. Each of 1000 evaluation masks uses
 $ p_i=(L/n)(1+\eta\tanh x_i)/\overline{(1+\eta\tanh x)}$,
 $L\in\{1000,10000,100000\}$, $\eta\in\{0,.8\}$, and calibration-standardized $x_i=f_{0i}$, with common uniforms across methods. Complete evaluation outcomes enter only fixed-reference and diagnostic calculations. Across the 192 configurations, each Bernstein set contains its instrument-specific reference on all 1,000 masks. Gaussian coverage ranges from 55.5\% to 96.4\%. With zero augmentation and $L=1000$, 61 uniform and 179 selective masks contain no conversions. Each yields zero estimated variance for all eight instruments. All $8(61+179)=1{,}920$ resulting full-real-line sets enter coverage. These frequencies condition on the released array and the fitted functions.
@@ -5333,7 +5333,7 @@ Panel A conditions on the released records and fitted functions. Each signed err
 \end{table}
 \FloatBarrier
 
-\subsubsection{Computation and additional records}\label{sec:stream_scale}
+\subsubsection{Memory requirements for series estimation}\label{sec:stream_scale}
 The two-pass series implementation accumulates moment matrices and the $2\times2$ score-coefficient covariance, using the adjoints in Section~\ref{sec:adjoints}. For instrument and adjustment dictionary sizes $d_\phi,d_\zeta$, the Gram and cross-moment matrices require $O(d_\phi^2+d_\zeta^2+d_\phi d_\zeta)$ persistent storage. A feature chunk of $B_{\rm chunk}$ rows uses $O(B_{\rm chunk}(d_\phi+d_\zeta))$ additional storage. These counts cover the series moment computation. Retained records with observed outcomes and separate shadow-regression fits require additional storage. The Gaussian and multinomial simulations use exact sufficient statistics. Row-processing benchmarks are reported in the replication index (\nolinkurl{REPLICATION_INDEX.md}).
 
 \subsection*{Oregon Medicaid lottery and selective measurement of glycated hemoglobin}
@@ -5381,6 +5381,7 @@ rule uses no estimated recovery cost in choosing the instrument. Fielding
 and survival after assignment restrict the cohort. With heterogeneous
 effects, changing the instrument can also change the target.
 \FloatBarrier
+
 \bibliographystyle{plainnat}
 \bibliography{references}
 \end{document}

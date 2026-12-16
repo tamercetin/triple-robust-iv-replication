@@ -25,6 +25,6 @@ Archive-level verifiers requiring the original nested ZIP layout refer to the so
 | Main §6.3, paired selection | replication/Triple_IV_Empirical/alignment | `python experiment.py run`, then `python summarize.py` and `python verify.py` |
 | Main §6.3, fixed-law growth | replication/TRIV_Rep_MNAR_Growth_Experiment | `python code/run_experiment.py --run --workers 4`, then `python code/analyze_results.py` |
 | Main §6.4, heterogeneous effects | Repository root | `bash scripts/replicate.sh heterogeneity` |
-| Main and supplementary figures | paper | See main_figure_sources/README.txt and figure_sources/README.md; after editing, use build_pair.sh, also used by the root paper command. |
+| Main and supplementary figures | paper | See main_figure_sources/README.txt and figure_sources/README.md; after editing, use build_pair.sh, also used in a scratch copy by the root paper command. The distributed 69/116-page reading PDFs are a separate version. |
 
 The first two paper PDFs should stay together under the supplied filenames to preserve their relative PDF links. The archive index includes the precise output files, denominators and interpretation. Full-space returns, failed required checks, and finite-pair comparisons must not be silently dropped.

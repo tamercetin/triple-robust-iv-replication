@@ -4,7 +4,7 @@ Code and replication materials for **Triple-Robust Instrumental-Variable Estimat
 
 When outcomes are observed for only a subset of the sample, a stronger first stage can make the instrument-weighted outcome moment harder to recover. The paper studies instrument choice and outcome recovery together. This repository provides the code, data-access instructions, and reference outputs for the paper's simulations and empirical applications.
 
-[Manuscript](paper/PDFs/main.pdf) · [Online appendix](paper/PDFs/online_appendix_revised.pdf) · [Technical note](paper/PDFs/technical_note.pdf) · [Replication index](replication/REPLICATION_INDEX.md)
+[Manuscript (69 pages)](paper/PDFs/main.pdf) · [Online appendix (116 pages)](paper/PDFs/online_appendix_revised.pdf) · [Technical note](paper/PDFs/technical_note.pdf) · [Replication index](replication/REPLICATION_INDEX.md)
 
 The [data, code availability, and AI-use declaration](paper/Triple_IV_Declarations.tex) accompanies the manuscript.
 
@@ -42,7 +42,7 @@ The runner uses a temporary copy and compares 2,000 draws (12,000 method-by-desi
 | --- | --- |
 | MAR and MNAR simulations, tables, and figures | [Reproduction guide](docs/REPRODUCE.md) and [replication index](replication/REPLICATION_INDEX.md) |
 | Criteo and National JTPA applications | [Data access and commands](docs/DATA.md) and [empirical claim ledger](replication/Triple_IV_Empirical/CLAIMS.csv) |
-| Manuscript, online appendix, and technical note from LaTeX | `bash scripts/replicate.sh paper` (TeX Live with pdfLaTeX, BibTeX, Latexmk and texlua) |
+| Build the supplied LaTeX source snapshot in a scratch directory | `bash scripts/replicate.sh paper` (TeX Live with pdfLaTeX, BibTeX, Latexmk and texlua) |
 | What has been checked or rerun | [Validation record](docs/VALIDATION.md) |
 
-Third-party source microdata are not distributed here. This snapshot was assembled from the December 6 manuscript and final replication archives and has not been matched to the exact journal upload. No open-source license or permission to redistribute third-party data is granted by this snapshot.
+Third-party source microdata are not distributed here. The linked 69-page manuscript and 116-page online appendix are the author-supplied reading PDFs. The LaTeX files are from the companion source archive, which contains a different 72/115-page build. The empirical code, data-access instructions, and stored outputs are from the separate replication companion. No open-source license or permission to redistribute third-party data is granted by this snapshot.
