@@ -1,6 +1,6 @@
 # Triple IV empirical revision for Journal of Econometrics
 
-The seven-block LaTeX placement file and its integrated copy are the editorial baseline. The new incremental sheet is in `preview/Triple_IV_JoE_Empirical_Revision.tex`. Copy individual NEW passages using their exact OLD text or unique anchor. The two conditional passages are already present in the integrated copy. The existing §6.1 power passage, §6.3 instrument-choice passage and S7.2.6 table are used once. The two preview PDFs were compiled on disposable copies with the author's build_pair.sh; the external label tables and bibliographies converged. See validation/build_check.json.
+These materials reproduce and verify the empirical and simulation evidence reported in the [manuscript](../../paper/PDFs/main.pdf) and [online appendix](../../paper/PDFs/online_appendix_revised.pdf). Earlier editorial previews are not included in this repository. Start with the [repository reproduction guide](../../docs/REPRODUCE.md) for repository paths and commands.
 
 ## Evidence index
 

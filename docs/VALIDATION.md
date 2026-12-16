@@ -10,3 +10,7 @@
 
 - Private file locators in four documentation and audit-metadata files were replaced with neutral labels or a bundled relative link. Source archive fingerprints remain unchanged; delivered-member hashes record the edited files. The manuscript disclosures, model code, results and frozen scripts and original execution logs were retained.
 - The empirical addendum delivery manifest no longer lists three older editorial preview files omitted from the repository. The original source manifest and archive fingerprints remain available.
+
+- The zero-byte MNAR growth learning-errors PDF was rebuilt from the archived summary using the original figure script. The script also regenerated a PNG whose pixels matched the saved PNG exactly. No archived results or report PDFs changed.
+- Two historical log copies use portable placeholders for absolute environment paths. Traceback lines, warnings and recorded outcomes are unchanged. The historical member fingerprints still refer to the original archived bytes; the repository manifest verifies the displayed copies.
+- The addendum points to the current manuscript, appendix and instructions instead of omitted editorial files. Two zero-byte stderr files are retained as empty records, not missing outputs.

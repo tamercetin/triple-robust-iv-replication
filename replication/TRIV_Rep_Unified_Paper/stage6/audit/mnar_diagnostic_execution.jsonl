@@ -3,16 +3,16 @@
 concurrent.futures.process._RemoteTraceback: 
 """
 Traceback (most recent call last):
-  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 264, in _process_worker
+  File "<python-environment>/lib/python3.12/concurrent/futures/process.py", line 264, in _process_worker
     r = call_item.fn(*call_item.args, **call_item.kwargs)
         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/workspace/scratch/8efb3fdf5c6b/stage6_work/TRIV_Rep_Unified_Paper/stage6/code/mnar_study.py", line 215, in worker
+  File "<replication-root>/stage6/code/mnar_study.py", line 215, in worker
     for rep in range(start,stop):rows.extend(one_rep(cell,rep,entropy))
                                              ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/workspace/scratch/8efb3fdf5c6b/stage6_work/TRIV_Rep_Unified_Paper/stage6/code/mnar_study.py", line 192, in one_rep
+  File "<replication-root>/stage6/code/mnar_study.py", line 192, in one_rep
     law=population(*[float(cell[x]) for x in ['kappa','gamma','rho','selection','violation','compression']]);ns=[int(cell['n_weight'])]+[int(cell['n'])]*3;K=int(cell['strata']);ci=int(cell['cell_id'][1:])
         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/workspace/scratch/8efb3fdf5c6b/stage6_work/TRIV_Rep_Unified_Paper/stage6/code/mnar_study.py", line 43, in population
+  File "<replication-root>/stage6/code/mnar_study.py", line 43, in population
     rho_actual=selected.sum();assert abs(full.sum()-1)<1e-12 and abs(rho_actual-rho)<1e-12
                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 AssertionError
@@ -21,15 +21,15 @@ AssertionError
 The above exception was the direct cause of the following exception:
 
 Traceback (most recent call last):
-  File "/workspace/scratch/8efb3fdf5c6b/stage6_work/TRIV_Rep_Unified_Paper/stage6/code/mnar_study.py", line 232, in <module>
+  File "<replication-root>/stage6/code/mnar_study.py", line 232, in <module>
     if __name__=='__main__':main()
                             ^^^^^^
-  File "/workspace/scratch/8efb3fdf5c6b/stage6_work/TRIV_Rep_Unified_Paper/stage6/code/mnar_study.py", line 230, in main
+  File "<replication-root>/stage6/code/mnar_study.py", line 230, in main
     for k,f in enumerate(as_completed([ex.submit(worker,j) for j in jobs]),1):print(json.dumps({**f.result(),'batches_done':k,'batches_total':len(jobs),'elapsed':time.time()-started}),flush=True)
                                                                                                   ^^^^^^^^^^
-  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+  File "<python-environment>/lib/python3.12/concurrent/futures/_base.py", line 449, in result
     return self.__get_result()
            ^^^^^^^^^^^^^^^^^^^
-  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+  File "<python-environment>/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
     raise self._exception
 AssertionError

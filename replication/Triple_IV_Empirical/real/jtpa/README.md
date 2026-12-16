@@ -14,4 +14,4 @@ Q5 UI bağımsız bir kaynaktan gelmiyor. İş/eyalet değişimleri anket takibi
 
 # Araç seçimi ve ortak hedef
 
-Aynı üç bölmede sabit, sıralı ve MAR-duyarlı yönleri compare.py ile karşılaştırdık. estimates.csv araç başına eğim, kazanç karşıtlığı, tam UI referansı, güven aralığı ve tanıları; contrasts.csv eşleştirilmiş belirsizliği; site_weights.csv eğitim katsayıları ve değerlendirme ağırlıklarını verir. Ek ortak-hedef işlemi ../common_target/check.py ile yürütüldü. Paket kökündeki RAPOR.md sayısal değerlendirmeyi, README.md çalıştırma komutlarını içerir.
+Aynı üç bölmede sabit, sıralı ve MAR-duyarlı yönleri compare.py ile karşılaştırdık. estimates.csv araç başına eğim, kazanç karşıtlığı, tam UI referansı, güven aralığı ve tanıları; contrasts.csv eşleştirilmiş belirsizliği; site_weights.csv eğitim katsayıları ve değerlendirme ağırlıklarını verir. Ek ortak-hedef işlemi ../common_target/check.py ile yürütüldü. Sayısal sonuçlar için [CLAIMS.csv](../../CLAIMS.csv), çalıştırma komutları için [replikasyon kılavuzu](../../README.md).

@@ -4,7 +4,7 @@ Extract the companion ZIP into an empty directory. All top-level paths below sta
 
 ## Evidence by exhibit
 
-In the table, **original** means `empirical_archive/original_replication.zip`, member root `TRIV_Rep_Unified_Paper/`. **Addendum** means `Triple_IV_JoE_Empirical_Replication.zip`, member root `Triple_IV_Empirical/`. Paths in either archive are relative to its member root. The addendum's `CLAIMS.csv` supplies the exact historical command, settings, input requirements and evidence status for each of its claims. Its `README.md` gives the execution commands. The two PDFs under its `preview/` directory document an earlier editorial version.
+In the table, **original** means `empirical_archive/original_replication.zip`, member root `TRIV_Rep_Unified_Paper/`. **Addendum** means `Triple_IV_JoE_Empirical_Replication.zip`, member root `Triple_IV_Empirical/`. Paths in either archive are relative to its member root. The addendum's `CLAIMS.csv` supplies the exact historical command, settings, input requirements and evidence status for each of its claims. Its `README.md` gives the execution commands. Earlier editorial previews are not included in the GitHub snapshot. For the expanded repository layout, use the [reproduction guide](../docs/REPRODUCE.md).
 
 | Manuscript evidence | Programs and designs | Saved evidence and interpretation |
 |---|---|---|

@@ -13,7 +13,7 @@
   "figures/figure_metadata.json": "14eafa21acb9ba8f31868306e3a0315a13733f2de8ac58c04cf45b0650cb1aea",
   "figures/inference_growth.pdf": "e88b692128f270ca698b4b488d8c5f9bce2e8dfd975ac860079be236d9333454",
   "figures/inference_growth.png": "3ab598f0f079529bfe1626c32ae38f7c4637ccbd2166c55de5cecaed1c6f0bd1",
-  "figures/learning_errors.pdf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "figures/learning_errors.pdf": "9621a42fe377c27d33afbb372994daa3f2c33999a750c53f50122ac7a1315c6a",
   "figures/learning_errors.png": "b6c3c71269d117a7a078abb298159db530b01a1c9b7622db0e23609346c12951",
   "legacy/mnar/development_sources/stage2/code/mnar_learners.py": "d7e0ab9c8c20b864a2db3734973a9c7b62202a05d3b9da752e3d0fffe00a02fd",
   "legacy/mnar/development_sources/stage4/code/stage4_inference.py": "a8c820b365c931f96c10468c3c65e4bb8a79e5104f59460667a3afb73575ba28",
